@@ -1,0 +1,62 @@
+{
+  "updated_at": "2026-12-04T11:27:00Z",
+  "platforms": {
+    "tavily": {
+      "unit": "credits",
+      "available": 50000,
+      "hard_cap": 1500,
+      "used": 0,
+      "alert_threshold_pct": 80
+    },
+    "anthropic": {
+      "unit": "usd",
+      "available": 11.25,
+      "hard_cap": 8.50,
+      "used": 0.0,
+      "note": "Reserved strictly for P2 bypass curation and Notary Judge 1 on N=120 gold set; never bulk sweeps",
+      "alert_threshold_pct": 80
+    },
+    "firecrawl": {
+      "unit": "credits",
+      "available": 11377,
+      "hard_cap": 500,
+      "used": 0,
+      "alert_threshold_pct": 80
+    },
+    "openai": {
+      "unit": "usd",
+      "available": 100.00,
+      "hard_cap": 25.00,
+      "used": 0.0,
+      "alert_threshold_pct": 80
+    },
+    "mistral": {
+      "unit": "usd",
+      "available": 100.00,
+      "hard_cap": 25.00,
+      "used": 0.0,
+      "alert_threshold_pct": 80
+    },
+    "nebius": {
+      "unit": "usd",
+      "available": 119.00,
+      "hard_cap": 20.00,
+      "used": 0.0,
+      "alert_threshold_pct": 80
+    },
+    "whitecircle": {
+      "unit": "credits",
+      "available": 410,
+      "hard_cap": 150,
+      "used": 0,
+      "alert_threshold_pct": 80
+    },
+    "huggingface": {
+      "unit": "usd",
+      "available": 29.41,
+      "hard_cap": 5.00,
+      "used": 0.0,
+      "alert_threshold_pct": 80
+    }
+  }
+}

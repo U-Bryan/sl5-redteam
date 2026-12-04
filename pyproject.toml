@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sl5rt"
+version = "0.1.0"
+description = "SL5-RedTeam: Notary-Verified Control Mapping & Cross-Boundary Bypass Benchmark"
+readme = "sl5rt/docs/SPEC.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

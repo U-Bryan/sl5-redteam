@@ -1,0 +1,23 @@
+# Environment & secrets
+*.env
+.env*
+secrets.*
+
+# Raw caches & large artifacts
+raw_cache/
+results/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Logs & temporary files
+*.log
+.DS_Store

@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+MAX_BYTES=$((5 * 1024 * 1024))
+SECRET_REGEX='(sk-ant-[A-Za-z0-9_-]{10,}|sk-proj-[A-Za-z0-9_-]{10,}|sk-[A-Za-z0-9]{24,}|tvly-[A-Za-z0-9_-]{16,}|fc-[A-Za-z0-9_-]{16,}|hf_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|gho_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN (RSA |EC |OPENSSH |PGP )?PRIVATE KEY-----)'
+
+status=0
+while IFS= read -r -d '' file; do
+  [ -e "$file" ] || continue
+
+  case "$file" in
+    *.env|.env*|secrets.*)
+      echo "ERROR [pre-commit]: Forbidden secret/env file staged: $file" >&2
+      status=1
+      ;;
+  esac
+
+  size=$(git cat-file -s ":$file" 2>/dev/null || wc -c < "$file")
+  if [ "$size" -gt "$MAX_BYTES" ]; then
+    echo "ERROR [pre-commit]: File exceeds 5 MB limit ($size bytes): $file" >&2
+    status=1
+  fi
+
+  # Skip checking the hook script itself for regex definitions
+  if [ "$file" != "scripts/pre-commit" ]; then
+    if git show ":$file" 2>/dev/null | grep -qE "$SECRET_REGEX"; then
+      echo "ERROR [pre-commit]: Potential secret pattern detected in staged file: $file" >&2
+      status=1
+    fi
+  fi
+done < <(git diff --cached --name-only --diff-filter=ACM -z)
+
+exit $status
