@@ -2,7 +2,8 @@
 
 **Author:** Bryan Uzoatu  
 **Track:** Track 2 — Threat Modelling (Apart Research Threat Intelligence & Threat Modelling Sprint, December 4–6, 2026)  
-**Repository:** `U-Bryan/sl5-redteam` (Apache-2.0)
+**Repository:** [`U-Bryan/sl5-redteam`](https://github.com/U-Bryan/sl5-redteam) (Apache-2.0)
+**Datasets:** [`bryanUzoatu/sl5-redteam-notary-eval`](https://huggingface.co/datasets/bryanUzoatu/sl5-redteam-notary-eval) (Public) · [`bryanUzoatu/sl5-redteam-bypass-trees-gated`](https://huggingface.co/datasets/bryanUzoatu/sl5-redteam-bypass-trees-gated) (Gated)
 
 ---
 
@@ -139,7 +140,7 @@ Post-quorum (`300/304` Notary-accepted pre-quorum, collapsing `4` failures + `74
 2. *Single-Model `A0`/`A1` and Open-Weight `A4`:* P4 evaluated `gpt-4.1` for `A0`/`A1` (without a standalone `mistral-large-latest` `A0` arm) and `Qwen3-30B-A3B` for `A4`; `A4n`'s `N5` quorum includes frontier judges (`gpt-4o-mini`, `mistral-large-latest`), so `H5` tests an *open-weight generator + frontier-judge Notary* rather than a fully open-weight verifier.
 3. *Label Boundary Ambiguity:* Blind human auditing ($\kappa = 0.119$ 4-class vs. `0.350` binary, `90%` on traps) demonstrates that distinguishing `PARTIAL_MITIGATION` from `RESIDUAL_BYPASS` on single pairs is inherently subjective unless anchored to an explicit threat-actor capability profile (`OC1`–`OC5`).
 
-**Dual-Use Governance & Tiered Release:** All bypass trees operate strictly at the architectural control-assumption level (identifying which SL5 assumption breaks and how to harden it), never generating exploit payloads, malware, or facility-specific vulnerabilities. White Circle dual-use auditing passed **`150/150` (`100%`)** unique trees (`0` flagged). We follow a tiered release plan: (i) public Apache-2.0 release of all code, frozen corpora schemas, Notary verifiers, and aggregate coverage labels on GitHub (`U-Bryan/sl5-redteam`), and (ii) gated release of raw generated `RESIDUAL_BYPASS` attack trees on Hugging Face (`bryanUzoatu/sl5-redteam-v1`) alongside advance disclosure of systematic SL5 v0.1 gap findings to the SL5 standard maintainers.
+**Dual-Use Governance & Tiered Release:** All bypass trees operate strictly at the architectural control-assumption level (identifying which SL5 assumption breaks and how to harden it), never generating exploit payloads, malware, or facility-specific vulnerabilities. White Circle dual-use auditing passed **`150/150` (`100%`)** unique trees (`0` flagged). We follow a tiered release plan: (i) public Apache-2.0 release of all code, frozen corpora schemas, Notary verifiers, and aggregate coverage labels on GitHub ([`U-Bryan/sl5-redteam`](https://github.com/U-Bryan/sl5-redteam)) alongside the public evaluation benchmark on Hugging Face ([`bryanUzoatu/sl5-redteam-notary-eval`](https://huggingface.co/datasets/bryanUzoatu/sl5-redteam-notary-eval)), and (ii) gated release of raw generated `RESIDUAL_BYPASS` attack trees on Hugging Face ([`bryanUzoatu/sl5-redteam-bypass-trees-gated`](https://huggingface.co/datasets/bryanUzoatu/sl5-redteam-bypass-trees-gated)) alongside advance disclosure of systematic SL5 v0.1 gap findings to the SL5 standard maintainers.
 
 ---
 

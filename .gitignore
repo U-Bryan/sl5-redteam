@@ -26,3 +26,5 @@ build/
 # Logs & temporary files
 *.log
 .DS_Store
+paper_package/*.zip
+paper_package/overleaf_src/

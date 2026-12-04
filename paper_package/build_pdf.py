@@ -79,12 +79,27 @@ def _inline_md_to_tex(text: str) -> str:
 
     def _stash_code(m: re.Match[str]) -> str:
         idx = len(tokens)
-        code = _escape_tex_plain(m.group(1))
+        code = _escape_tex_plain(m.group(1)).replace("/", r"/\allowbreak ")
         tokens.append(r"\texttt{\small " + code + "}")
         return f"@@TOK{idx}@@"
 
     text = re.sub(r"`([^`\n]+?)`", _stash_code, text)
     text = re.sub(r"\$([^$\n]+?)\$", _stash_math, text)
+
+    def _stash_link(m: re.Match[str]) -> str:
+        idx = len(tokens)
+        lbl = _escape_tex_plain(m.group(1)).replace("/", r"/\allowbreak ")
+        tokens.append(r"\href{" + m.group(2) + "}{" + lbl + "}")
+        return f"@@TOK{idx}@@"
+
+    def _stash_bare_url(m: re.Match[str]) -> str:
+        idx = len(tokens)
+        tokens.append(r"\url{" + m.group(1) + "}")
+        return f"@@TOK{idx}@@"
+
+    text = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", _stash_link, text)
+    text = re.sub(r"(?<![\{\(])(https?://[^\s\),]+)", _stash_bare_url, text)
+
 
     # Now handle **bold** and *italic* using stashes
     def _stash_bold(m: re.Match[str]) -> str:
@@ -153,7 +168,7 @@ def md_to_latex(md_text: str) -> str:
     for i, ln in enumerate(raw_lines):
         if ln.startswith("# "):
             title = ln[2:].strip()
-        elif ln.startswith("**Author:**") or ln.startswith("**Track:**") or ln.startswith("**Repository:**"):
+        elif ln.startswith("**Author:**") or ln.startswith("**Track:**") or ln.startswith("**Repository:**") or ln.startswith("**Datasets:**"):
             meta_lines.append(ln.strip())
         elif ln.strip() == "---":
             body_start = i + 1
@@ -172,12 +187,25 @@ def md_to_latex(md_text: str) -> str:
         r"\setlength{\parindent}{0pt}",
         r"\hypersetup{colorlinks=true,linkcolor=blue!60!black,urlcolor=blue!60!black,citecolor=blue!60!black}",
         r"\setlist{nosep,leftmargin=1.4em}",
+        r"\setlength{\emergencystretch}{3em}",
+        r"\let\origunderscore\_",
+        r"\renewcommand{\_}{\origunderscore\penalty200\relax}",
+        r"\makeatletter",
+        r"\g@addto@macro\ttfamily{\hyphenchar\font=`\-\relax}",
+        r"\makeatother",
         r"\begin{document}",
         r"\begin{center}",
         r"{\LARGE\bfseries " + _inline_md_to_tex(title) + r"}\\[0.7em]",
     ]
     for ml in meta_lines:
-        out.append(r"{\small " + _inline_md_to_tex(ml) + r"}\\[0.2em]")
+        if ml.startswith("**Datasets:**"):
+            parts = [p.strip() for p in ml.removeprefix("**Datasets:**").split("·")]
+            boxed = r" $\cdot$ ".join(
+                r"\mbox{" + _inline_md_to_tex(p).replace(r"/\allowbreak ", "/") + "}" for p in parts
+            )
+            out.append(r"{\small \textbf{Datasets:} " + boxed + r"}\\[0.2em]")
+        else:
+            out.append(r"{\small " + _inline_md_to_tex(ml).replace(r"/\allowbreak ", "/") + r"}\\[0.2em]")
     out += [r"\end{center}", r"\vspace{0.3em}", r"\hrule", r"\vspace{0.6em}"]
 
     lines = raw_lines[body_start:]
