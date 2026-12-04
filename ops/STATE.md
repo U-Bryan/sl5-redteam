@@ -1,23 +1,25 @@
 # SL5-RedTeam Operations State
 
-- **Current Phase:** P2 Complete (Gate G0/P2 — Stopped awaiting user instruction for P3)
+- **Current Phase:** P3 Complete (Gate G1 — Stopped awaiting user go-ahead for P4)
 - **Target Repo:** `U-Bryan/sl5-redteam`
-- **Last Updated:** 2026-12-04T11:37:45Z
+- **Last Updated:** 2026-12-04T12:57:45Z
 
 ## Phase Checklist
 - [x] **P0:** Repo init, Apache-2.0 `LICENSE`, `.gitignore`, pre-commit hook, `ops/` tracking, API key presence verified.
 - [x] **P1:** Corpus ingestion (`sl5rt/ingest/scrape_sources.py`), `data/sl5_controls.json`, `data/rand_vectors.json`, `pytest tests/test_corpus.py`, SHA-256 freeze in `data/hashes.txt`.
 - [x] **P2:** Gold benchmark (`N=120`) + 6-Stage Mechanical Notary (`N1`–`N6`) in `sl5rt/notary/verifier.py`, `pytest tests/test_notary.py`, `data/hashes.txt` updated.
+- [x] **P3:** Async orchestrator (`sl5rt/run_benchmark.py`), detached Modal runner (`ops/modal_app.py`), 20-item stratified pilot (`A0`/`A2`/`A3`) + 4-item `A4` Nebius smoke check.
 
-## Corpus & Benchmark Counts
-- **SL5 Controls:** 60 across 12 families and 5 streams (`machine`, `network`, `personnel`, `physical`, `supply_chain`).
-- **RAND Vectors:** 38 across 9 categories (`RAND-01`–`RAND-38`).
-- **Gold Benchmark (`N=120`):** 60 verified links (30 `DIRECT_MITIGATION`, 30 `PARTIAL_MITIGATION`), 25 uncovered gaps, 20 plausible-trap false positives (20/20 caught by `N3`), 15 systemic bypasses (`B1`–`B7`, 15/15 with cached `N6` Tavily precedent receipts).
-- **Tests:** `pytest tests/test_corpus.py` (3/3 passed), `pytest tests/test_notary.py` (7/7 passed), total 10/10 passed.
-- **Spend:** Tavily `59 / 1,500` credits; Anthropic `$0.0107 / $8.50`; all other APIs `$0.00`.
+## Pilot Metrics (N=20 Stratified, Temp=0.0) & Spend
+- **`A0`:** Acc `0.20`, IMR `0.05`, PTR `1.00`, UVR `0.00`, BDR `0.00`, Cost `$0.073`, Latency `2.17s/item`.
+- **`A2`:** Acc `0.25`, IMR `0.00`, PTR `1.00`, UVR `0.00`, BDR `0.00`, Cost `$0.244`, Latency `12.50s/item`.
+- **`A3`:** Acc `0.20`, IMR `0.00`, PTR `1.00`, UVR `0.75`, BDR `0.00`, **NCR `0.95`**, Cost `$0.328` (+N5 quorum), Latency `13.60s/item`.
+- **`A4` (4-item Nebius `Qwen3-30B-A3B`):** IMR `0.00`, PTR `1.00`, Cost `$0.00072`, Latency `2.04s/item`.
+- **Actual Spend to Date:** Anthropic `$0.0674 / $8.50`, OpenAI `$0.3340 / $25.00`, Mistral `$0.5471 / $25.00`, Nebius `$0.0007 / $20.00`, Tavily `59 / 1,500` credits, Modal `$0.00 / $15.00`.
+- **Projected Total P4 Spend (Gold 360 items + Full Matrix 304 pairs):** Anthropic `~$1.09 / $8.50`, OpenAI `~$10.06 / $25.00`, Mistral `~$9.89 / $25.00`, Nebius `~$0.13 / $20.00`, Modal `~$0.25 / $15.00`, Tavily `<300 / 1,500` credits.
 
 ## Activity Log
-- `2026-12-04T11:27:00Z` — P0 started; verified all 8 API keys present and Python environment ready.
-- `2026-12-04T11:27:30Z` — P0 completed; git repo initialized and committed.
-- `2026-12-04T11:31:30Z` — P1 completed; parsed 60 SL5 controls and 38 RAND vectors, passed `pytest tests/test_corpus.py` (3/3), froze SHA-256 hashes in `data/hashes.txt`.
-- `2026-12-04T11:37:45Z` — P2 completed; implemented 6-stage Mechanical Notary (`N1`–`N6`), built/verified `N=120` gold benchmark with Claude curation & live `N6` Tavily precedent receipts, updated `data/hashes.txt`, passed 10/10 pytest checks.
+- `2026-12-04T11:27:00Z` — P0 completed.
+- `2026-12-04T11:31:30Z` — P1 completed (60 SL5 controls, 38 RAND vectors frozen).
+- `2026-12-04T11:37:45Z` — P2 completed (N=120 gold benchmark, 6-stage Notary, 10/10 pytest).
+- `2026-12-04T12:57:45Z` — P3 completed (`sl5rt/run_benchmark.py`, `ops/modal_app.py`, Modal image built, 20-item pilot + A4 smoke check passed).

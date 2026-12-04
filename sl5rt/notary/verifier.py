@@ -211,7 +211,11 @@ async def _mistral_judge(claim_payload: dict[str, Any], model: str = "mistral-la
         pt = getattr(usage, "prompt_tokens", 0) or 0
         ct = getattr(usage, "completion_tokens", 0) or 0
         _record_llm_spend("mistral", (pt * 2.0 + ct * 6.0) / 1_000_000)
-    text = resp.choices[0].message.content or "{}"
+    raw_c = resp.choices[0].message.content
+    if isinstance(raw_c, list):
+        text = "".join(getattr(b, "text", str(b)) for b in raw_c)
+    else:
+        text = raw_c or "{}"
     return _parse_judge_json("mistral", text)
 
 
