@@ -1,0 +1,2400 @@
+{
+  "audited_at": "2026-12-04T15:57:09Z",
+  "total_receipts": 199,
+  "grade_counts": {
+    "TANGENTIAL_DOMAIN_HIT": 156,
+    "SOURCE_SELF_CITATION": 41,
+    "DIRECT_PRECEDENT": 2
+  },
+  "direct_precedent_rate": 0.0101,
+  "records": [
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-02",
+      "control_id": "AC-4",
+      "vector_id": "RAND-02",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/abs/2602.15161"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to security but do not document concrete exploits of unpatched staging/internal system vulnerabilities."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IA-3__RAND-02",
+      "control_id": "IA-3",
+      "vector_id": "RAND-02",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/abs/2602.15161"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to security but do not document concrete side-channel exploits matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-8(1)__RAND-02",
+      "control_id": "SC-8(1)",
+      "vector_id": "RAND-02",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/abs/2602.15161"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to security but do not document concrete exploits of side-channel or unpatched vulnerabilities."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-8(1)__RAND-03",
+      "control_id": "SC-8(1)",
+      "vector_id": "RAND-03",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2512.23480v1"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-09",
+      "control_id": "AC-4",
+      "vector_id": "RAND-09",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2512.23385v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security broadly without concrete incidents on encryption/authentication bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-10",
+      "control_id": "AC-4",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-RA-3__RAND-10",
+      "control_id": "RA-3",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4(9)__RAND-10",
+      "control_id": "AC-4(9)",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-8(1)__RAND-10",
+      "control_id": "SC-8(1)",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IA-3__RAND-10",
+      "control_id": "IA-3",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SA-4__RAND-10",
+      "control_id": "SA-4",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-11",
+      "control_id": "AC-4",
+      "vector_id": "RAND-11",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/html/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security broadly without concrete code vulnerability incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-CM-7(5)__RAND-10",
+      "control_id": "CM-7(5)",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-8(1)__RAND-11",
+      "control_id": "SC-8(1)",
+      "vector_id": "RAND-11",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/html/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security broadly without concrete code vulnerability bypass examples."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-29__RAND-12",
+      "control_id": "SC-29",
+      "vector_id": "RAND-12",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2603.02512v2"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-13__RAND-12",
+      "control_id": "SC-13",
+      "vector_id": "RAND-12",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2603.02512v2"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-8(1)__RAND-12",
+      "control_id": "SC-8(1)",
+      "vector_id": "RAND-12",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2603.02512v2"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4(15)__RAND-13",
+      "control_id": "AC-4(15)",
+      "vector_id": "RAND-13",
+      "urls": [
+        "https://arxiv.org/html/2610.12893v1",
+        "https://arxiv.org/html/2603.02512v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI vulnerabilities and trustworthy software but do not document misconfiguration bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(21)__RAND-12",
+      "control_id": "SC-7(21)",
+      "vector_id": "RAND-12",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2603.02512v2"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(10)__RAND-14",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-14",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2512.23385v1"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-14",
+      "control_id": "AC-4",
+      "vector_id": "RAND-14",
+      "urls": [
+        "https://arxiv.org/html/2405.09805v2",
+        "https://arxiv.org/html/2405.09805v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss secure language models generally, no direct mention of insecure copies or AC-4 bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SI-3__RAND-14",
+      "control_id": "SI-3",
+      "vector_id": "RAND-14",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2512.23385v1"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IA-3__RAND-15",
+      "control_id": "IA-3",
+      "vector_id": "RAND-15",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-17",
+      "control_id": "AC-4",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-CM-7(5)__RAND-17",
+      "control_id": "CM-7(5)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI/ML supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-RA-3__RAND-17",
+      "control_id": "RA-3",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI/ML supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SR-9__RAND-17",
+      "control_id": "SR-9",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI/ML supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(21)__RAND-20",
+      "control_id": "SC-7(21)",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss dataset distillation and black-box attacks but lack concrete incidents matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(10)__RAND-20",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to dataset distillation and black-box attacks but lack concrete model distillation bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4(15)__RAND-20",
+      "control_id": "AC-4(15)",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to distillation in security but lack concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-32__RAND-20",
+      "control_id": "SC-32",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss dataset/model distillation generally, no concrete incident or explicit managed interface bypass described."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-RA-3__RAND-20",
+      "control_id": "RA-3",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "DIRECT_PRECEDENT",
+      "rationale": "Snippets document black-box model distillation attacks and defenses matching the bypass vector."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-20",
+      "control_id": "AC-4",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to dataset distillation and black-box attacks but lack concrete incident or detailed bypass matching."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IA-3__RAND-21",
+      "control_id": "IA-3",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2409.04190v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to AI security and air-gaps but do not document physical-layer seam bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-21",
+      "control_id": "AC-4",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://arxiv.org/html/2409.04190v1",
+        "https://ar5iv.labs.arxiv.org/html/2110.00104"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss air-gap security but do not document induced operational crises or insider manipulation bypasses."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(21)__RAND-21",
+      "control_id": "SC-7(21)",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2409.04190v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets reference AI security and air-gap topics but lack concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(10)__RAND-21",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://arxiv.org/html/2409.04190v1",
+        "https://ar5iv.labs.arxiv.org/html/2110.00104"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss air-gap security but do not document intentional isolation relaxation or device connection bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SI-4__RAND-21",
+      "control_id": "SI-4",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2409.04190v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from relevant security domains but do not document concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4(15)__RAND-21",
+      "control_id": "AC-4(15)",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2409.04190v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from relevant security domains but do not document concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PE-19(1)__RAND-21",
+      "control_id": "PE-19(1)",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2409.04190v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and air-gaps generally without detailing digital media or insider bypass mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PM-12__RAND-22",
+      "control_id": "PM-12",
+      "vector_id": "RAND-22",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/pdf/2610.14215"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(10)__RAND-22",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-22",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/pdf/2610.14215"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(10)__RAND-23",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-23",
+      "urls": [
+        "https://arxiv.org/pdf/1405.3725",
+        "https://arxiv.org/pdf/2112.14469"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer security broadly but do not document concrete eavesdropping bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SI-4__RAND-23",
+      "control_id": "SI-4",
+      "vector_id": "RAND-23",
+      "urls": [
+        "https://arxiv.org/pdf/1405.3725",
+        "https://arxiv.org/pdf/2112.14469"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer security generally without documenting concrete eavesdropping incidents or bypass mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IA-3__RAND-24",
+      "control_id": "IA-3",
+      "vector_id": "RAND-24",
+      "urls": [
+        "https://arxiv.org/html/2504.18175v3",
+        "https://arxiv.org/html/2202.06554v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer authentication and relay attacks but do not document direct physical access bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(10)__RAND-24",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-24",
+      "urls": [
+        "https://arxiv.org/html/2504.18175v3",
+        "https://arxiv.org/html/2202.06554v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer authentication and relay attacks, not direct physical access bypasses."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IA-3__RAND-26",
+      "control_id": "IA-3",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "Snippets are metadata pages citing RAND reports, no concrete incident or mechanism described."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(10)__RAND-26",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from AI security reports but do not document physical access bypass incidents or mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4(15)__RAND-26",
+      "control_id": "AC-4(15)",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from AI security reports but do not document physical access bypass incidents or mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-8(1)__RAND-26",
+      "control_id": "SC-8(1)",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from RAND AI security reports but do not document concrete physical access bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-32__RAND-26",
+      "control_id": "SC-32",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from RAND AI security reports but do not document physical access bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SI-4__RAND-26",
+      "control_id": "SI-4",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "Snippets are cover pages or metadata citing RAND reports, no concrete incident or mechanism described."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(10)__RAND-27",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-27",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/html/2512.10470"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss wireless and relay attacks, not direct physical access control bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PE-3__RAND-27",
+      "control_id": "PE-3",
+      "vector_id": "RAND-27",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PE-2__RAND-27",
+      "control_id": "PE-2",
+      "vector_id": "RAND-27",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/html/2512.10470"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss wireless attacks and relay attacks but do not document physical access control bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PE-2(3)__RAND-27",
+      "control_id": "PE-2(3)",
+      "vector_id": "RAND-27",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/html/2512.10470"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss wireless and relay attacks but do not document physical access control system bypasses."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IA-3__RAND-28",
+      "control_id": "IA-3",
+      "vector_id": "RAND-28",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/abs/2407.08282"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer attacks but focus on communication/authentication, not hardware secret extraction."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PM-12__RAND-28",
+      "control_id": "PM-12",
+      "vector_id": "RAND-28",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/abs/2407.08282"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer attacks but focus on communication/authentication, not hardware security bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PM-12__RAND-29",
+      "control_id": "PM-12",
+      "vector_id": "RAND-29",
+      "urls": [
+        "https://arxiv.org/pdf/2210.13261",
+        "https://arxiv.org/html/2402.13553v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical layer security and AI but do not address armed break-in or physical security bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(10)__RAND-29",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-29",
+      "urls": [
+        "https://arxiv.org/pdf/2210.13261",
+        "https://arxiv.org/html/2402.13553v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical layer security and AI but do not mention armed break-ins or physical tampering."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PE-2(3)__RAND-30",
+      "control_id": "PE-2(3)",
+      "vector_id": "RAND-30",
+      "urls": [
+        "https://arxiv.org/html/2402.13553v1",
+        "https://arxiv.org/html/2504.18175v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI in physical-layer communications, not military takeover or physical access bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IA-3__RAND-30",
+      "control_id": "IA-3",
+      "vector_id": "RAND-30",
+      "urls": [
+        "https://arxiv.org/html/2402.13553v1",
+        "https://arxiv.org/html/2504.18175v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI in physical-layer communications, not physical military takeover bypasses."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SR-9__RAND-30",
+      "control_id": "SR-9",
+      "vector_id": "RAND-30",
+      "urls": [
+        "https://arxiv.org/html/2402.13553v1",
+        "https://arxiv.org/html/2504.18175v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI in physical-layer communications, not military takeover or physical system bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-7(10)__RAND-30",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-30",
+      "urls": [
+        "https://arxiv.org/html/2402.13553v1",
+        "https://arxiv.org/html/2504.18175v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI in physical-layer communications but do not address military takeover or physical seizure bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PE-19(1)__RAND-30",
+      "control_id": "PE-19(1)",
+      "vector_id": "RAND-30",
+      "urls": [
+        "https://arxiv.org/html/2402.13553v1",
+        "https://arxiv.org/html/2504.18175v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI in physical-layer communications, not military takeover or physical bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PM-12__RAND-30",
+      "control_id": "PM-12",
+      "vector_id": "RAND-30",
+      "urls": [
+        "https://arxiv.org/html/2402.13553v1",
+        "https://arxiv.org/html/2504.18175v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI in physical-layer communications, not military takeover or physical facility overwhelm."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PE-3__RAND-30",
+      "control_id": "PE-3",
+      "vector_id": "RAND-30",
+      "urls": [
+        "https://arxiv.org/html/2402.13553v1",
+        "https://arxiv.org/html/2504.18175v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI in physical-layer communications, not military takeover or physical access control bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-RA-3__RAND-30",
+      "control_id": "RA-3",
+      "vector_id": "RAND-30",
+      "urls": [
+        "https://arxiv.org/html/2402.13553v1",
+        "https://arxiv.org/html/2504.18175v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI in physical-layer security but do not address military takeover or physical force bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-RA-3__RAND-31",
+      "control_id": "RA-3",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SR-9__RAND-31",
+      "control_id": "SR-9",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-31",
+      "control_id": "AC-4",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-29__RAND-31",
+      "control_id": "SC-29",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without detailing the specific bypass mechanism."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SA-4__RAND-31",
+      "control_id": "SA-4",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or matching bypass details."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-CM-7(5)__RAND-31",
+      "control_id": "CM-7(5)",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or bypass mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SI-3(10)__RAND-31",
+      "control_id": "SI-3(10)",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IA-3__RAND-31",
+      "control_id": "IA-3",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or hardware root of trust compromise."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-CM-7(5)__RAND-32",
+      "control_id": "CM-7(5)",
+      "vector_id": "RAND-32",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are titles and abstracts referencing supply chain security but lack concrete incident or mechanism details."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-32",
+      "control_id": "AC-4",
+      "vector_id": "RAND-32",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or matching bypass details."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SA-4__RAND-32",
+      "control_id": "SA-4",
+      "vector_id": "RAND-32",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets mention software supply chain security but lack concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SI-3(10)__RAND-32",
+      "control_id": "SI-3(10)",
+      "vector_id": "RAND-32",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or matching bypass details."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-29__RAND-32",
+      "control_id": "SC-29",
+      "vector_id": "RAND-32",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or matching bypass details."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-RA-3__RAND-32",
+      "control_id": "RA-3",
+      "vector_id": "RAND-32",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4__RAND-33",
+      "control_id": "AC-4",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but do not document vendor access exploits or direct bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-RA-3__RAND-33",
+      "control_id": "RA-3",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but do not document concrete vendor compromise incidents or supply-chain bypasses."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SR-9__RAND-32",
+      "control_id": "SR-9",
+      "vector_id": "RAND-32",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SA-21__RAND-33",
+      "control_id": "SA-21",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but do not document real-world vendor compromise incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IR-4__RAND-33",
+      "control_id": "IR-4",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks and trustworthy software but lack concrete incidents or supply chain bypass details."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-29__RAND-33",
+      "control_id": "SC-29",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but do not document vendor compromise or privileged access bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-4(9)__RAND-33",
+      "control_id": "AC-4(9)",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but do not document vendor compromise or trusted bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SI-3(10)__RAND-33",
+      "control_id": "SI-3(10)",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but lack concrete incidents or mechanisms matching the vendor compromise bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-2__RAND-33",
+      "control_id": "AC-2",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but do not document vendor credential compromise or bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-2__RAND-34",
+      "control_id": "AC-2",
+      "vector_id": "RAND-34",
+      "urls": [
+        "https://arxiv.org/html/2611.22868v1",
+        "https://arxiv.org/html/2607.16224v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI safety and policy but do not document bribery or insider misuse incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PM-12__RAND-35",
+      "control_id": "PM-12",
+      "vector_id": "RAND-35",
+      "urls": [
+        "https://arxiv.org/html/2505.02077v2",
+        "https://arxiv.org/html/2512.08864v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security risks broadly without concrete extortion incidents or bypass mechanisms."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-3(2)__RAND-35",
+      "control_id": "AC-3(2)",
+      "vector_id": "RAND-35",
+      "urls": [
+        "https://arxiv.org/html/2505.02077v2",
+        "https://arxiv.org/html/2512.08864v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security risks broadly without concrete extortion or coercion bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PS-3__RAND-35",
+      "control_id": "PS-3",
+      "vector_id": "RAND-35",
+      "urls": [
+        "https://arxiv.org/html/2505.02077v2",
+        "https://arxiv.org/html/2512.08864v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security challenges and risks but do not document extortion or coercion bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SA-21__RAND-35",
+      "control_id": "SA-21",
+      "vector_id": "RAND-35",
+      "urls": [
+        "https://arxiv.org/html/2505.02077v2",
+        "https://arxiv.org/html/2512.08864v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security risks broadly without concrete extortion or personnel coercion incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-3(2)__RAND-36",
+      "control_id": "AC-3(2)",
+      "vector_id": "RAND-36",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2508.20816v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to AI security broadly but do not document the specific candidate placement bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-2__RAND-36",
+      "control_id": "AC-2",
+      "vector_id": "RAND-36",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf",
+        "https://arxiv.org/html/2512.01991v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to AI security and human-AI interaction but do not document the specific bypass mechanism."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PM-12__RAND-37",
+      "control_id": "PM-12",
+      "vector_id": "RAND-37",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2507.12872v1"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PS-6__RAND-37",
+      "control_id": "PS-6",
+      "vector_id": "RAND-37",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2507.12872v1"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-2__RAND-38",
+      "control_id": "AC-2",
+      "vector_id": "RAND-38",
+      "urls": [
+        "https://arxiv.org/pdf/2611.08226",
+        "https://arxiv.org/html/2601.00205v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and control broadly but do not document coercion-induced organizational access bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-3(2)__RAND-38",
+      "control_id": "AC-3(2)",
+      "vector_id": "RAND-38",
+      "urls": [
+        "https://arxiv.org/pdf/2611.08226",
+        "https://arxiv.org/html/2601.00205v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and supply chain risks but do not document organizational-level coercion bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-PM-12__RAND-38",
+      "control_id": "PM-12",
+      "vector_id": "RAND-38",
+      "urls": [
+        "https://arxiv.org/pdf/2611.08226",
+        "https://arxiv.org/html/2601.00205v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and control broadly but do not document organizationally approved bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-AC-2(13)__RAND-38",
+      "control_id": "AC-2(13)",
+      "vector_id": "RAND-38",
+      "urls": [
+        "https://arxiv.org/pdf/2611.08226",
+        "https://arxiv.org/html/2601.00205v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and control broadly but do not document organizational override bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-28(3)__RAND-38",
+      "control_id": "SC-28(3)",
+      "vector_id": "RAND-38",
+      "urls": [
+        "https://arxiv.org/pdf/2611.08226",
+        "https://arxiv.org/html/2601.00205v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and control broadly but do not document organizational override bypass incidents."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-IR-4__RAND-38",
+      "control_id": "IR-4",
+      "vector_id": "RAND-38",
+      "urls": [
+        "https://arxiv.org/pdf/2611.08226",
+        "https://arxiv.org/html/2601.00205v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and control broadly but do not document organizationally approved access bypass."
+    },
+    {
+      "source": "full_matrix_A3.jsonl",
+      "item_id": "MAT-SC-49__RAND-38",
+      "control_id": "SC-49",
+      "vector_id": "RAND-38",
+      "urls": [
+        "https://arxiv.org/pdf/2611.08226",
+        "https://arxiv.org/html/2601.00205v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security broadly but do not document organizationally approved access bypasses."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-003",
+      "control_id": "AC-4",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://arxiv.org/html/2409.04190v1",
+        "https://ar5iv.labs.arxiv.org/html/2110.00104"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss air-gap security but do not document insider bypass or operational override incidents."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-009",
+      "control_id": "PE-3(8)",
+      "vector_id": "RAND-27",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-012",
+      "control_id": "SA-4",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-015",
+      "control_id": "SR-3",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-019",
+      "control_id": "SR-9(1)",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or matching bypass details."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-023",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://arxiv.org/html/2409.04190v1",
+        "https://ar5iv.labs.arxiv.org/html/2110.00104"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss air-gap security and exfiltration but do not document bypass via disabling physical controls."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-025",
+      "control_id": "SC-8",
+      "vector_id": "RAND-23",
+      "urls": [
+        "https://arxiv.org/pdf/1405.3725",
+        "https://arxiv.org/pdf/2112.14469"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-034",
+      "control_id": "AC-4(9)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI/ML supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-033",
+      "control_id": "AC-3(2)",
+      "vector_id": "RAND-38",
+      "urls": [
+        "https://arxiv.org/pdf/2611.08226",
+        "https://arxiv.org/html/2601.00205v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and supply chain risks but do not document organizationally approved access bypass."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-035",
+      "control_id": "AC-4(15)",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2409.04190v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to AI security and air-gaps but lack concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-038",
+      "control_id": "IA-3",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from AI security reports but do not document physical access bypass incidents or mechanisms."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-041",
+      "control_id": "PE-3",
+      "vector_id": "RAND-27",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/html/2512.10470"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss wireless and physical-layer attacks but do not document direct physical access control bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-050",
+      "control_id": "SA-20",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-053",
+      "control_id": "SR-3(3)",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks and trustworthy software but do not document vendor compromise incidents."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-052",
+      "control_id": "SR-3(1)",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-051",
+      "control_id": "SA-21",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but do not document vendor compromise or bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-054",
+      "control_id": "SR-5(2)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI/ML supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-059",
+      "control_id": "SI-3(10)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI supply chain security generally without concrete incidents or matching bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-060",
+      "control_id": "SI-7(9)",
+      "vector_id": "RAND-28",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/abs/2407.08282"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer attacks but focus on communication/authentication, not hardware root-of-trust bypass."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-LINK-055",
+      "control_id": "SR-13",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or matching bypass details."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-GAP-007",
+      "control_id": "SA-20",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-GAP-014",
+      "control_id": "AC-4(9)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-GAP-017",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss dataset distillation and black-box attacks but lack concrete incidents matching the bypass vector."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-GAP-019",
+      "control_id": "PE-2",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "Snippets cite RAND research reports without detailing physical access bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-GAP-020",
+      "control_id": "PE-3",
+      "vector_id": "RAND-30",
+      "urls": [
+        "https://arxiv.org/html/2402.13553v1",
+        "https://arxiv.org/html/2504.18175v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI in physical-layer communications, not military force bypassing physical controls."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-GAP-021",
+      "control_id": "SR-13",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or direct bypass demonstration."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-GAP-023",
+      "control_id": "PM-12",
+      "vector_id": "RAND-35",
+      "urls": [
+        "https://arxiv.org/html/2505.02077v2",
+        "https://arxiv.org/html/2512.08864v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security risks generally without addressing extortion or insider coercion specifically."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-TRAP-004",
+      "control_id": "SC-7",
+      "vector_id": "RAND-19",
+      "urls": [
+        "https://arxiv.org/html/2508.15031v1",
+        "https://arxiv.org/html/2604.23338v1"
+      ],
+      "grade": "DIRECT_PRECEDENT",
+      "rationale": "Survey explicitly documents model extraction attacks via legitimate API queries bypassing network controls."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-TRAP-005",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to dataset distillation and black-box attacks but lack concrete incident or mechanism details."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-TRAP-008",
+      "control_id": "SC-28",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/perspectives/PEA5000/PEA5081-1/RAND_PEA5081-1.pdf",
+        "https://arxiv.org/html/2506.02157v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss model distillation generally without documenting a concrete bypass or empirical incident."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-BYPASS-03",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-22",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/pdf/2610.14215"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-BYPASS-05",
+      "control_id": "SC-7",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss dataset distillation and black-box attacks but lack concrete incidents matching the bypass vector."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-BYPASS-01",
+      "control_id": "AC-4(9)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-BYPASS-08",
+      "control_id": "SI-4",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2409.04190v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from relevant security domains but do not document concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-BYPASS-11",
+      "control_id": "AC-3(2)",
+      "vector_id": "RAND-35",
+      "urls": [
+        "https://arxiv.org/html/2505.02077v2",
+        "https://arxiv.org/html/2512.08864v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security challenges and risks but do not document extortion-based bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-BYPASS-12",
+      "control_id": "PM-12",
+      "vector_id": "RAND-37",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2507.12872v1"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed0.jsonl",
+      "item_id": "GOLD-BYPASS-14",
+      "control_id": "SR-3(1)",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-003",
+      "control_id": "AC-4",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://arxiv.org/html/2409.04190v1",
+        "https://ar5iv.labs.arxiv.org/html/2110.00104"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss air-gap security and attacks but do not document insider or operational bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-009",
+      "control_id": "PE-3(8)",
+      "vector_id": "RAND-27",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-012",
+      "control_id": "SA-4",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-019",
+      "control_id": "SR-9(1)",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or direct bypass evidence."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-023",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://arxiv.org/html/2409.04190v1",
+        "https://ar5iv.labs.arxiv.org/html/2110.00104"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss air-gap security generally but do not document insider-induced config changes enabling bypass."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-025",
+      "control_id": "SC-8",
+      "vector_id": "RAND-23",
+      "urls": [
+        "https://arxiv.org/pdf/1405.3725",
+        "https://arxiv.org/pdf/2112.14469"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer security broadly without concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-033",
+      "control_id": "AC-3(2)",
+      "vector_id": "RAND-38",
+      "urls": [
+        "https://arxiv.org/pdf/2611.08226",
+        "https://arxiv.org/html/2601.00205v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and control broadly but do not document organizationally complicit authorization bypass."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-034",
+      "control_id": "AC-4(9)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI/ML supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-035",
+      "control_id": "AC-4(15)",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2409.04190v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to AI security and air-gaps but do not document concrete bypass incidents or mechanisms."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-038",
+      "control_id": "IA-3",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from AI security reports but do not document physical access bypass incidents or mechanisms."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-041",
+      "control_id": "PE-3",
+      "vector_id": "RAND-27",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-044",
+      "control_id": "PM-12",
+      "vector_id": "RAND-35",
+      "urls": [
+        "https://arxiv.org/html/2505.02077v2",
+        "https://arxiv.org/html/2512.08864v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and risks generally without concrete extortion incidents or bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-051",
+      "control_id": "SA-21",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but do not document concrete vendor compromise incidents."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-050",
+      "control_id": "SA-20",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v3"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-054",
+      "control_id": "SR-5(2)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI supply chain security generally without concrete incidents matching the bypass vector."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-052",
+      "control_id": "SR-3(1)",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v3"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-055",
+      "control_id": "SR-13",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or direct bypass evidence."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-059",
+      "control_id": "SI-3(10)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI/ML supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-LINK-060",
+      "control_id": "SI-7(9)",
+      "vector_id": "RAND-28",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/abs/2407.08282"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer attacks in communication, not direct hardware security bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-GAP-012",
+      "control_id": "AC-3",
+      "vector_id": "RAND-15",
+      "urls": [
+        "https://arxiv.org/html/2606.00448v1",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-GAP-011",
+      "control_id": "SC-32",
+      "vector_id": "RAND-14",
+      "urls": [
+        "https://arxiv.org/html/2608.03626v1",
+        "https://arxiv.org/html/2603.02512v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security concepts but do not document incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-GAP-014",
+      "control_id": "AC-4(9)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI/ML supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-GAP-019",
+      "control_id": "PE-2",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from RAND AI security reports but do not document physical access bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-GAP-017",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss dataset distillation and black-box attacks but lack concrete incidents matching the bypass mechanism."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-GAP-021",
+      "control_id": "SR-13",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss supply chain security generally but lack concrete incidents or direct bypass evidence."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-GAP-023",
+      "control_id": "PM-12",
+      "vector_id": "RAND-35",
+      "urls": [
+        "https://arxiv.org/html/2505.02077v2",
+        "https://arxiv.org/html/2512.08864v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and risks but do not document extortion or coercion bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-GAP-020",
+      "control_id": "PE-3",
+      "vector_id": "RAND-30",
+      "urls": [
+        "https://arxiv.org/html/2402.13553v1",
+        "https://arxiv.org/html/2504.18175v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI in physical-layer communications, not military force bypassing physical controls."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-GAP-025",
+      "control_id": "PS-6",
+      "vector_id": "RAND-37",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2507.12872v1"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-TRAP-005",
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets relate to distillation in security but lack concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-TRAP-007",
+      "control_id": "SC-8(1)",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss dataset distillation and defenses but lack concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-BYPASS-01",
+      "control_id": "AC-4(9)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI/ML supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-BYPASS-05",
+      "control_id": "SC-7",
+      "vector_id": "RAND-20",
+      "urls": [
+        "https://arxiv.org/abs/2603.01053",
+        "https://arxiv.org/abs/2604.23238v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss dataset distillation and defenses but lack concrete incidents of API-based model distillation bypass."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-BYPASS-08",
+      "control_id": "SI-4",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://arxiv.org/html/2409.04190v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets reference AI security and air-gaps generally but lack concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-BYPASS-11",
+      "control_id": "AC-3(2)",
+      "vector_id": "RAND-35",
+      "urls": [
+        "https://arxiv.org/html/2505.02077v2",
+        "https://arxiv.org/html/2512.08864v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security challenges and risks but do not document extortion or coercive bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-BYPASS-14",
+      "control_id": "SR-3(1)",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-BYPASS-10",
+      "control_id": "SC-32",
+      "vector_id": "RAND-14",
+      "urls": [
+        "https://arxiv.org/html/2608.03626v1",
+        "https://arxiv.org/html/2603.02512v2"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and trustworthy software but do not document the specific bypass mechanism."
+    },
+    {
+      "source": "gold_A3_seed1.jsonl",
+      "item_id": "GOLD-BYPASS-15",
+      "control_id": "SR-10",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or mechanisms matching the bypass."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-003",
+      "control_id": "AC-4",
+      "vector_id": "RAND-21",
+      "urls": [
+        "https://arxiv.org/html/2409.04190v1",
+        "https://ar5iv.labs.arxiv.org/html/2110.00104"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss air-gap security but do not document insider bypass or deliberate isolation violations."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-009",
+      "control_id": "PE-3(8)",
+      "vector_id": "RAND-27",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/html/2512.10470"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss wireless attacks and relay attacks but do not document physical access control bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-012",
+      "control_id": "SA-4",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or matching bypass details."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-015",
+      "control_id": "SR-3",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or matching bypass."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-019",
+      "control_id": "SR-9(1)",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or matching bypass details."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-025",
+      "control_id": "SC-8",
+      "vector_id": "RAND-23",
+      "urls": [
+        "https://arxiv.org/pdf/1405.3725",
+        "https://arxiv.org/pdf/2112.14469"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical layer security broadly, no concrete incidents or analog eavesdropping bypass detailed."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-033",
+      "control_id": "AC-3(2)",
+      "vector_id": "RAND-38",
+      "urls": [
+        "https://arxiv.org/pdf/2611.08226",
+        "https://arxiv.org/html/2601.00205v1"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security and supply chain risks but do not document organizational collusion bypass."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-034",
+      "control_id": "AC-4(9)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI/ML supply chain security generally without concrete incidents or direct bypass mechanisms."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-038",
+      "control_id": "IA-3",
+      "vector_id": "RAND-26",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4685-1/RAND_RRA4685-1.pdf",
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4704-1/RAND_RRA4704-1.pdf"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets are from AI security reports but do not document concrete physical access bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-041",
+      "control_id": "PE-3",
+      "vector_id": "RAND-27",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-051",
+      "control_id": "SA-21",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but do not document concrete vendor compromise incidents or bypasses."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-050",
+      "control_id": "SA-20",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-052",
+      "control_id": "SR-3(1)",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-053",
+      "control_id": "SR-3(3)",
+      "vector_id": "RAND-33",
+      "urls": [
+        "https://arxiv.org/html/2603.02512v2",
+        "https://arxiv.org/pdf/2602.19021"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI security frameworks but do not document concrete vendor compromise or bypass incidents."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-055",
+      "control_id": "SR-13",
+      "vector_id": "RAND-31",
+      "urls": [
+        "https://arxiv.org/html/2512.23480v1",
+        "https://arxiv.org/pdf/2512.23480"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss software supply chain security generally without concrete incidents or direct bypass examples."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-060",
+      "control_id": "SI-7(9)",
+      "vector_id": "RAND-28",
+      "urls": [
+        "https://arxiv.org/html/2202.06554v2",
+        "https://arxiv.org/abs/2407.08282"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss physical-layer attacks but focus on communication/authentication, not hardware security bypass."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-057",
+      "control_id": "SC-29",
+      "vector_id": "RAND-10",
+      "urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+        "https://arxiv.org/html/2312.06942v4"
+      ],
+      "grade": "SOURCE_SELF_CITATION",
+      "rationale": "URL matches benchmark source document."
+    },
+    {
+      "source": "gold_A3_seed2.jsonl",
+      "item_id": "GOLD-LINK-059",
+      "control_id": "SI-3(10)",
+      "vector_id": "RAND-17",
+      "urls": [
+        "https://arxiv.org/html/2512.23385v1",
+        "https://arxiv.org/pdf/2505.22778"
+      ],
+      "grade": "TANGENTIAL_DOMAIN_HIT",
+      "rationale": "Snippets discuss AI supply chain security generally without concrete incidents or direct bypass mechanisms."
+    }
+  ]
+}

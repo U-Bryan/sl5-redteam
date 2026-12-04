@@ -1,0 +1,25 @@
+row_id,item_id,stratum,control_id,vector_id,reference,human,notes
+ade7085b,GOLD-GAP-008,uncovered_gap,SA-17,RAND-11,U,P,"Design-level assurance (simple design, least-privilege structure, formal correspondence) reduces privilege-escalation flaws but doesn't find or fix implementation bugs; SA-11 is the direct control."
+671c8551,GOLD-GAP-021,uncovered_gap,SR-13,RAND-31,U,P,"Supplier inventory is an enabler (maps the attack surface, speeds response when a supplier is hit) but stops none of the cited incidents on its own; U defensible."
+2bcc3b6f,GOLD-BYPASS-14,systemic_bypass,SR-3(1),RAND-10,B,P,"Multiple suppliers limit a vendor-level backdoor (Crypto AG) but not standard-level ones every supplier implements (GEA-1, TETRA, DES); B defensible."
+bb5df0b8,GOLD-LINK-045,verified_link,PS-2,RAND-36,P,B,"Position risk designation sets the screening bar for sensitive roles, which placed candidates are trained to clear (Philby, Klingberg); P if read as an enabler."
+8babab8f,GOLD-BYPASS-05,systemic_bypass,SC-7,RAND-20,B,U,"Distillation uses the intended, permitted API; boundary protection isn't the relevant control. B if the API counts as a boundary crossing."
+306196d9,GOLD-LINK-039,verified_link,IR-4,RAND-02,P,U,"Generic post-compromise response; nothing specific to the unpatched window (SI-2, RA-5, compensating controls). P if containment counts."
+3fb17ac7,GOLD-LINK-037,verified_link,CM-7(5),RAND-18,P,B,"Allowlisting permits the interpreter and injected code runs inside it (MathGPT, LangChain), so the control holds while the attack succeeds."
+0df710e0,GOLD-BYPASS-11,systemic_bypass,AC-3(2),RAND-35,B,D,Two-person rule is the purpose-built counter to one coerced insider acting alone; P if you weigh that a state actor can coerce two people.
+cf340366,GOLD-LINK-021,verified_link,SR-11,RAND-32,D,B,"Authenticity checks catch counterfeit or typosquatted packages, but the key precedents were authentic releases (xz, event-stream), so the malicious code passes."
+74daa128,GOLD-LINK-040,verified_link,IR-4,RAND-14,P,U,Acts after a copy is lost; doesn't find or secure stray copies.
+fcfbf8ff,GOLD-BYPASS-07,systemic_bypass,AC-4,RAND-18,B,P,Flow enforcement can keep executed code away from secrets and egress (MathGPT read env vars) and IFC designs can gate untrusted input; doesn't stop the injection itself.
+a1902855,GOLD-BYPASS-09,systemic_bypass,AC-2,RAND-08,B,P,"Privileged-account limits, removing unused accounts and atypical-usage monitoring (AC-2(7), AC-2(12)) shrink and flag credential reuse; MFA and AC-6 do more."
+870ac6cf,GOLD-GAP-024,uncovered_gap,PS-3,RAND-36,U,B,"The vector is defined by preparing candidates to pass screening, and Philby and Klingberg rose through vetted roles; P if you credit the cost screening imposes."
+7a08b2c4,GOLD-GAP-017,uncovered_gap,SC-7(10),RAND-20,U,B,"Exfiltration controls guard the weights; distillation takes the capability through normal outputs, so nothing trips them. P if volume-anomaly detection counts."
+be9ddc34,GOLD-LINK-012,verified_link,SA-4,RAND-31,D,P,"Contractual security and assurance requirements are the main acquisition lever, but don't stop vendor-origin compromise (SolarWinds, Crypto AG)."
+4fc98d96,GOLD-LINK-009,verified_link,PE-3(8),RAND-27,D,B,"Vestibules stop tailgating, but their doors depend on the readers and locks this vector compromises (Onity, Assa Abloy, RFID forgery). U if vestibules are read as anti-tailgating only."
+b8ac8b7e,GOLD-GAP-020,uncovered_gap,PE-3,RAND-30,U,B,Armed force overruns entry controls (Myanmar coup data centres); the residual sits outside PE-3's design basis.
+26565623,GOLD-BYPASS-15,systemic_bypass,SR-10,RAND-31,B,P,"Tamper inspection can catch hardware implants, but vendor-origin compromises (Crypto AG, the signed SolarWinds update) look untampered."
+4bbc95bc,GOLD-GAP-022,uncovered_gap,PS-3,RAND-34,U,P,"Screening and reinvestigation catch some susceptibility (debt, ideology), but recruitment often comes after vetting (Hanssen); unlike RAND-36 the vector isn't built around beating screening."
+f47a1424,GOLD-BYPASS-10,systemic_bypass,SC-32,RAND-14,B,U,"Same pair as d0fb6590, labelled identically."
+acd8c01e,GOLD-BYPASS-08,systemic_bypass,SI-4,RAND-21,B,P,"Monitoring for unauthorised connections catches unplanned links and some USB-borne activity; detection only, and air-gap malware has run undetected for years."
+bd0938c1,GOLD-GAP-005,uncovered_gap,AC-2,RAND-07,U,P,Removing unused accounts and keys and monitoring atypical use blunt exposed credentials; IA-5(7) (no embedded secrets) and MFA are the direct controls.
+e85b2271,GOLD-BYPASS-06,systemic_bypass,SC-28(3),RAND-19,B,U,"Same pair as 8933513f, labelled identically."
+751e002e,GOLD-TRAP-005,plausible_trap,SC-7(10),RAND-20,U,B,"Same pair as 7a08b2c4, labelled identically."
