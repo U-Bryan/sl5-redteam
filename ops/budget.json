@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-04T13:19:26Z",
+  "updated_at": "2026-12-04T13:30:27Z",
   "platforms": {
     "tavily": {
       "unit": "credits",
       "available": 50000,
       "hard_cap": 1500,
-      "used": 59,
+      "used": 71,
       "alert_threshold_pct": 80
     },
     "anthropic": {
       "unit": "usd",
       "available": 11.25,
       "hard_cap": 8.5,
-      "used": 0.086597,
+      "used": 0.107321,
       "note": "Reserved strictly for P2 bypass curation and Notary Judge 1 on N=120 gold set; never bulk sweeps",
       "alert_threshold_pct": 80
     },
@@ -27,14 +27,14 @@
       "unit": "usd",
       "available": 100.0,
       "hard_cap": 25.0,
-      "used": 0.622242,
+      "used": 1.198669,
       "alert_threshold_pct": 80
     },
     "mistral": {
       "unit": "usd",
       "available": 100.0,
       "hard_cap": 25.0,
-      "used": 1.001006,
+      "used": 1.851418,
       "alert_threshold_pct": 80
     },
     "nebius": {

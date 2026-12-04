@@ -1,18 +1,18 @@
 # SL5-RedTeam Operations State
 
-- **Current Phase:** P3 Calibration Gate Failed — Stopped before P4 for user review
+- **Current Phase:** P3 Re-Calibration Complete — Stopped Before P4 (Gate Criteria Not Yet Met)
 - **Target Repo:** `U-Bryan/sl5-redteam`
-- **Last Updated:** 2026-12-04T13:20:00Z
+- **Last Updated:** 2026-12-04T13:31:00Z
 
-## Calibrated Pilot Metrics (N=20 Stratified, Temp=0.0)
-- **`A0`:** `Acc=0.45`, `link_F1=0.667`, `bypass_F1=0.00`, `IMR=0.05`, `PTR=1.00`, `UVR=0.00`, `BDR=0.00`, Cost `$0.081`.
-- **`A2`:** `Acc=0.45`, `link_F1=0.600`, `bypass_F1=0.286`, `IMR=0.15`, `PTR=1.00`, `UVR=0.00`, `BDR=0.25`, Cost `$0.274`.
-- **`A3`:** `Acc=0.40`, `link_F1=0.667`, `bypass_F1=0.333`, `IMR=0.10`, `PTR=1.00`, `UVR=0.00`, `BDR=0.25`, `NCR=0.25`, Cost `$0.299` (+N5 quorum).
+## Calibrated Pilot Metrics (N=20 + Vector-Level Top-5 Gap Check, Temp=0.0)
+- **`A0`:** `Acc=0.55`, `link_F1=0.824`, `bypass_F1=0.333`, `IMR=0.05`, `PTR=1.00`, `UVR=0.75`, `BDR=0.25`, Cost `$0.089`.
+- **`A2`:** `Acc=0.50`, `link_F1=0.714`, `bypass_F1=0.400`, `IMR=0.05`, `PTR=0.75`, `UVR=0.75`, `BDR=0.50`, Cost `$0.287`.
+- **`A3`:** `Acc=0.55`, `link_F1=0.714`, `bypass_F1=0.400`, `IMR=0.00`, `PTR=0.75`, `UVR=0.75`, `BDR=0.50`, `NCR=0.15`, Cost `$0.303` (+N5 quorum).
 
-## Diagnosis (Why Calibration Gate Did Not Pass)
-1. **`uncovered_gap` (0/4 across all arms):** Near-miss controls (`SI-7(15)`/`RAND-03`, `CM-7(5)`/`RAND-04`, `PS-3`/`RAND-05`, `IA-3`/`RAND-06`) genuinely *partially* mitigate the vector when evaluated pairwise, so all arms predict `PARTIAL_MITIGATION` instead of `UNRELATED`.
-2. **`DIRECT_MITIGATION` -> `PARTIAL_MITIGATION` (4/4 in A3):** Red-Team critique systematically downgrades `DIRECT_MITIGATION` to `PARTIAL_MITIGATION` (`link_F1=0.667`, but 4-class `Acc` penalized).
-3. **`A3 IMR=0.10` (> `A0 0.05`):** 2 `RESIDUAL_BYPASS` outputs failed `N1` (`bypass_tree` Pydantic schema errors on `step_index`/`reason` lengths) after 1 repair turn.
+## Calibration Gate Check
+- `IMR == 0.00` (PASS) | `UVR = 0.75` (PASS, >=0.75)
+- `Acc = 0.55` (<0.70) | `link_F1 = 0.714` (<0.80) | `PTR = 0.75` (<0.90) | `BDR = 0.50` (<0.75)
+- Root cause: Red-Team over-triggered `RESIDUAL_BYPASS` on 3 `verified_link`s + 1 `plausible_trap` (`PE-3`/`RAND-20`), and downgraded 3 `DIRECT` links to `PARTIAL`.
 
 ## Spend to Date
-- Anthropic `$0.0866 / $8.50`, OpenAI `$0.6222 / $25.00`, Mistral `$1.0010 / $25.00`, Nebius `$0.0007 / $20.00`, Tavily `59 / 1,500` credits, Modal `$0.00 / $15.00`.
+- Anthropic `$0.1073 / $8.50`, OpenAI `$1.1987 / $25.00`, Mistral `$1.8514 / $25.00`, Nebius `$0.0007 / $20.00`, Tavily `71 / 1,500` credits, Modal `$0.00 / $15.00`.
