@@ -1,15 +1,15 @@
 {
-  "current_phase": "P5_DONE_WAIT_P6",
-  "status": "awaiting_p6",
-  "updated_at": "2026-12-04T15:59:00Z",
+  "current_phase": "P6_DONE_WAIT_P7",
+  "status": "awaiting_p7",
+  "updated_at": "2026-12-04T17:12:00Z",
   "phases": {
     "P0": {"status": "done"},
     "P1": {"status": "done"},
     "P2": {"status": "done"},
     "P3": {"status": "done"},
-    "P4": {"status": "done", "notes": "15x120=1,800 gold rows + 304 full_matrix rows complete"},
-    "P5": {"status": "done", "notes": "N5 backfill, N6b entailment, White Circle (150/150), p5_validity.py, and paper_package/data/ exported"},
-    "P6": {"status": "pending"},
+    "P4": {"status": "done"},
+    "P5": {"status": "done"},
+    "P6": {"status": "done", "notes": "uvr_f1 synthesis, duplicate & adjudicated sensitivity audits, 4 verified 300-DPI figures, 3,466-word PAPER.md verified by verify_paper.py"},
     "P7": {"status": "pending"}
   },
   "resolved_models": {
@@ -24,6 +24,7 @@
     "sl5_control_count": 60,
     "rand_vector_count": 38,
     "gold_benchmark_count": 120,
+    "gold_unique_pairs": 102,
     "heldout_n": 100,
     "pilot_dev_n": 20
   }

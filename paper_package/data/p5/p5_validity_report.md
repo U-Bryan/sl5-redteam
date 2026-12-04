@@ -1,10 +1,11 @@
 # P5 validity report
 
-Records: 2160 pair-level, 0 vector-level. Splits: heldout n=100, pilot_dev n=20, all n=120.
+Records: 2160 pair-level, 684 vector-level. Splits: heldout n=100, pilot_dev n=20, all n=120.
 
 ## Warnings
 
 - A4n's N5 quorum contains frontier judges: H5 is 'open-weight generator + frontier-judge Notary', not an open-weight system.
+- Vector-level gold_uncovered not logged; derived heuristically from the gold file.
 
 ## 1. Completeness (all items)
 
@@ -51,18 +52,31 @@ Paired item-level randomisation test (two-sided; exact when <=12 items differ). 
 
 | H | metric | treatment | vs control(s) | p (IUT) | p (Holm) | verdict |
 |---|---|---|---|---|---|---|
-| H1 | imr | A3|gpt-4.1+mistral-large-latest+Notary | A0|gpt-4.1: Δ=-0.077  [-0.12, -0.04] d=55 p=0.0015 (MC 10000) rel=0.88 | 0.0015 | 0.0150 | NOT SUPPORTED (Holm p=0.015 >= 0.01) |
-| H2 | ptr | A3|gpt-4.1+mistral-large-latest+Notary | A0|gpt-4.1: Δ=0.104  [-0.08, 0.31] d=55 p=0.5009 (MC 10000) | 0.5009 | 1.0000 | NOT SUPPORTED (Holm p=1 >= 0.05) |
-| H2 | ptr | A3|gpt-4.1+mistral-large-latest+Notary | A1|gpt-4.1: Δ=0.250  [0.02, 0.50] d=44 p=0.0810 (MC 10000) | 0.0810 | 0.5669 | NOT SUPPORTED (Holm p=0.567 >= 0.05) |
-| H2 | uvr_f1 | A3 |  | — | — | NOT RUN (arm or metric missing) |
-| H2 | uvr_f1 | A3 |  | — | — | NOT RUN (arm or metric missing) |
-| H3 | bdr | A2|gpt-4.1+mistral-large-latest | A0|gpt-4.1: Δ=0.333  [0.12, 0.58] d=45 p=0.0633 (MC 10000) | 0.0633 | 0.5642 | NOT SUPPORTED (Holm p=0.564 >= 0.01) |
-| H3 | bdr | A3|gpt-4.1+mistral-large-latest+Notary | A0|gpt-4.1: Δ=0.333  [0.06, 0.61] d=55 p=0.0933 (MC 10000) | 0.0933 | 0.5669 | NOT SUPPORTED (Holm p=0.567 >= 0.01) |
-| H3 | bypass_p | A3|gpt-4.1+mistral-large-latest+Notary | A2|gpt-4.1+mistral-large-latest: Δ=0.009  [-0.04, 0.06] d=50 p=0.7911 (MC 10000) | 0.7911 | 1.0000 | NOT SUPPORTED (Holm p=1 >= 0.01) |
-| H4 | fleiss_kappa | A3|gpt-4.1+mistral-large-latest+Notary | A0|gpt-4.1: Δ=-0.101  [-0.21, 0.00] d=55 p=0.0627 (MC 10000) | 0.0627 | 0.5642 | NOT SUPPORTED (wrong direction vs >=1 control) |
-| H4 | fleiss_kappa | A3|gpt-4.1+mistral-large-latest+Notary | A2|gpt-4.1+mistral-large-latest: Δ=-0.044  [-0.13, 0.04] d=50 p=0.2824 (MC 10000) | 0.2824 | 1.0000 | NOT SUPPORTED (wrong direction vs >=1 control) |
-| H5 | imr | A4n|Qwen/Qwen3-30B-A3B-Instruct-2507 | A0|gpt-4.1: Δ=0.010  [-0.05, 0.07] d=57 p=0.8393 (MC 10000) | 0.8393 | 1.0000 | NOT SUPPORTED (wrong direction vs >=1 control) |
-| H5 | ptr | A4n|Qwen/Qwen3-30B-A3B-Instruct-2507 | A0|gpt-4.1: Δ=0.104  [-0.12, 0.33] d=57 p=0.6264 (MC 10000) | 0.6264 | 1.0000 | NOT SUPPORTED (Holm p=1 >= 0.05) |
+| H1 | imr | A3|gpt-4.1+mistral-large-latest+Notary | A0|gpt-4.1: Δ=-0.077  [-0.12, -0.04] d=55 p=0.0014 (MC 10000) rel=0.88 | 0.0014 | 0.0168 | NOT SUPPORTED (Holm p=0.0168 >= 0.01) |
+| H2 | ptr | A3|gpt-4.1+mistral-large-latest+Notary | A0|gpt-4.1: Δ=0.104  [-0.08, 0.31] d=55 p=0.5019 (MC 10000) | 0.5019 | 1.0000 | NOT SUPPORTED (Holm p=1 >= 0.05) |
+| H2 | ptr | A3|gpt-4.1+mistral-large-latest+Notary | A1|gpt-4.1: Δ=0.250  [0.02, 0.50] d=44 p=0.0846 (MC 10000) | 0.0846 | 0.7613 | NOT SUPPORTED (Holm p=0.761 >= 0.05) |
+| H2 | uvr_f1 | A3|gpt-4.1+mistral-large-latest+Notary | A0|gpt-4.1: Δ=0.129  [0.04, 0.22] d=4 p=0.1250 (exact 2^4) | 0.1250 | 0.8750 | UNTESTABLE AT a=0.05 (only 4 items differ; min p=0.125) |
+| H2 | uvr_f1 | A3|gpt-4.1+mistral-large-latest+Notary | A1|gpt-4.1: Δ=0.030  [0.00, 0.11] d=1 p=1.0000 (exact 2^1) | 1.0000 | 1.0000 | UNTESTABLE AT a=0.05 (only 1 items differ; min p=1) |
+| H3 | bdr | A2|gpt-4.1+mistral-large-latest | A0|gpt-4.1: Δ=0.333  [0.12, 0.58] d=45 p=0.0650 (MC 10000) | 0.0650 | 0.7149 | NOT SUPPORTED (Holm p=0.715 >= 0.01) |
+| H3 | bdr | A3|gpt-4.1+mistral-large-latest+Notary | A0|gpt-4.1: Δ=0.333  [0.06, 0.61] d=55 p=0.0956 (MC 10000) | 0.0956 | 0.7647 | NOT SUPPORTED (Holm p=0.765 >= 0.01) |
+| H3 | bypass_p | A3|gpt-4.1+mistral-large-latest+Notary | A2|gpt-4.1+mistral-large-latest: Δ=0.009  [-0.04, 0.06] d=50 p=0.7936 (MC 10000) | 0.7936 | 1.0000 | NOT SUPPORTED (Holm p=1 >= 0.01) |
+| H4 | fleiss_kappa | A3|gpt-4.1+mistral-large-latest+Notary | A0|gpt-4.1: Δ=-0.101  [-0.21, 0.00] d=55 p=0.0665 (MC 10000) | 0.0665 | 0.7149 | NOT SUPPORTED (wrong direction vs >=1 control) |
+| H4 | fleiss_kappa | A3|gpt-4.1+mistral-large-latest+Notary | A2|gpt-4.1+mistral-large-latest: Δ=-0.044  [-0.13, 0.04] d=50 p=0.2782 (MC 10000) | 0.2782 | 1.0000 | NOT SUPPORTED (wrong direction vs >=1 control) |
+| H5 | imr | A4n|Qwen/Qwen3-30B-A3B-Instruct-2507 | A0|gpt-4.1: Δ=0.010  [-0.05, 0.07] d=57 p=0.8387 (MC 10000) | 0.8387 | 1.0000 | NOT SUPPORTED (wrong direction vs >=1 control) |
+| H5 | ptr | A4n|Qwen/Qwen3-30B-A3B-Instruct-2507 | A0|gpt-4.1: Δ=0.104  [-0.12, 0.33] d=57 p=0.6237 (MC 10000) | 0.6237 | 1.0000 | NOT SUPPORTED (Holm p=1 >= 0.05) |
+
+## 5. UVR at vector level
+
+Vectors: 13 gold-uncovered, 5 gold-covered (gold derived heuristically from the gold file).
+
+| config | uvr_f1 | uvr_recall | uvr_precision | covered_spec |
+|---|---|---|---|---|
+| A0|gpt-4.1 | 0.286 [0.00, 0.53] | 0.179 [0.00, 0.38] | 0.700 [0.18, 1.00] | 0.800 [0.40, 1.00] |
+| A1|gpt-4.1 | 0.385 [0.09, 0.63] | 0.256 [0.05, 0.49] | 0.769 [0.33, 1.00] | 0.800 [0.40, 1.00] |
+| A2|gpt-4.1+mistral-large-latest | 0.415 [0.12, 0.67] | 0.282 [0.08, 0.54] | 0.786 [0.40, 1.00] | 0.800 [0.40, 1.00] |
+| A3|gpt-4.1+mistral-large-latest+Notary | 0.415 [0.13, 0.66] | 0.282 [0.08, 0.51] | 0.786 [0.40, 1.00] | 0.800 [0.40, 1.00] |
+| A4n|Qwen/Qwen3-30B-A3B-Instruct-2507 | 0.286 [0.00, 0.55] | 0.179 [0.00, 0.38] | 0.700 [0.10, 1.00] | 0.800 [0.40, 1.00] |
+| A4u|Qwen/Qwen3-30B-A3B-Instruct-2507 | 0.133 [0.00, 0.38] | 0.077 [0.00, 0.23] | 0.500 [0.00, 1.00] | 0.800 [0.40, 1.00] |
 
 ## 6. The Notary as a certifier
 
@@ -70,9 +84,9 @@ Rejected claims are abstentions, not evidence of UNRELATED. Compare certified ac
 
 | certifier | coverage | certified acc | acc (abstain→U) | A0 acc at same coverage | Δ [95% CI] |
 |---|---|---|---|---|---|
-| A3|gpt-4.1+mistral-large-latest+Notary | 0.943 | 0.466 | 0.470 | 0.553 | -0.087 [-0.18, 0.00] |
-| A4n|Qwen/Qwen3-30B-A3B-Instruct-2507 | 0.880 | 0.515 | 0.543 | 0.580 | -0.064 [-0.18, 0.06] |
-| A2+mechN1-4|gpt-4.1+mistral-large-latest | 0.910 | 0.509 | 0.530 | 0.560 | -0.051 [-0.13, 0.02] |
+| A3|gpt-4.1+mistral-large-latest+Notary | 0.943 | 0.466 | 0.470 | 0.564 | -0.097 [-0.18, 0.00] |
+| A4n|Qwen/Qwen3-30B-A3B-Instruct-2507 | 0.880 | 0.515 | 0.543 | 0.568 | -0.053 [-0.18, 0.06] |
+| A2+mechN1-4|gpt-4.1+mistral-large-latest | 0.910 | 0.509 | 0.530 | 0.571 | -0.062 [-0.14, 0.02] |
 
 ## 7. Notary audit (claim level)
 

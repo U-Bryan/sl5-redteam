@@ -1177,6 +1177,24 @@ def cmd_analyze(a):
     recs, skipped = load_records(a.results)
     pair = [r for r in recs if r["level"] == "pair"]
     vec = [r for r in recs if r["level"] == "vector"]
+    if not vec and pair:
+        # Synthesize one vector-level record per (arm, model, seed, vector_id)
+        by_amsv = defaultdict(list)
+        for r in pair:
+            vid = r.get("vector_id") or (gold.get(r["item_id"], {}).get("vector_id"))
+            if vid:
+                by_amsv[(r["arm"], r["model"], r["seed"], str(vid))].append(norm_label(r["pred"]))
+        for (arm, model, seed, vid), preds in sorted(by_amsv.items()):
+            valid_preds = [p for p in preds if p is not None]
+            if valid_preds:
+                vec.append({
+                    "level": "vector",
+                    "vector_id": vid,
+                    "arm": arm,
+                    "model": model,
+                    "seed": seed,
+                    "pred_uncovered": not any(p in (D, P) for p in valid_preds),
+                })
     warns = []
     if skipped:
         warns.append(f"{skipped} raw records skipped by adapt_record() (no arm / item_id).")

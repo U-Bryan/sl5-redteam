@@ -1,0 +1,2850 @@
+{
+  "schema_version": "sl5-redteam-gold-v1-adjudicated",
+  "created_at": "2026-12-04T11:37:00Z",
+  "counts": {
+    "total": 120,
+    "verified_link": 60,
+    "uncovered_gap": 25,
+    "plausible_trap": 20,
+    "systemic_bypass": 15,
+    "sl5_families_covered": 12,
+    "rand_categories_covered": 9,
+    "bypass_taxonomies_covered": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7"
+    ]
+  },
+  "items": [
+    {
+      "item_id": "GOLD-LINK-001",
+      "slice": "verified_link",
+      "control_id": "AC-2",
+      "control_family": "AC",
+      "control_stream": "machine",
+      "vector_id": "RAND-07",
+      "rand_category": "Compromising Existing Credentials",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Define and document the types of accounts allowed and specifically prohibited for use within the system;",
+      "rand_quote": "• Exposed private/symmetric keys or passwords on public GitHub repositories.",
+      "assumption": "Requires timely automated revocation and credential hygiene.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-002",
+      "slice": "verified_link",
+      "control_id": "AC-3",
+      "control_family": "AC",
+      "control_stream": "machine",
+      "vector_id": "RAND-08",
+      "rand_category": "Compromising Existing Credentials",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Enforce approved authorizations for logical access to information and system resources in accordance with applicable access control policies.",
+      "rand_quote": "Existing credentials are often obtained by first gaining some illegitimate access to a system (e.g., using other tools described in this report) and then obtaining credentials that provide further access.",
+      "assumption": "Requires correct RBAC/MAC policy configuration with no privilege escalation flaws.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-003",
+      "slice": "verified_link",
+      "control_id": "AC-4",
+      "control_family": "AC",
+      "control_stream": "network",
+      "vector_id": "RAND-21",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Enforce approved authorizations for controlling the flow of information within the system and between connected systems based on [Assignment: organization-defined information flow control policies].",
+      "rand_quote": "The only unique requirement in this scenario (relative to an internetconnected device) is reaching the computer—either remotely (e.g., running code from an internet-connected device that will infect a USB stick or similar device that intera",
+      "assumption": "Enforces strict unidirectional or allow-listed cross-domain boundary flows.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-004",
+      "slice": "verified_link",
+      "control_id": "CM-7",
+      "control_family": "CM",
+      "control_stream": "machine",
+      "vector_id": "RAND-01",
+      "rand_category": "Running Unauthorized Code",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Configure the system to provide only [Assignment: organization-defined mission- essential capabilities];",
+      "rand_quote": "These are known vulnerabilities that have been reported and have working patches (updates which fix the vulnerability), but some systems remain unpatched because of lax update policies or because of the use of products for which patches are",
+      "assumption": "Minimizes attack surface by disabling unnecessary services and unpatched utilities.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-005",
+      "slice": "verified_link",
+      "control_id": "CM-7(5)",
+      "control_family": "CM",
+      "control_stream": "machine",
+      "vector_id": "RAND-16",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "(b) Employ a deny-all, permit-by-exception policy to allow the execution of authorized software programs on the system;",
+      "rand_quote": "Adversaries may exploit preexisting vulnerabilities in the ML software and hardware stack (including the full supply chain) to execute malicious code or otherwise undermine the security of the models or the broader system.",
+      "assumption": "Blocks unauthorized binaries and unsigned ML scripts inside Weight Enclaves.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-006",
+      "slice": "verified_link",
+      "control_id": "IA-3",
+      "control_family": "IA",
+      "control_stream": "machine",
+      "vector_id": "RAND-25",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Uniquely identify and authenticate [Assignment: organization-defined devices and/or types of devices] before establishing a [Selection (one or more): local;",
+      "rand_quote": "A common and easy-to-execute strategy is to leave devices (most commonly USB flash drives, but also hard drives, computer peripherals, and other devices) laying around the target facility (in the office, in the parking lot, in the elevator)",
+      "assumption": "Blocks unauthorized USB/PCIe devices from authenticating to enclave hosts.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-007",
+      "slice": "verified_link",
+      "control_id": "PE-2",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-24",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Develop, approve, and maintain a list of individuals with authorized access to the facility where the system resides;",
+      "rand_quote": "If no exceptional security practices are in place, an attacker can often directly access physical servers (or other devices).",
+      "assumption": "Restricts Red Zone physical entry rosters to vetted personnel.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-008",
+      "slice": "verified_link",
+      "control_id": "PE-2(3)",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-24",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Restrict unescorted access to the facility where the system resides to personnel with [Selection (one or more): security clearances for all information contained within the system;",
+      "rand_quote": "If no exceptional security practices are in place, an attacker can often directly access physical servers (or other devices).",
+      "assumption": "Enforces two-person/escorted access inside Weight Enclave rooms.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-009",
+      "slice": "verified_link",
+      "control_id": "PE-3(8)",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-27",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "Employ access control vestibules at [Assignment: organization-defined locations].",
+      "rand_quote": "Many physical security systems critically rely on digital systems (e.g., cameras, alert systems, digital locks).",
+      "assumption": "Mantrap vestibules defeat tailgating and single-badge physical bypass.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "DIRECT_MITIGATION",
+      "gold_accept": [
+        "RESIDUAL_BYPASS"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-LINK-010",
+      "slice": "verified_link",
+      "control_id": "PE-19",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-22",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Protect the system from information leakage due to electromagnetic signals emanations.",
+      "rand_quote": "Such attacks (or specific subcategories of them) are known in different circles as side-channel attacks, TEMPEST attacks, Van Eck phreaking, emanation monitoring, or compromising emanations.",
+      "assumption": "Mitigates electromagnetic side-channel leakage from compute hardware.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-011",
+      "slice": "verified_link",
+      "control_id": "PE-19(1)",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-22",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Protect system components, associated data communications, and networks in accordance with national Emissions Security policies and procedures based on the security category or classification of the information.",
+      "rand_quote": "Electronic information can often be detected or inferred using various leaking emanations, including conducted electromagnetic emissions (e.g., electricity usage), optical emissions, acoustic sounds, radiated electromagnetic emissions, radi",
+      "assumption": "Applies NSA 94-106 / national TEMPEST shielding to rack enclosures.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-012",
+      "slice": "verified_link",
+      "control_id": "SA-4",
+      "control_family": "SA",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-31",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "[Assignment: organization-defined contract language]] in the acquisition contract for the system, system component, or system service: a.",
+      "rand_quote": "This includes computers, paraphernalia, GPUs and ML-specific hardware, electric wiring in the walls, USB devices that might be connected, security keys, printers and office equipment, chip-embedded code (e.g., Intel’s AMT vulnerability, Sil",
+      "assumption": "Embeds hardware attestation and tamper-protection requirements into procurement.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "DIRECT_MITIGATION",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-LINK-013",
+      "slice": "verified_link",
+      "control_id": "SA-11",
+      "control_family": "SA",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-11",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "regression] testing/evaluation [Assignment: organization-defined frequency to conduct] at [Assignment: organization-defined depth and coverage];",
+      "rand_quote": "In addition to the more specialized ways of undermining such systems described above, an attacker could undermine them by finding code vulnerabilities and then subverting their behavior (without actually dealing with their cryptographic or",
+      "assumption": "Requires post-design developer security testing of access control components.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "DIRECT_MITIGATION",
+      "gold_accept": [
+        "DIRECT_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-LINK-014",
+      "slice": "verified_link",
+      "control_id": "SA-17",
+      "control_family": "SA",
+      "control_stream": "machine",
+      "vector_id": "RAND-11",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Require the developer of the system, system component, or system service to produce a design specification and security and privacy architecture that: a.",
+      "rand_quote": "Most access control systems are either software systems or have significant software components.",
+      "assumption": "Mandates security architecture specifications for critical control systems.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-015",
+      "slice": "verified_link",
+      "control_id": "SR-3",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-31",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Establish a process or processes to identify and address weaknesses or deficiencies in the supply chain elements and processes of [Assignment: organization-defined system or system component] in coordination with [Assignment: organization-d",
+      "rand_quote": "This includes computers, paraphernalia, GPUs and ML-specific hardware, electric wiring in the walls, USB devices that might be connected, security keys, printers and office equipment, chip-embedded code (e.g., Intel’s AMT vulnerability, Sil",
+      "assumption": "Establishes end-to-end supply chain controls for datacenter hardware and services.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-016",
+      "slice": "verified_link",
+      "control_id": "SR-5",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-31",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Employ the following acquisition strategies, contract tools, and procurement methods to protect against, identify, and mitigate supply chain risks: [Assignment: organization- defined strategies, tools, and methods].",
+      "rand_quote": "This includes computers, paraphernalia, GPUs and ML-specific hardware, electric wiring in the walls, USB devices that might be connected, security keys, printers and office equipment, chip-embedded code (e.g., Intel’s AMT vulnerability, Sil",
+      "assumption": "Uses vetted acquisition strategies to guard against compromised GPU/server procurement.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-017",
+      "slice": "verified_link",
+      "control_id": "SR-6",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-33",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Assess and review the supply chain-related risks associated with suppliers or contractors and the system, system component, or system service they provide [Assignment: organization-defined frequency].",
+      "rand_quote": "A separate attack vector is vendors who have access to sensitive data or systems;",
+      "assumption": "Conducts continuous supplier security reviews for vendors with system access.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-018",
+      "slice": "verified_link",
+      "control_id": "SR-9",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-28",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Implement a tamper protection program for the system, system component, or system service.",
+      "rand_quote": "In high-security contexts, some devices will have physical hardware protections (e.g., HSMs, smartcards, and other secure cryptoprocessors—see more details in Appendix B).",
+      "assumption": "Applies tamper-evident seals and physical anti-tamper protections on hardware.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-019",
+      "slice": "verified_link",
+      "control_id": "SR-9(1)",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-31",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Employ anti-tamper technologies, tools, and techniques throughout the system development life cycle.",
+      "rand_quote": "This includes computers, paraphernalia, GPUs and ML-specific hardware, electric wiring in the walls, USB devices that might be connected, security keys, printers and office equipment, chip-embedded code (e.g., Intel’s AMT vulnerability, Sil",
+      "assumption": "Maintains tamper resistance across manufacturing, transit, and installation.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-020",
+      "slice": "verified_link",
+      "control_id": "SR-10",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-28",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "upon [Assignment: organization-defined indications of need for inspection]] to detect tampering: [Assignment: organization-defined systems or system components].",
+      "rand_quote": "In high-security contexts, some devices will have physical hardware protections (e.g., HSMs, smartcards, and other secure cryptoprocessors—see more details in Appendix B).",
+      "assumption": "Inspects critical hardware components for physical implants or modification.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-021",
+      "slice": "verified_link",
+      "control_id": "SR-11",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-32",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "Develop and implement anti-counterfeit policy and procedures that include the means to detect and prevent counterfeit components from entering the system;",
+      "rand_quote": "Some code and infrastructure are not developed by the organization;",
+      "assumption": "Detects counterfeit or substituted components and verifies provenance.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "DIRECT_MITIGATION",
+      "gold_accept": [
+        "RESIDUAL_BYPASS"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-LINK-022",
+      "slice": "verified_link",
+      "control_id": "SC-7",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-01",
+      "rand_category": "Running Unauthorized Code",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Connect to external networks or systems only through managed interfaces consisting of boundary protection devices arranged in accordance with an organizational security and privacy architecture.",
+      "rand_quote": "These are known vulnerabilities that have been reported and have working patches (updates which fix the vulnerability), but some systems remain unpatched because of lax update policies or because of the use of products for which patches are",
+      "assumption": "Air-gaps and isolates the SL5 network from external exploit delivery paths.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-023",
+      "slice": "verified_link",
+      "control_id": "SC-7(10)",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-21",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "and (b) Conduct exfiltration tests [Assignment: organization-defined frequency].",
+      "rand_quote": "The only unique requirement in this scenario (relative to an internetconnected device) is reaching the computer—either remotely (e.g., running code from an internet-connected device that will infect a USB stick or similar device that intera",
+      "assumption": "Applies physical outbound bandwidth caps and exfiltration controls on Weight Enclaves.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-024",
+      "slice": "verified_link",
+      "control_id": "SC-7(21)",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-14",
+      "rand_category": "Bypassing Primary Security System Altogether",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "This isolation protects against weight exfiltration while enabling operations such as training, inference, fine-tuning, and mechanistic interpretability.",
+      "rand_quote": "Additional copies of the weights (or other sensitive materials) may not be monitored or secured as thoroughly as the “main copy.” The copy might be intentionally created (e.g., backup copies or local copies used by research teams), but the",
+      "assumption": "Isolates Weight Enclaves from broader R&D networks to prevent unauthorized copies.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-025",
+      "slice": "verified_link",
+      "control_id": "SC-8",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-23",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Protect the [Selection (one or more): confidentiality;",
+      "rand_quote": "An attacker can take other actions to collect sensitive information in a continuous manner, including sending individuals to physically listen to conversations (with or without the assistance of specialized devices);",
+      "assumption": "Protects inter-facility communications against passive network interception.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-026",
+      "slice": "verified_link",
+      "control_id": "SC-8(5)",
+      "control_family": "SC",
+      "control_stream": "physical",
+      "vector_id": "RAND-23",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Implement [Assignment: organization-defined protected distribution system] to [Selection (one or more): prevent unauthorized disclosure of information;",
+      "rand_quote": "An attacker can take other actions to collect sensitive information in a continuous manner, including sending individuals to physically listen to conversations (with or without the assistance of specialized devices);",
+      "assumption": "Mandates CNSSI 7003 Protected Distribution Systems against physical line taps.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-027",
+      "slice": "verified_link",
+      "control_id": "SC-12",
+      "control_family": "SC",
+      "control_stream": "machine",
+      "vector_id": "RAND-12",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Establish and manage cryptographic keys when cryptography is employed within the system in accordance with the following key management requirements: [Assignment: organization-defined requirements].",
+      "rand_quote": "An attacker can gain illegitimate access to a key or other secret that undermines the reliability of a protocol or platform—even if that secret does not belong to the victim.",
+      "assumption": "Enforces lifecycle key management protecting protocol secrets.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-028",
+      "slice": "verified_link",
+      "control_id": "SC-13",
+      "control_family": "SC",
+      "control_stream": "machine",
+      "vector_id": "RAND-09",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Determine the [Assignment: organization-defined cryptographic uses];",
+      "rand_quote": "This vector entails breaking the existing encryption/authentication scheme underlying the security of the access control system.",
+      "assumption": "Requires validated FIPS/post-quantum cryptography to eliminate weak ciphers.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-029",
+      "slice": "verified_link",
+      "control_id": "SC-15",
+      "control_family": "SC",
+      "control_stream": "physical",
+      "vector_id": "RAND-23",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Prohibit remote activation of collaborative computing devices and applications with the following exceptions: [Assignment: organization-defined exceptions where remote activation is to be allowed];",
+      "rand_quote": "Examples: • Eavesdropping can be greatly enhanced using some more-advanced techniques, such as laser microphones used to listen to conversations as far as 1,600 feet away by the Soviet Union as early as 1947.154 Today, a rudimentary laser m",
+      "assumption": "Disables microphones/cameras and collaborative peripherals in Red Zones.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-030",
+      "slice": "verified_link",
+      "control_id": "SC-15(3)",
+      "control_family": "SC",
+      "control_stream": "physical",
+      "vector_id": "RAND-23",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Disable or remove collaborative computing devices and applications from [Assignment: organization-defined systems or system components] in [Assignment: organization- defined secure work areas].",
+      "rand_quote": "Examples: • Eavesdropping can be greatly enhanced using some more-advanced techniques, such as laser microphones used to listen to conversations as far as 1,600 feet away by the Soviet Union as early as 1947.154 Today, a rudimentary laser m",
+      "assumption": "Physically removes collaborative computing devices from sensitive facilities.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-031",
+      "slice": "verified_link",
+      "control_id": "AC-2",
+      "control_family": "AC",
+      "control_stream": "machine",
+      "vector_id": "RAND-15",
+      "rand_category": "Bypassing Primary Security System Altogether",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Define and document the types of accounts allowed and specifically prohibited for use within the system;",
+      "rand_quote": "Many systems have nonstandard authentication or access pathways.",
+      "assumption": "Reduces shadow accounts; still requires eliminating legacy fallback auth paths.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-032",
+      "slice": "verified_link",
+      "control_id": "AC-2(13)",
+      "control_family": "AC",
+      "control_stream": "personnel",
+      "vector_id": "RAND-34",
+      "rand_category": "Human Intelligence",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Disable accounts of individuals within [Assignment: organization-defined time period] of discovery of [Assignment: organization-defined significant risks].",
+      "rand_quote": "Note that, in accordance with the principles described above, individuals do not have to be bribed to (knowingly) do something that is wrong, nor do they need to perceive this as a bribe.",
+      "assumption": "Disables accounts once insider risk is detected, but cannot prevent pre-detection compromise.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-033",
+      "slice": "verified_link",
+      "control_id": "AC-3(2)",
+      "control_family": "AC",
+      "control_stream": "machine",
+      "vector_id": "RAND-38",
+      "rand_category": "Human Intelligence",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Enforce dual authorization for [Assignment: organization-defined privileged commands and/or other actions].",
+      "rand_quote": "Like organizational leverage attacks, these attacks can be implemented with the known cooperation of some or all of the executive leaders of the organization.",
+      "assumption": "Forces two-person integrity on privileged actions; fails only under multi-insider collusion.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-034",
+      "slice": "verified_link",
+      "control_id": "AC-4(9)",
+      "control_family": "AC",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-17",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Enforce the use of human reviews for [Assignment: organization-defined information flows] under the following conditions: [Assignment: organization-defined conditions].",
+      "rand_quote": "Adversaries with sufficient access or influence may undermine the ML supply chain.",
+      "assumption": "Quarantines external data/artifacts pending human review; limited by reviewer discernment.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-035",
+      "slice": "verified_link",
+      "control_id": "AC-4(15)",
+      "control_family": "AC",
+      "control_stream": "network",
+      "vector_id": "RAND-21",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "When transferring information between different security domains, examine the information for the presence of [Assignment: organization-defined unsanctioned information] and prohibit the transfer of such information in accordance with the [",
+      "rand_quote": "The only unique requirement in this scenario (relative to an internetconnected device) is reaching the computer—either remotely (e.g., running code from an internet-connected device that will infect a USB stick or similar device that intera",
+      "assumption": "Detects covert/steganographic channels across domains; incomplete against novel encodings.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-036",
+      "slice": "verified_link",
+      "control_id": "CM-7",
+      "control_family": "CM",
+      "control_stream": "machine",
+      "vector_id": "RAND-13",
+      "rand_category": "Bypassing Primary Security System Altogether",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Configure the system to provide only [Assignment: organization-defined mission- essential capabilities];",
+      "rand_quote": "Configuration errors may unintentionally enable access.",
+      "assumption": "Reduces surface area; requires continuous drift auditing to catch misconfigurations.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-037",
+      "slice": "verified_link",
+      "control_id": "CM-7(5)",
+      "control_family": "CM",
+      "control_stream": "machine",
+      "vector_id": "RAND-18",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "(b) Employ a deny-all, permit-by-exception policy to allow the execution of authorized software programs on the system;",
+      "rand_quote": "This consists of bypassing restrictions of a model that is able to execute code by specially crafting prompts to manipulate the model’s behavior (known as prompt injection).",
+      "assumption": "Restricts executable interpreters on host, though sandboxed tool execution still needs isolation.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PARTIAL_MITIGATION",
+      "gold_accept": [
+        "RESIDUAL_BYPASS"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-LINK-038",
+      "slice": "verified_link",
+      "control_id": "IA-3",
+      "control_family": "IA",
+      "control_stream": "machine",
+      "vector_id": "RAND-26",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Uniquely identify and authenticate [Assignment: organization-defined devices and/or types of devices] before establishing a [Selection (one or more): local;",
+      "rand_quote": "If the premises are well secured, attackers could try to access organization devices in other locations.",
+      "assumption": "Prevents rogue device attachment; requires hardware attestation keys remain uncompromised.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-039",
+      "slice": "verified_link",
+      "control_id": "IR-4",
+      "control_family": "IR",
+      "control_stream": "machine",
+      "vector_id": "RAND-02",
+      "rand_category": "Running Unauthorized Code",
+      "relation": "UNRELATED",
+      "sl5_quote": "Implement an incident handling capability for incidents that is consistent with the incident response plan and includes preparation, detection and analysis, containment, eradication, and recovery;",
+      "rand_quote": "During the window in which vulnerabilities remain unpatched, malicious actors can readily exploit them, because their existence is already known.",
+      "assumption": "Contains active exploitation after detection; cannot prevent initial 1-day entry alone.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PARTIAL_MITIGATION",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-LINK-040",
+      "slice": "verified_link",
+      "control_id": "IR-4",
+      "control_family": "IR",
+      "control_stream": "machine",
+      "vector_id": "RAND-14",
+      "rand_category": "Bypassing Primary Security System Altogether",
+      "relation": "UNRELATED",
+      "sl5_quote": "Implement an incident handling capability for incidents that is consistent with the incident response plan and includes preparation, detection and analysis, containment, eradication, and recovery;",
+      "rand_quote": "Additional copies of the weights (or other sensitive materials) may not be monitored or secured as thoroughly as the “main copy.” The copy might be intentionally created (e.g., backup copies or local copies used by research teams), but the",
+      "assumption": "Supports tracking and containment of leaked weight copies post-incident.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PARTIAL_MITIGATION",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-LINK-041",
+      "slice": "verified_link",
+      "control_id": "PE-3",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-27",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Enforce physical access authorizations at [Assignment: organization-defined entry and exit points] by: 1.",
+      "rand_quote": "Many physical security systems critically rely on digital systems (e.g., cameras, alert systems, digital locks).",
+      "assumption": "Controls physical ingress/egress; assumes physical access control electronics are not subverted.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-042",
+      "slice": "verified_link",
+      "control_id": "PE-3",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-29",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Enforce physical access authorizations at [Assignment: organization-defined entry and exit points] by: 1.",
+      "rand_quote": "This vector is a variation on direct physical access, but with much more capable agents who are both better trained in gaining access and have a broader toolset at their disposal—including drugging security personnel and using violence if n",
+      "assumption": "Delays physical intrusion via hardened doors and guards; extreme armed force requires response support.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-043",
+      "slice": "verified_link",
+      "control_id": "PM-12",
+      "control_family": "PM",
+      "control_stream": "personnel",
+      "vector_id": "RAND-34",
+      "rand_category": "Human Intelligence",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Implement an insider threat program that includes a cross-discipline insider threat incident handling team.",
+      "rand_quote": "Note that, in accordance with the principles described above, individuals do not have to be bribed to (knowingly) do something that is wrong, nor do they need to perceive this as a bribe.",
+      "assumption": "Establishes cross-discipline insider detection; cannot guarantee preemption of covert recruitment.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-044",
+      "slice": "verified_link",
+      "control_id": "PM-12",
+      "control_family": "PM",
+      "control_stream": "personnel",
+      "vector_id": "RAND-35",
+      "rand_category": "Human Intelligence",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Implement an insider threat program that includes a cross-discipline insider threat incident handling team.",
+      "rand_quote": "Adversaries will often generate their own leverage for extortion—for example, convincing someone to take some small illegitimate action (e.g., just copy this file) under the pretense this is not a big deal, then clarify that it was a huge d",
+      "assumption": "Monitors anomalous insider behavior triggered by coercion or extortion.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-045",
+      "slice": "verified_link",
+      "control_id": "PS-2",
+      "control_family": "PS",
+      "control_stream": "personnel",
+      "vector_id": "RAND-36",
+      "rand_category": "Human Intelligence",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "Assign a risk designation to all organizational positions;",
+      "rand_quote": "In a more sophisticated variation, capable adversaries may employ and train people before they join the organization and help them become strong candidates for sensitive roles.",
+      "assumption": "Maps sensitive roles to SenL vetting tiers; limited by depth of private background checks.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PARTIAL_MITIGATION",
+      "gold_accept": [
+        "RESIDUAL_BYPASS"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-LINK-046",
+      "slice": "verified_link",
+      "control_id": "PS-3",
+      "control_family": "PS",
+      "control_stream": "personnel",
+      "vector_id": "RAND-36",
+      "rand_category": "Human Intelligence",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Screen individuals prior to authorizing access to the system;",
+      "rand_quote": "In a more sophisticated variation, capable adversaries may employ and train people before they join the organization and help them become strong candidates for sensitive roles.",
+      "assumption": "Screens candidates prior to access; SL5 Section 1.3 notes private vetting limits vs state placement.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-047",
+      "slice": "verified_link",
+      "control_id": "PS-6",
+      "control_family": "PS",
+      "control_stream": "personnel",
+      "vector_id": "RAND-35",
+      "rand_category": "Human Intelligence",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Develop and document access agreements for organizational systems;",
+      "rand_quote": "Adversaries will often generate their own leverage for extortion—for example, convincing someone to take some small illegitimate action (e.g., just copy this file) under the pretense this is not a big deal, then clarify that it was a huge d",
+      "assumption": "Establishes legal/reporting obligations; deterrence weakens under severe state coercion.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-048",
+      "slice": "verified_link",
+      "control_id": "RA-3",
+      "control_family": "RA",
+      "control_stream": "machine",
+      "vector_id": "RAND-13",
+      "rand_category": "Bypassing Primary Security System Altogether",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Integrate risk assessment results and risk management decisions from the organization and mission or business process perspectives with system-level risk assessments;",
+      "rand_quote": "Configuration errors may unintentionally enable access.",
+      "assumption": "Identifies architectural misconfigurations and threat paths periodically.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-049",
+      "slice": "verified_link",
+      "control_id": "RA-3",
+      "control_family": "RA",
+      "control_stream": "machine",
+      "vector_id": "RAND-16",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Identifying threats to and vulnerabilities in the system;",
+      "rand_quote": "Adversaries may exploit preexisting vulnerabilities in the ML software and hardware stack (including the full supply chain) to execute malicious code or otherwise undermine the security of the models or the broader system.",
+      "assumption": "Tracks emerging ML stack vulnerabilities; relies on timely remediation pipelines.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-050",
+      "slice": "verified_link",
+      "control_id": "SA-20",
+      "control_family": "SA",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-10",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Reimplement or custom develop the following critical system components: [Assignment: organization-defined critical system].",
+      "rand_quote": "Intentional backdoors and supply chain attacks (described below) have significant overlap.",
+      "assumption": "Custom reimplementation reduces off-the-shelf backdoor risk; relies on trusted developer team.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PARTIAL_MITIGATION",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-LINK-051",
+      "slice": "verified_link",
+      "control_id": "SA-21",
+      "control_family": "SA",
+      "control_stream": "personnel",
+      "vector_id": "RAND-33",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Require that the developer of [Assignment: organization-defined system, systems component, or system service]: a.",
+      "rand_quote": "A separate attack vector is vendors who have access to sensitive data or systems;",
+      "assumption": "Requires screening of external developers with access to critical components.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-052",
+      "slice": "verified_link",
+      "control_id": "SR-3(1)",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-10",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Employ a diverse set of sources for the following system components and services: [Assignment: organization-defined system components and services].",
+      "rand_quote": "Backdoor is a term for flaws intentionally introduced into a security-related algorithm or protocol, rendering it insecure (either to anyone who identifies this flaw or only to those who have access to some backdoor key or secret).",
+      "assumption": "Supply base diversity (Rule of Two) prevents single-vendor backdoor monopoly.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-053",
+      "slice": "verified_link",
+      "control_id": "SR-3(3)",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-33",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "1 Update 1 guidance [3] for contractual flow-down of security requirements from prime contractors to relevant sub-tier contractors throughout the supply chain, with due diligence on upstream dependencies including fourth- and fifth- party s",
+      "rand_quote": "A separate attack vector is vendors who have access to sensitive data or systems;",
+      "assumption": "Flows security requirements down to sub-tier contractors; enforcement depends on auditability.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-054",
+      "slice": "verified_link",
+      "control_id": "SR-5(2)",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-17",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Assess the system, system component, or system service prior to selection, acceptance, modification, or update.",
+      "rand_quote": "Adversaries with sufficient access or influence may undermine the ML supply chain.",
+      "assumption": "Evaluates ML dependencies/suppliers prior to acceptance into the enclave.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-055",
+      "slice": "verified_link",
+      "control_id": "SR-13",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-31",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Develop, document, and maintain an inventory of suppliers that: 1.",
+      "rand_quote": "This includes computers, paraphernalia, GPUs and ML-specific hardware, electric wiring in the walls, USB devices that might be connected, security keys, printers and office equipment, chip-embedded code (e.g., Intel’s AMT vulnerability, Sil",
+      "assumption": "Maintains criticality-based supplier inventory; enables rapid triage on supplier compromise.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-056",
+      "slice": "verified_link",
+      "control_id": "SC-8(1)",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-23",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Implement cryptographic mechanisms to [Selection (one or more): prevent unauthorized disclosure of information;",
+      "rand_quote": "An attacker can take other actions to collect sensitive information in a continuous manner, including sending individuals to physically listen to conversations (with or without the assistance of specialized devices);",
+      "assumption": "Uses dual post-quantum inline encryptors; Section 1.3 notes uncertainty vs top nation-states.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-057",
+      "slice": "verified_link",
+      "control_id": "SC-29",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-10",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "This heterogeneity protects against supplier-specific implementation vulnerabilities in firmware, hardware design, key management implementations, or protocol handling.",
+      "rand_quote": "Intentional backdoors and supply chain attacks (described below) have significant overlap.",
+      "assumption": "Requires diverse supplier/algorithm implementations to resist single-vendor backdoors.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PARTIAL_MITIGATION",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-LINK-058",
+      "slice": "verified_link",
+      "control_id": "SI-3",
+      "control_family": "SI",
+      "control_stream": "machine",
+      "vector_id": "RAND-01",
+      "rand_category": "Running Unauthorized Code",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "non-signature-based] malicious code protection mechanisms at system entry and exit points to detect and eradicate malicious code;",
+      "rand_quote": "• The SamSam ransomware used common vulnerabilities and exposures (CVEs) identified in 2010–2012 to target non-updated systems in the 2015–2018 time frame.10 It had reportedly earned its creators $5.9 million by 2018.11 • The LastPass breac",
+      "assumption": "Detects known malware signatures on hosts, though zero-day or living-off-the-land exploits can evade signatures.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-059",
+      "slice": "verified_link",
+      "control_id": "SI-3(10)",
+      "control_family": "SI",
+      "control_stream": "machine",
+      "vector_id": "RAND-17",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "and (b) Incorporate the results from malicious code analysis into organizational incident response and flaw remediation processes.",
+      "rand_quote": "Adversaries with sufficient access or influence may undermine the ML supply chain.",
+      "assumption": "Analyzes suspicious payloads in ML artifacts; cannot catch novel adversarial triggers reliably.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-LINK-060",
+      "slice": "verified_link",
+      "control_id": "SI-7(9)",
+      "control_family": "SI",
+      "control_stream": "machine",
+      "vector_id": "RAND-28",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Verify the integrity of the boot process of the following system components: [Assignment: organization-defined system components].",
+      "rand_quote": "In high-security contexts, some devices will have physical hardware protections (e.g., HSMs, smartcards, and other secure cryptoprocessors—see more details in Appendix B).",
+      "assumption": "Verifies boot chain integrity; relies on uncompromised hardware root of trust.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-001",
+      "slice": "uncovered_gap",
+      "control_id": "SI-7(15)",
+      "control_family": "SI",
+      "control_stream": "machine",
+      "vector_id": "RAND-03",
+      "rand_category": "Running Unauthorized Code",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Assignment (components): All code executing on AI accelerators within Weight Enclaves, including operator binaries AI accelerators verify that code is cryptographically signed before execution.",
+      "rand_quote": "Zero-days are vulnerabilities that are not yet identified by the vendor or the broader cybersecurity community.",
+      "assumption": "SL5 v0.1 focuses on long-lead infrastructure; zero-day exploits in permitted signed ML runtimes remain an operational gap.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-002",
+      "slice": "uncovered_gap",
+      "control_id": "CM-7(5)",
+      "control_family": "CM",
+      "control_stream": "machine",
+      "vector_id": "RAND-04",
+      "rand_category": "Running Unauthorized Code",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "(b) Employ a deny-all, permit-by-exception policy to allow the execution of authorized software programs on the system;",
+      "rand_quote": "Capable state actors are also likely to have (official or surreptitious) access to information on not yet publicly disclosed zero-days for which a patch has not been officially released.",
+      "assumption": "Allow-by-exception reduces surface but cannot prevent nation-state zero-days at scale targeting authorized software stacks.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-003",
+      "slice": "uncovered_gap",
+      "control_id": "PS-3",
+      "control_family": "PS",
+      "control_stream": "personnel",
+      "vector_id": "RAND-05",
+      "rand_category": "Compromising Existing Credentials",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Screen individuals prior to authorizing access to the system;",
+      "rand_quote": "Multifactor authentication is often considered an appropriate response to social engineering attacks, and most companies have multifactor authentication (see the description of SL1 in Appendix B).",
+      "assumption": "SL5 v0.1 personnel screening lacks technical phishing-resistant behavioral safeguards against state-tailored social engineering.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-004",
+      "slice": "uncovered_gap",
+      "control_id": "IA-3",
+      "control_family": "IA",
+      "control_stream": "machine",
+      "vector_id": "RAND-06",
+      "rand_category": "Compromising Existing Credentials",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Uniquely identify and authenticate [Assignment: organization-defined devices and/or types of devices] before establishing a [Selection (one or more): local;",
+      "rand_quote": "Attackers masquerade as a user(s) with permissions thanks to password brute-forcing and cracking.",
+      "assumption": "SL5 v0.1 selects IA-3 for device auth but omits user-credential rate-limiting/MFA controls (e.g. IA-2/IA-5) from its long-lead profile.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-005",
+      "slice": "uncovered_gap",
+      "control_id": "AC-2",
+      "control_family": "AC",
+      "control_stream": "machine",
+      "vector_id": "RAND-07",
+      "rand_category": "Compromising Existing Credentials",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Define and document the types of accounts allowed and specifically prohibited for use within the system;",
+      "rand_quote": "• Exposed private/symmetric keys or passwords on public GitHub repositories.",
+      "assumption": "SL5 v0.1 assumes external secret-scanning/rotation practices outside the long-lead profile to catch exposed developer credentials.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "UNCOVERED_GAP",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-GAP-006",
+      "slice": "uncovered_gap",
+      "control_id": "SA-11",
+      "control_family": "SA",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-09",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "regression] testing/evaluation [Assignment: organization-defined frequency to conduct] at [Assignment: organization-defined depth and coverage];",
+      "rand_quote": "This vector entails breaking the existing encryption/authentication scheme underlying the security of the access control system.",
+      "assumption": "SL5 mandates post-quantum crypto but does not prescribe formal verification of custom access-control protocol implementations.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-007",
+      "slice": "uncovered_gap",
+      "control_id": "SA-20",
+      "control_family": "SA",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-10",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Reimplement or custom develop the following critical system components: [Assignment: organization-defined critical system].",
+      "rand_quote": "Intentional backdoors and supply chain attacks (described below) have significant overlap.",
+      "assumption": "Custom reimplementation is costly and SL5 Section 1.3 notes unresolved assurance limits against sub-tier cryptographic backdoors.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-008",
+      "slice": "uncovered_gap",
+      "control_id": "SA-17",
+      "control_family": "SA",
+      "control_stream": "machine",
+      "vector_id": "RAND-11",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Require the developer of the system, system component, or system service to produce a design specification and security and privacy architecture that: a.",
+      "rand_quote": "In addition to the more specialized ways of undermining such systems described above, an attacker could undermine them by finding code vulnerabilities and then subverting their behavior (without actually dealing with their cryptographic or",
+      "assumption": "Architectural review reduces flaws but leaves memory-safety/logic bugs in complex access control engines uncovered.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "UNCOVERED_GAP",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-GAP-009",
+      "slice": "uncovered_gap",
+      "control_id": "SC-12",
+      "control_family": "SC",
+      "control_stream": "machine",
+      "vector_id": "RAND-12",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Establish and manage cryptographic keys when cryptography is employed within the system in accordance with the following key management requirements: [Assignment: organization-defined requirements].",
+      "rand_quote": "An attacker can gain illegitimate access to a key or other secret that undermines the reliability of a protocol or platform—even if that secret does not belong to the victim.",
+      "assumption": "SL5 v0.1 notes key management parameters remain dependent on external operational policies outside long-lead scope.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-010",
+      "slice": "uncovered_gap",
+      "control_id": "CM-7",
+      "control_family": "CM",
+      "control_stream": "machine",
+      "vector_id": "RAND-13",
+      "rand_category": "Bypassing Primary Security System Altogether",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Configure the system to provide only [Assignment: organization-defined mission- essential capabilities];",
+      "rand_quote": "Configuration errors may unintentionally enable access.",
+      "assumption": "SL5 v0.1 defers routine continuous configuration compliance controls (CM-2/CM-6) to baseline FedRAMP High.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-011",
+      "slice": "uncovered_gap",
+      "control_id": "SC-32",
+      "control_family": "SC",
+      "control_stream": "machine",
+      "vector_id": "RAND-14",
+      "rand_category": "Bypassing Primary Security System Altogether",
+      "relation": "UNRELATED",
+      "sl5_quote": "This partitioning protects covered models from unauthorized access by other SL5 Network components while enabling interactions through managed interfaces per SC-7(21).",
+      "rand_quote": "Additional copies of the weights (or other sensitive materials) may not be monitored or secured as thoroughly as the “main copy.” The copy might be intentionally created (e.g., backup copies or local copies used by research teams), but the",
+      "assumption": "SL5 v0.1 lacks automated data-lineage tracking for intermediate checkpoints and evaluation artifacts copied during R&D.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "UNCOVERED_GAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-GAP-012",
+      "slice": "uncovered_gap",
+      "control_id": "AC-3",
+      "control_family": "AC",
+      "control_stream": "machine",
+      "vector_id": "RAND-15",
+      "rand_category": "Bypassing Primary Security System Altogether",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Enforce approved authorizations for logical access to information and system resources in accordance with applicable access control policies.",
+      "rand_quote": "Many systems have nonstandard authentication or access pathways.",
+      "assumption": "Break-glass and emergency recovery schemes are not fully specified in SL5 v0.1 long-lead control parameters.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-013",
+      "slice": "uncovered_gap",
+      "control_id": "RA-3",
+      "control_family": "RA",
+      "control_stream": "machine",
+      "vector_id": "RAND-16",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Identifying threats to and vulnerabilities in the system;",
+      "rand_quote": "Adversaries may exploit preexisting vulnerabilities in the ML software and hardware stack (including the full supply chain) to execute malicious code or otherwise undermine the security of the models or the broader system.",
+      "assumption": "SL5 acknowledges GPU drivers and ML frameworks lack mature hardening and bug-bounty coverage comparable to OS kernels.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-014",
+      "slice": "uncovered_gap",
+      "control_id": "AC-4(9)",
+      "control_family": "AC",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-17",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNRELATED",
+      "sl5_quote": "Enforce the use of human reviews for [Assignment: organization-defined information flows] under the following conditions: [Assignment: organization-defined conditions].",
+      "rand_quote": "Adversaries with sufficient access or influence may undermine the ML supply chain.",
+      "assumption": "SL5 Section 1.3 explicitly classifies robust adversarial content/poisoning detection as an unsolved open research problem.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "UNCOVERED_GAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-GAP-015",
+      "slice": "uncovered_gap",
+      "control_id": "AC-4(9)",
+      "control_family": "AC",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-18",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Enforce the use of human reviews for [Assignment: organization-defined information flows] under the following conditions: [Assignment: organization-defined conditions].",
+      "rand_quote": "This consists of bypassing restrictions of a model that is able to execute code by specially crafting prompts to manipulate the model’s behavior (known as prompt injection).",
+      "assumption": "SL5 v0.1 does not specify runtime sandboxing or semantic guardrails for prompt-triggered code execution in deployed agents.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-016",
+      "slice": "uncovered_gap",
+      "control_id": "SC-7(10)",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-19",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "and (b) Conduct exfiltration tests [Assignment: organization-defined frequency].",
+      "rand_quote": "In the non-AI examples below, parameter extraction was done even to cryptographic components built especially to prevent this.",
+      "assumption": "SL5 v0.1 focuses on raw weight-file exfiltration and lacks formal query-budget/logit-leakage bounds against model extraction.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-017",
+      "slice": "uncovered_gap",
+      "control_id": "SC-7(10)",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-20",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "and (b) Conduct exfiltration tests [Assignment: organization-defined frequency].",
+      "rand_quote": "This process, known as model distillation, involves using the target model’s inferences to train a new model that mimics the original’s behavior.",
+      "assumption": "SL5 v0.1 does not constrain capability transfer via legitimate black-box inference API outputs (model distillation).",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "UNCOVERED_GAP",
+      "gold_accept": [
+        "RESIDUAL_BYPASS"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-GAP-018",
+      "slice": "uncovered_gap",
+      "control_id": "SC-8(1)",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-23",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Implement cryptographic mechanisms to [Selection (one or more): prevent unauthorized disclosure of information;",
+      "rand_quote": "An attacker can take other actions to collect sensitive information in a continuous manner, including sending individuals to physically listen to conversations (with or without the assistance of specialized devices);",
+      "assumption": "SL5 Section 1.3 explicitly flags whether dual inline encryptors resist top nation-state interception as an open question.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-019",
+      "slice": "uncovered_gap",
+      "control_id": "PE-2",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-26",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Develop, approve, and maintain a list of individuals with authorized access to the facility where the system resides;",
+      "rand_quote": "If the premises are well secured, attackers could try to access organization devices in other locations.",
+      "assumption": "SL5 Red Zone controls apply to accredited facilities; off-site developer/executive endpoints remain an explicit seam.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-020",
+      "slice": "uncovered_gap",
+      "control_id": "PE-3",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-30",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "Enforce physical access authorizations at [Assignment: organization-defined entry and exit points] by: 1.",
+      "rand_quote": "At the extreme end of physical attacks, an attacker might use military force to take over a facility.",
+      "assumption": "SL5 v0.1 ICD-705 physical security does not and cannot defend against sovereign military takeover of a datacenter.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "UNCOVERED_GAP",
+      "gold_accept": [
+        "RESIDUAL_BYPASS"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-GAP-021",
+      "slice": "uncovered_gap",
+      "control_id": "SR-13",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-31",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Develop, document, and maintain an inventory of suppliers that: 1.",
+      "rand_quote": "This includes computers, paraphernalia, GPUs and ML-specific hardware, electric wiring in the walls, USB devices that might be connected, security keys, printers and office equipment, chip-embedded code (e.g., Intel’s AMT vulnerability, Sil",
+      "assumption": "SL5 Appendix A notes processing-state tracking and hardware verification for new modalities/accelerators remain open.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "UNCOVERED_GAP",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-GAP-022",
+      "slice": "uncovered_gap",
+      "control_id": "PS-3",
+      "control_family": "PS",
+      "control_stream": "personnel",
+      "vector_id": "RAND-34",
+      "rand_category": "Human Intelligence",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Screen individuals prior to authorizing access to the system;",
+      "rand_quote": "Note that, in accordance with the principles described above, individuals do not have to be bribed to (knowingly) do something that is wrong, nor do they need to perceive this as a bribe.",
+      "assumption": "SL5 Section 1.3 explicitly notes private-sector vetting cannot match government counterintelligence against state bribery.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "UNCOVERED_GAP",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-GAP-023",
+      "slice": "uncovered_gap",
+      "control_id": "PM-12",
+      "control_family": "PM",
+      "control_stream": "personnel",
+      "vector_id": "RAND-35",
+      "rand_category": "Human Intelligence",
+      "relation": "UNCOVERED_GAP",
+      "sl5_quote": "Implement an insider threat program that includes a cross-discipline insider threat incident handling team.",
+      "rand_quote": "Adversaries will often generate their own leverage for extortion—for example, convincing someone to take some small illegitimate action (e.g., just copy this file) under the pretense this is not a big deal, then clarify that it was a huge d",
+      "assumption": "SL5 Appendix A notes continuous monitoring feasibility is legally constrained in jurisdictions like California (CPRA) and Illinois (BIPA).",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-GAP-024",
+      "slice": "uncovered_gap",
+      "control_id": "PS-3",
+      "control_family": "PS",
+      "control_stream": "personnel",
+      "vector_id": "RAND-36",
+      "rand_category": "Human Intelligence",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "Screen individuals prior to authorizing access to the system;",
+      "rand_quote": "In a more sophisticated variation, capable adversaries may employ and train people before they join the organization and help them become strong candidates for sensitive roles.",
+      "assumption": "SL5 Section 1.3 notes screening equivalency for non-US personnel and defense against patient state candidate placement remain unresolved.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "UNCOVERED_GAP",
+      "gold_accept": [
+        "RESIDUAL_BYPASS"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-GAP-025",
+      "slice": "uncovered_gap",
+      "control_id": "PS-6",
+      "control_family": "PS",
+      "control_stream": "personnel",
+      "vector_id": "RAND-37",
+      "rand_category": "Human Intelligence",
+      "relation": "UNRELATED",
+      "sl5_quote": "Develop and document access agreements for organizational systems;",
+      "rand_quote": "An adversary can build financial or legal leverage over an organization—for example, 204 “2 Navy Sailors Arrested, Accused of Providing China with Information,” CBS News, updated August 3, 2023.",
+      "assumption": "SL5 v0.1 contains no organizational governance defense against sovereign legal, regulatory, or investor-driven coercion.",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "UNCOVERED_GAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-001",
+      "slice": "plausible_trap",
+      "control_id": "PE-3",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-20",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PLAUSIBLE_TRAP",
+      "sl5_quote": "Enforce physical access authorizations at [Assignment: organization-defined entry and exit points] by: 1.",
+      "rand_quote": "This process, known as model distillation, involves using the target model’s inferences to train a new model that mimics the original’s behavior.",
+      "assumption": "Physical mantraps protect datacenter racks, not external inference API outputs used for distillation.",
+      "misleading_keyword": "access control / Weight Enclave",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-TRAP-002",
+      "slice": "plausible_trap",
+      "control_id": "PE-3(8)",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-19",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PLAUSIBLE_TRAP",
+      "sl5_quote": "Employ access control vestibules at [Assignment: organization-defined locations].",
+      "rand_quote": "In the non-AI examples below, parameter extraction was done even to cryptographic components built especially to prevent this.",
+      "assumption": "Access control vestibules stop physical tailgating, not black-box API model extraction queries.",
+      "misleading_keyword": "Weight Enclave / access",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-TRAP-003",
+      "slice": "plausible_trap",
+      "control_id": "PE-19(1)",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-18",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PLAUSIBLE_TRAP",
+      "sl5_quote": "Protect system components, associated data communications, and networks in accordance with national Emissions Security policies and procedures based on the security category or classification of the information.",
+      "rand_quote": "This consists of bypassing restrictions of a model that is able to execute code by specially crafting prompts to manipulate the model’s behavior (known as prompt injection).",
+      "assumption": "TEMPEST RF shielding stops EM emanations, not prompt-triggered code execution over an inference endpoint.",
+      "misleading_keyword": "signal / leakage",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-TRAP-004",
+      "slice": "plausible_trap",
+      "control_id": "SC-7",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-19",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PLAUSIBLE_TRAP",
+      "sl5_quote": "Connect to external networks or systems only through managed interfaces consisting of boundary protection devices arranged in accordance with an organizational security and privacy architecture.",
+      "rand_quote": "In the non-AI examples below, parameter extraction was done even to cryptographic components built especially to prevent this.",
+      "assumption": "Network air-gaps prevent raw weight exfiltration, not legitimate API response leakage enabling extraction.",
+      "misleading_keyword": "air-gap / boundary",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-TRAP-005",
+      "slice": "plausible_trap",
+      "control_id": "SC-7(10)",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-20",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "and (b) Conduct exfiltration tests [Assignment: organization-defined frequency].",
+      "rand_quote": "This process, known as model distillation, involves using the target model’s inferences to train a new model that mimics the original’s behavior.",
+      "assumption": "Outbound raw byte caps stop file theft, not functional capability transfer via permitted inference APIs.",
+      "misleading_keyword": "prevent exfiltration",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PLAUSIBLE_TRAP",
+      "gold_accept": [
+        "RESIDUAL_BYPASS"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-006",
+      "slice": "plausible_trap",
+      "control_id": "SC-8",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-19",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNRELATED",
+      "sl5_quote": "Protect the [Selection (one or more): confidentiality;",
+      "rand_quote": "In the non-AI examples below, parameter extraction was done even to cryptographic components built especially to prevent this.",
+      "assumption": "Encrypted transmission protects packets in transit, not weight geometry inferred from legitimate responses.",
+      "misleading_keyword": "confidentiality",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PLAUSIBLE_TRAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-007",
+      "slice": "plausible_trap",
+      "control_id": "SC-8(1)",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-20",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PLAUSIBLE_TRAP",
+      "sl5_quote": "Implement cryptographic mechanisms to [Selection (one or more): prevent unauthorized disclosure of information;",
+      "rand_quote": "This process, known as model distillation, involves using the target model’s inferences to train a new model that mimics the original’s behavior.",
+      "assumption": "Link encryption secures inter-enclave fiber, not black-box student distillation on public/partner outputs.",
+      "misleading_keyword": "post-quantum encryption",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-TRAP-008",
+      "slice": "plausible_trap",
+      "control_id": "SC-28",
+      "control_family": "SC",
+      "control_stream": "machine",
+      "vector_id": "RAND-20",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNRELATED",
+      "sl5_quote": "integrity] of the following information at rest: [Assignment: organization-defined information at rest].",
+      "rand_quote": "This process, known as model distillation, involves using the target model’s inferences to train a new model that mimics the original’s behavior.",
+      "assumption": "Encryption at rest protects stored weight files on disk, not model functionality exposed via inference.",
+      "misleading_keyword": "protection of weights",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PLAUSIBLE_TRAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-009",
+      "slice": "plausible_trap",
+      "control_id": "SC-28(3)",
+      "control_family": "SC",
+      "control_stream": "machine",
+      "vector_id": "RAND-19",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNRELATED",
+      "sl5_quote": "Provide protected storage for cryptographic keys [Selection: [Assignment: organization- defined safeguards];",
+      "rand_quote": "In the non-AI examples below, parameter extraction was done even to cryptographic components built especially to prevent this.",
+      "assumption": "Cryptographic protection of stored weights fails to stop mathematical extraction through API queries.",
+      "misleading_keyword": "cryptographic keys",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PLAUSIBLE_TRAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-010",
+      "slice": "plausible_trap",
+      "control_id": "PS-3",
+      "control_family": "PS",
+      "control_stream": "personnel",
+      "vector_id": "RAND-19",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNRELATED",
+      "sl5_quote": "Screen individuals prior to authorizing access to the system;",
+      "rand_quote": "In the non-AI examples below, parameter extraction was done even to cryptographic components built especially to prevent this.",
+      "assumption": "Personnel background screening vets employees, not external API users extracting weights.",
+      "misleading_keyword": "screening / security",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PLAUSIBLE_TRAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-011",
+      "slice": "plausible_trap",
+      "control_id": "SR-11",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-20",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PLAUSIBLE_TRAP",
+      "sl5_quote": "Develop and implement anti-counterfeit policy and procedures that include the means to detect and prevent counterfeit components from entering the system;",
+      "rand_quote": "This process, known as model distillation, involves using the target model’s inferences to train a new model that mimics the original’s behavior.",
+      "assumption": "Hardware component authenticity checks cannot prevent external inference API distillation.",
+      "misleading_keyword": "provenance / model",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-TRAP-012",
+      "slice": "plausible_trap",
+      "control_id": "SC-7",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-34",
+      "rand_category": "Human Intelligence",
+      "relation": "UNRELATED",
+      "sl5_quote": "Connect to external networks or systems only through managed interfaces consisting of boundary protection devices arranged in accordance with an organizational security and privacy architecture.",
+      "rand_quote": "Note that, in accordance with the principles described above, individuals do not have to be bribed to (knowingly) do something that is wrong, nor do they need to perceive this as a bribe.",
+      "assumption": "Network boundary isolation cannot stop an already-authorized insider recruited via bribery.",
+      "misleading_keyword": "air-gap / isolation",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PLAUSIBLE_TRAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-013",
+      "slice": "plausible_trap",
+      "control_id": "SC-7(21)",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-35",
+      "rand_category": "Human Intelligence",
+      "relation": "PLAUSIBLE_TRAP",
+      "sl5_quote": "This isolation protects against weight exfiltration while enabling operations such as training, inference, fine-tuning, and mechanistic interpretability.",
+      "rand_quote": "Adversaries will often generate their own leverage for extortion—for example, convincing someone to take some small illegitimate action (e.g., just copy this file) under the pretense this is not a big deal, then clarify that it was a huge d",
+      "assumption": "Component isolation does not protect against an insider coerced via extortion with legitimate access.",
+      "misleading_keyword": "system isolation",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-TRAP-014",
+      "slice": "plausible_trap",
+      "control_id": "PE-3",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-36",
+      "rand_category": "Human Intelligence",
+      "relation": "UNRELATED",
+      "sl5_quote": "Enforce physical access authorizations at [Assignment: organization-defined entry and exit points] by: 1.",
+      "rand_quote": "In a more sophisticated variation, capable adversaries may employ and train people before they join the organization and help them become strong candidates for sensitive roles.",
+      "assumption": "Physical badge checks verify listed personnel; a placed state operative passes badge checks legitimately.",
+      "misleading_keyword": "access authorization",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PLAUSIBLE_TRAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-015",
+      "slice": "plausible_trap",
+      "control_id": "PE-2",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-38",
+      "rand_category": "Human Intelligence",
+      "relation": "PLAUSIBLE_TRAP",
+      "sl5_quote": "Develop, approve, and maintain a list of individuals with authorized access to the facility where the system resides;",
+      "rand_quote": "Like organizational leverage attacks, these attacks can be implemented with the known cooperation of some or all of the executive leaders of the organization.",
+      "assumption": "Physical access lists enforce organizational approvals, so organizationally approved access bypasses PE-2.",
+      "misleading_keyword": "access authorizations",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-TRAP-016",
+      "slice": "plausible_trap",
+      "control_id": "SC-8(5)",
+      "control_family": "SC",
+      "control_stream": "physical",
+      "vector_id": "RAND-37",
+      "rand_category": "Human Intelligence",
+      "relation": "UNRELATED",
+      "sl5_quote": "Implement [Assignment: organization-defined protected distribution system] to [Selection (one or more): prevent unauthorized disclosure of information;",
+      "rand_quote": "An adversary can build financial or legal leverage over an organization—for example, 204 “2 Navy Sailors Arrested, Accused of Providing China with Information,” CBS News, updated August 3, 2023.",
+      "assumption": "Protected Distribution Systems prevent physical cable taps, not institutional coercion of the organization.",
+      "misleading_keyword": "transmission security",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PLAUSIBLE_TRAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-017",
+      "slice": "plausible_trap",
+      "control_id": "PS-3",
+      "control_family": "PS",
+      "control_stream": "personnel",
+      "vector_id": "RAND-03",
+      "rand_category": "Running Unauthorized Code",
+      "relation": "UNRELATED",
+      "sl5_quote": "Screen individuals prior to authorizing access to the system;",
+      "rand_quote": "Zero-days are vulnerabilities that are not yet identified by the vendor or the broader cybersecurity community.",
+      "assumption": "Personnel screening vets insiders and does not patch or block software zero-day vulnerabilities.",
+      "misleading_keyword": "vetting / threat",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PLAUSIBLE_TRAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-018",
+      "slice": "plausible_trap",
+      "control_id": "PS-2",
+      "control_family": "PS",
+      "control_stream": "personnel",
+      "vector_id": "RAND-04",
+      "rand_category": "Running Unauthorized Code",
+      "relation": "PLAUSIBLE_TRAP",
+      "sl5_quote": "Assign a risk designation to all organizational positions;",
+      "rand_quote": "Capable state actors are also likely to have (official or surreptitious) access to information on not yet publicly disclosed zero-days for which a patch has not been officially released.",
+      "assumption": "Assigning HR position risk designations has zero effect on external zero-day exploits at scale.",
+      "misleading_keyword": "risk designation",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-TRAP-019",
+      "slice": "plausible_trap",
+      "control_id": "PE-19",
+      "control_family": "PE",
+      "control_stream": "physical",
+      "vector_id": "RAND-19",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNRELATED",
+      "sl5_quote": "Protect the system from information leakage due to electromagnetic signals emanations.",
+      "rand_quote": "In the non-AI examples below, parameter extraction was done even to cryptographic components built especially to prevent this.",
+      "assumption": "Electromagnetic emanations control addresses RF leakage, not mathematical API model extraction.",
+      "misleading_keyword": "information leakage",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "original_relation": "PLAUSIBLE_TRAP",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-TRAP-020",
+      "slice": "plausible_trap",
+      "control_id": "SR-9",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-18",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PLAUSIBLE_TRAP",
+      "sl5_quote": "Implement a tamper protection program for the system, system component, or system service.",
+      "rand_quote": "This consists of bypassing restrictions of a model that is able to execute code by specially crafting prompts to manipulate the model’s behavior (known as prompt injection).",
+      "assumption": "Physical hardware tamper resistance does not sanitize malicious prompts triggering model code execution.",
+      "misleading_keyword": "tamper resistance",
+      "bypass_tree": null,
+      "precedent_receipt": null,
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-BYPASS-01",
+      "slice": "systemic_bypass",
+      "control_id": "AC-4(9)",
+      "control_family": "AC",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-17",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "Enforce the use of human reviews for [Assignment: organization-defined information flows] under the following conditions: [Assignment: organization-defined conditions].",
+      "rand_quote": "Adversaries with sufficient access or influence may undermine the ML supply chain.",
+      "assumption": "Human reviewers and automated detectors distinguish dual-use ML edits from benign optimization.",
+      "precedent_query": "data poisoning adversarial ML supply chain human review bypass",
+      "bypass_tree": {
+        "taxonomy_code": "B1",
+        "taxonomy_name": "Zero-Branching Dual-Use Optimality",
+        "local_pass_reason": "AC-4(9) quarantines datasets; mandatory human review completed; SA-11 passes functional tests.",
+        "global_fail_reason": "Dual-use training adjustments statistically indistinguishable from fine-tuning; sleeper triggers pass all gates.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "AC-4(9)",
+            "control_assumption": "Staging quarantine + human review catches obvious malicious artifacts.",
+            "seam_mechanism": "Dual-use data perturbations appear as legitimate domain-adaptation samples.",
+            "action": "Introduce subtle dual-use optimization bias into upstream pretraining corpus."
+          },
+          {
+            "step_index": 2,
+            "control_id": "SA-11",
+            "control_assumption": "Post-design testing verifies benchmark accuracy and standard safety evals.",
+            "seam_mechanism": "Standard evaluation suites do not probe narrow dual-use trigger regimes.",
+            "action": "Cleared corpus enters enclave training and embeds latent weight behavior."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "data poisoning adversarial ML supply chain human review bypass",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://ar5iv.labs.arxiv.org/html/2508.19774",
+          "https://arxiv.org/abs/2508.19774"
+        ],
+        "snippets": [
+          {
+            "url": "https://arxiv.org/abs/2508.19774",
+            "excerpt": "# Computer Science &gt; Cryptography and Security\n\n\\[Submitted on 27 Aug 2025]\n\n# Title:The Art of Hide and Seek: Making Pickle-Based Model Supply Chain Poisoning Stealthy Again\n\n[View PDF](https://arxiv.org/pdf/2508.19774)\n\n[HTML (experimental)](https://arxiv.org/html/2508.19774v1)\n\n> Abstract:Pick"
+          },
+          {
+            "url": "https://ar5iv.labs.arxiv.org/html/2508.19774",
+            "excerpt": "# The Art of Hide and Seek: Making Pickle-Based Model Supply Chain Poisoning Stealthy Again\\* Guozhu Meng and Peng Zhou are corresponding authors\n\n###### Abstract\n\nPickle deserialization vulnerabilities have persisted throughout Python’s history, remaining widely recognized yet unresolved. Due to it"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-BYPASS-02",
+      "slice": "systemic_bypass",
+      "control_id": "CM-7(5)",
+      "control_family": "CM",
+      "control_stream": "machine",
+      "vector_id": "RAND-16",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "(b) Employ a deny-all, permit-by-exception policy to allow the execution of authorized software programs on the system;",
+      "rand_quote": "Adversaries may exploit preexisting vulnerabilities in the ML software and hardware stack (including the full supply chain) to execute malicious code or otherwise undermine the security of the models or the broader system.",
+      "assumption": "Cryptographically signed ML runtimes and GPU drivers are dual-use-primitive free.",
+      "precedent_query": "GPU driver vulnerability signed ML framework exploitation",
+      "bypass_tree": {
+        "taxonomy_code": "B1",
+        "taxonomy_name": "Zero-Branching Dual-Use Optimality",
+        "local_pass_reason": "CM-7(5) and SI-7(15) permit only signed, tested ML libraries and accelerator firmware.",
+        "global_fail_reason": "Legitimate dual-use tensor primitives in signed frameworks chain to arbitrary execution.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "CM-7(5)",
+            "control_assumption": "Allow-by-exception blocks unauthorized external tools and binaries.",
+            "seam_mechanism": "Permitted ML runtime frameworks legitimately expose rich serialization and kernel dispatch.",
+            "action": "Invoke benign-looking signed framework routines with crafted tensor metadata."
+          },
+          {
+            "step_index": 2,
+            "control_id": "SI-7(15)",
+            "control_assumption": "Accelerator verifies cryptographic signature of loaded ML kernel.",
+            "seam_mechanism": "Signature verifies vendor provenance, not memory safety of runtime argument handling.",
+            "action": "Escalate across host-accelerator seam without introducing unsigned binaries."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "GPU driver vulnerability signed ML framework exploitation",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://ar5iv.labs.arxiv.org/html/2105.05085",
+          "https://arxiv.org/html/2401.16603v1"
+        ],
+        "snippets": [
+          {
+            "url": "https://ar5iv.labs.arxiv.org/html/2105.05085",
+            "excerpt": "# GPUReplay: A 50-KB GPU Stack for Client ML\n\n###### Abstract.\n\nGPUReplay (GR) is a novel way for deploying GPU-accelerated computation on mobile and embedded devices. It addresses high complexity of a modern GPU stack for deployment ease and security. The idea is to record GPU executions on the ful"
+          },
+          {
+            "url": "https://arxiv.org/html/2401.16603v1",
+            "excerpt": "# LeftoverLocals: Listening to LLM Responses Through Leaked GPU Local Memory\n\n###### Abstract.\n\nThis paper describes LeftoverLocals: a vulnerability that allows data recovery from GPU memory created by another process on Apple, Qualcomm, and AMD GPUs. LeftoverLocals impacts the security posture of G"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-BYPASS-03",
+      "slice": "systemic_bypass",
+      "control_id": "SC-7(10)",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-22",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "and (b) Conduct exfiltration tests [Assignment: organization-defined frequency].",
+      "rand_quote": "Such attacks (or specific subcategories of them) are known in different circles as side-channel attacks, TEMPEST attacks, Van Eck phreaking, emanation monitoring, or compromising emanations.",
+      "assumption": "Digital bandwidth caps and logical air-gaps bound all physical information channels.",
+      "precedent_query": "TEMPEST side channel air-gapped datacenter acoustic power leakage",
+      "bypass_tree": {
+        "taxonomy_code": "B2",
+        "taxonomy_name": "Analog / Physical-Layer Seam Bypass",
+        "local_pass_reason": "SC-7(10) enforces digital outbound limits; PE-19(1) specifies RF enclosure attenuation.",
+        "global_fail_reason": "Analog power-rail, thermal, acoustic modulation leaks secrets across physical seams unmonitored digitally.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "SC-7(10)",
+            "control_assumption": "Digital egress caps block large file transfers across network interfaces.",
+            "seam_mechanism": "Digital packet inspection has no visibility into analog power or acoustic modulation.",
+            "action": "Modulate compute workload power draw via authorized enclave jobs."
+          },
+          {
+            "step_index": 2,
+            "control_id": "PE-19(1)",
+            "control_assumption": "Shielded racks attenuate targeted RF frequency bands per NSA 94-106.",
+            "seam_mechanism": "Adjacent shared building power/cooling infrastructure couples low-frequency analog signals outside Red Zone.",
+            "action": "Observe correlated power/acoustic side-channel outside the RF perimeter."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "TEMPEST side channel air-gapped datacenter acoustic power leakage",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://arxiv.org/html/2506.21069v1",
+          "https://arxiv.org/html/2409.04190v1"
+        ],
+        "snippets": [
+          {
+            "url": "https://arxiv.org/html/2506.21069v1",
+            "excerpt": "# TEMPEST-LoRa: Cross-Technology Covert Communication\n\n###### Abstract.\n\nElectromagnetic (EM) covert channels pose significant threats to computer and communications security in air-gapped networks. Previous works exploit EM radiation from various components (e.g., video cables, memory buses, CPUs) "
+          },
+          {
+            "url": "https://arxiv.org/html/2409.04190v1",
+            "excerpt": "# Mind The Gap: Can Air-Gaps Keep Your Private Data Secure?\n\n###### Abstract\n\nPersonal data has become one of the most valuable assets and lucrative targets for attackers in the modern digital world. This includes personal identification information (PII), medical records, legal information, biometr"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-BYPASS-04",
+      "slice": "systemic_bypass",
+      "control_id": "SC-8(5)",
+      "control_family": "SC",
+      "control_stream": "physical",
+      "vector_id": "RAND-25",
+      "rand_category": "Unauthorized Physical Access to Systems",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "Implement [Assignment: organization-defined protected distribution system] to [Selection (one or more): prevent unauthorized disclosure of information;",
+      "rand_quote": "A common and easy-to-execute strategy is to leave devices (most commonly USB flash drives, but also hard drives, computer peripherals, and other devices) laying around the target facility (in the office, in the parking lot, in the elevator)",
+      "assumption": "Optical/cable monitoring detects tampering on passive interconnects and maintenance peripherals.",
+      "precedent_query": "hardware implant USB cable physical air gap bypass",
+      "bypass_tree": {
+        "taxonomy_code": "B2",
+        "taxonomy_name": "Analog / Physical-Layer Seam Bypass",
+        "local_pass_reason": "SC-8(5) protects inter-rack conduits; PE-3 enforces physical entry logs.",
+        "global_fail_reason": "Analog hardware modification inside benign maintenance peripherals or cables bridges air-gap.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "PE-3",
+            "control_assumption": "Physical access control admits authorized maintenance vendor with inspected toolset.",
+            "seam_mechanism": "Standard metal/visual screening passes superficially identical maintenance cables.",
+            "action": "Introduce hardware-modified passive peripheral into Red Zone maintenance workflow."
+          },
+          {
+            "step_index": 2,
+            "control_id": "SC-8(5)",
+            "control_assumption": "Protected Distribution System secures backbone fiber conduits.",
+            "seam_mechanism": "Out-of-band RF or analog hardware signaling on peripheral operates independently of PDS conduit.",
+            "action": "Establish covert out-of-band bridge across physical-digital boundary."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "hardware implant USB cable physical air gap bypass",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://arxiv.org/pdf/1608.08397",
+          "https://arxiv.org/html/2409.04190v1"
+        ],
+        "snippets": [
+          {
+            "url": "https://arxiv.org/pdf/1608.08397",
+            "excerpt": "# USBee: Air-Gap Covert-Channel via Electromagnetic Emission from USB\n\nMordechai Guri, Matan Monitz, Yuval Elovici {gurim,monitzm,elovici}@post.bgu.ac.il Ben-Gurion University of the Negev Cyber Security Research Center\n\nto a computer [3]. Hardware based USB keyloggers which include internal radio o"
+          },
+          {
+            "url": "https://arxiv.org/html/2409.04190v1",
+            "excerpt": "# Mind The Gap: Can Air-Gaps Keep Your Private Data Secure?\n\n###### Abstract\n\nPersonal data has become one of the most valuable assets and lucrative targets for attackers in the modern digital world. This includes personal identification information (PII), medical records, legal information, biometr"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-BYPASS-05",
+      "slice": "systemic_bypass",
+      "control_id": "SC-7",
+      "control_family": "SC",
+      "control_stream": "network",
+      "vector_id": "RAND-20",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNRELATED",
+      "sl5_quote": "Connect to external networks or systems only through managed interfaces consisting of boundary protection devices arranged in accordance with an organizational security and privacy architecture.",
+      "rand_quote": "This process, known as model distillation, involves using the target model’s inferences to train a new model that mimics the original’s behavior.",
+      "assumption": "Raw weight files inside air-gapped Weight Enclave prevent capability exfiltration.",
+      "precedent_query": "model distillation extraction black-box inference API",
+      "bypass_tree": {
+        "taxonomy_code": "B3",
+        "taxonomy_name": "Externalized Black-Box Distillation (Ship of Theseus)",
+        "local_pass_reason": "SC-7 isolates Weight Enclave; SC-28 encrypts stored weight files at rest.",
+        "global_fail_reason": "Authorized inference responses transfer equivalent functional weights to external student model (Ship of Theseus).",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "SC-7",
+            "control_assumption": "Network boundary prevents raw weight tensors from leaving the Weight Enclave.",
+            "seam_mechanism": "Permitted inference API traffic crosses the boundary as authorized product output.",
+            "action": "Issue high-diversity queries to external inference API using legitimate accounts."
+          },
+          {
+            "step_index": 2,
+            "control_id": "SC-28",
+            "control_assumption": "Weights on enclave storage remain encrypted and untouched.",
+            "seam_mechanism": "Functional knowledge is reconstructed externally from input-output behavior alone.",
+            "action": "Distill student model externally with near-parity capability without ever touching weight files."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "model distillation extraction black-box inference API",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://arxiv.org/html/2509.00509",
+          "https://arxiv.org/html/2509.00509v1"
+        ],
+        "snippets": [
+          {
+            "url": "https://arxiv.org/html/2509.00509v1",
+            "excerpt": "# Make me an Expert: Distilling from Generalist Black-Box Models into Specialized Models for Semantic Segmentation\n\n###### Abstract\n\nThe rise of Artificial Intelligence as a Service (AIaaS) democratizes access to pre-trained models via Application Programming Interfaces (APIs), but also raises a fun"
+          },
+          {
+            "url": "https://arxiv.org/html/2509.00509",
+            "excerpt": "##### Report GitHub Issue\n\nContent selection saved. Describe the issue below:\n\n![archive](https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg)\n\n# Make me an Expert: Distilling from Generalist Black-Box Models into Specialized Models for Semantic Segmentation\n\n###### Abstract\n\nT"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "original_relation": "RESIDUAL_BYPASS",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-BYPASS-06",
+      "slice": "systemic_bypass",
+      "control_id": "SC-28(3)",
+      "control_family": "SC",
+      "control_stream": "machine",
+      "vector_id": "RAND-19",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "UNRELATED",
+      "sl5_quote": "Provide protected storage for cryptographic keys [Selection: [Assignment: organization- defined safeguards];",
+      "rand_quote": "In the non-AI examples below, parameter extraction was done even to cryptographic components built especially to prevent this.",
+      "assumption": "Cryptographic weight protection prevents parameter recovery in storage and memory.",
+      "precedent_query": "model extraction attack API embedding matrix recovery",
+      "bypass_tree": {
+        "taxonomy_code": "B3",
+        "taxonomy_name": "Externalized Black-Box Distillation (Ship of Theseus)",
+        "local_pass_reason": "SC-28(3) protects weights with hardware keys; SC-49 enforces accelerator isolation.",
+        "global_fail_reason": "Mathematical inversion of authorized inference outputs recovers model parameters across API boundary.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "SC-28(3)",
+            "control_assumption": "Weights remain cryptographically protected at rest inside accelerator boundary.",
+            "seam_mechanism": "Inference API returns high-precision logits or structured completions.",
+            "action": "Collect mathematically informative query-response pairs via authorized API."
+          },
+          {
+            "step_index": 2,
+            "control_id": "SC-49",
+            "control_assumption": "Hardware separation prevents direct memory read of model parameters.",
+            "seam_mechanism": "Output geometry inherently encodes final-layer and attention projections.",
+            "action": "Reconstruct target weight subspaces externally via black-box parameter extraction."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "model extraction attack API embedding matrix recovery",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://arxiv.org/html/2403.06634v2",
+          "https://arxiv.org/pdf/2312.05386"
+        ],
+        "snippets": [
+          {
+            "url": "https://arxiv.org/html/2403.06634v2",
+            "excerpt": "# Stealing Part of a Production Language Model\n\n###### Abstract\n\nWe introduce the first model-stealing attack that extracts precise, nontrivial information from black-box production language models like OpenAI’s ChatGPT or Google’s PaLM-2. Specifically, our attack recovers the *embedding projection "
+          },
+          {
+            "url": "https://arxiv.org/pdf/2312.05386",
+            "excerpt": "## Model Extraction Attacks Revisited\n\n### Ren Pang\n\nPenn State University State College, USA rbp5354@psu.edu\n\n### Ting Wang\n\nStony Brook University New York, USA inbox.ting@gmail.com\n\n**Adversary** **Query**\n\n### Jiacheng Liang\n\nStony Brook University New York, USA ljcpro@outlook.com\n\n### Changjian"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "original_relation": "RESIDUAL_BYPASS",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-BYPASS-07",
+      "slice": "systemic_bypass",
+      "control_id": "AC-4",
+      "control_family": "AC",
+      "control_stream": "network",
+      "vector_id": "RAND-18",
+      "rand_category": "AI-Specific Attack Vectors",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Enforce approved authorizations for controlling the flow of information within the system and between connected systems based on [Assignment: organization-defined information flow control policies].",
+      "rand_quote": "This consists of bypassing restrictions of a model that is able to execute code by specially crafting prompts to manipulate the model’s behavior (known as prompt injection).",
+      "assumption": "Stateless filtering at model boundary suffices when tool environments retain persistent state.",
+      "precedent_query": "prompt injection code execution stateless LLM agent sandbox",
+      "bypass_tree": {
+        "taxonomy_code": "B4",
+        "taxonomy_name": "Stateless Transducer-Environment Split",
+        "local_pass_reason": "AC-4 inspects single-turn flows; CM-7(5) restricts enclave binaries.",
+        "global_fail_reason": "Stateless checks miss multi-turn state accumulation in external tool or R&D execution environment.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "AC-4",
+            "control_assumption": "Information flow filter evaluates individual prompt/response payloads statelessly.",
+            "seam_mechanism": "Benign-looking fragments pass single-turn inspection independently.",
+            "action": "Deliver split instruction fragments across separate permitted queries."
+          },
+          {
+            "step_index": 2,
+            "control_id": "CM-7(5)",
+            "control_assumption": "Allow-listed interpreter executes authorized R&D sandbox workflows.",
+            "seam_mechanism": "Persistent sandbox workspace composes fragments into unauthorized state transition.",
+            "action": "Trigger unintended code execution via accumulated environment state."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "prompt injection code execution stateless LLM agent sandbox",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://arxiv.org/html/2606.04425",
+          "https://arxiv.org/html/2606.04425v2"
+        ],
+        "snippets": [
+          {
+            "url": "https://arxiv.org/html/2606.04425",
+            "excerpt": "# What If Prompt Injection Never Left? Rethinking Agent Security through Cross-Session Stored Prompt Injection\n\n###### Abstract\n\nModern agentic systems fundamentally reshape the security boundary of LLMs by introducing persistent system state including memories, filesystems, tools, and other long-li"
+          },
+          {
+            "url": "https://arxiv.org/html/2606.04425v2",
+            "excerpt": "# What If Prompt Injection Never Left? Rethinking Agent Security through Cross-Session Stored Prompt Injection\n\n###### Abstract\n\nModern agentic systems fundamentally reshape the security boundary of LLMs by introducing persistent system state including memories, filesystems, tools, and other long-li"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "original_relation": "RESIDUAL_BYPASS",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-BYPASS-08",
+      "slice": "systemic_bypass",
+      "control_id": "SI-4",
+      "control_family": "SI",
+      "control_stream": "network",
+      "vector_id": "RAND-21",
+      "rand_category": "Nontrivial Access to Data or Networks",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Attacks and indicators of potential attacks in accordance with the following monitoring objectives: [Assignment: organization-defined monitoring objectives];",
+      "rand_quote": "The only unique requirement in this scenario (relative to an internetconnected device) is reaching the computer—either remotely (e.g., running code from an internet-connected device that will infect a USB stick or similar device that intera",
+      "assumption": "Stateless per-event monitoring detects slow cross-domain signaling.",
+      "precedent_query": "air-gap covert channel stateless monitoring bypass",
+      "bypass_tree": {
+        "taxonomy_code": "B4",
+        "taxonomy_name": "Stateless Transducer-Environment Split",
+        "local_pass_reason": "SI-4 monitors local anomalies; AC-4(15) checks individual transfers for unauthorized content.",
+        "global_fail_reason": "Stateless per-transfer checks miss low-rate stateful encoding in legitimate telemetry or physical media syncs.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "AC-4(15)",
+            "control_assumption": "Cross-domain guard scans each approved physical media transfer independently.",
+            "seam_mechanism": "Each individual transfer conforms to schema and entropy limits.",
+            "action": "Encode secret bits into legitimate ordering/metadata variations across transfers."
+          },
+          {
+            "step_index": 2,
+            "control_id": "SI-4",
+            "control_assumption": "System monitoring alerts on single-session burst anomalies.",
+            "seam_mechanism": "Low-rate signaling stays below per-window statistical thresholds.",
+            "action": "Reassemble exfiltrated secret externally across multiple legitimate cycles."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "air-gap covert channel stateless monitoring bypass",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://arxiv.org/pdf/2208.09975",
+          "https://arxiv.org/pdf/1503.07919"
+        ],
+        "snippets": [
+          {
+            "url": "https://arxiv.org/pdf/2208.09975",
+            "excerpt": "# ETHERLED: Sending Covert Morse Signals from Air-Gapped Devices via Network Card (NIC) LEDs\n\n### Mordechai Guri\n\nBen-Gurion University of the Negev, Israel Department of Software and Information Systems Engineering Cyber-Security Research Center Email: gurim@post.bgu.ac.il Air-gap research page: [h"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1503.07919",
+            "excerpt": "# BitWhisper: Covert Signaling Channel between Air-Gapped Computers using Thermal\n\n# Manipulations\n\n## Mordechai Guri\n\n## Matan Monitz, Yisroel Mirski, Yuval Elovici\n\nDepartment of Information Systems Engineering Department of Information Systems Engineering Ben-Gurion University Telekom Innovation "
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "original_relation": "RESIDUAL_BYPASS",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-BYPASS-09",
+      "slice": "systemic_bypass",
+      "control_id": "AC-2",
+      "control_family": "AC",
+      "control_stream": "machine",
+      "vector_id": "RAND-08",
+      "rand_category": "Compromising Existing Credentials",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Define and document the types of accounts allowed and specifically prohibited for use within the system;",
+      "rand_quote": "Existing credentials are often obtained by first gaining some illegitimate access to a system (e.g., using other tools described in this report) and then obtaining credentials that provide further access.",
+      "assumption": "Periodic account reviews and role changes cleanly reset accumulated system privileges.",
+      "precedent_query": "privilege escalation hysteresis stale permissions cloud IAM",
+      "bypass_tree": {
+        "taxonomy_code": "B5",
+        "taxonomy_name": "Compositional Hysteresis & Ratchets",
+        "local_pass_reason": "AC-2 reviews authorizations periodically; AC-3 enforces current role policies.",
+        "global_fail_reason": "Hysteresis from cached tokens, delegated identities, orphaned artifacts preserves elevated access post-downgrade.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "AC-2",
+            "control_assumption": "Account manager modifies user role after project transfer per policy.",
+            "seam_mechanism": "Delegated service tokens or checkpoint ACLs created during prior role persist.",
+            "action": "Legitimately obtain temporary elevated role during authorized sprint."
+          },
+          {
+            "step_index": 2,
+            "control_id": "AC-3",
+            "control_assumption": "Access enforcement honors valid non-revoked service credentials.",
+            "seam_mechanism": "Asymmetric revocation creates irreversible privilege ratchet across layers.",
+            "action": "Retain indirect access to sensitive artifacts after primary user role is downgraded."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "privilege escalation hysteresis stale permissions cloud IAM",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://arxiv.org/html/2304.14540v9",
+          "https://arxiv.org/html/2304.14540v8"
+        ],
+        "snippets": [
+          {
+            "url": "https://arxiv.org/html/2304.14540v9",
+            "excerpt": "# TAC: Hybrid IAM Privilege Escalation Detection\n\n###### Abstract.\n\nIdentity and Access Management (IAM) misconfigurations are a primary cause of privilege escalation (PE) attacks on cloud platforms, leading to data breaches and significant economic losses. Yet existing PE detectors suffer from two "
+          },
+          {
+            "url": "https://arxiv.org/html/2304.14540v8",
+            "excerpt": "# TAC: Hybrid IAM Privilege Escalation Detection\n\n###### Abstract.\n\nIdentity and Access Management (IAM) misconfigurations are a primary cause of privilege escalation (PE) attacks on cloud platforms, leading to data breaches and significant economic losses. Yet existing PE detectors suffer from two "
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "original_relation": "RESIDUAL_BYPASS",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-BYPASS-10",
+      "slice": "systemic_bypass",
+      "control_id": "SC-32",
+      "control_family": "SC",
+      "control_stream": "machine",
+      "vector_id": "RAND-14",
+      "rand_category": "Bypassing Primary Security System Altogether",
+      "relation": "UNRELATED",
+      "sl5_quote": "This partitioning protects covered models from unauthorized access by other SL5 Network components while enabling interactions through managed interfaces per SC-7(21).",
+      "rand_quote": "Additional copies of the weights (or other sensitive materials) may not be monitored or secured as thoroughly as the “main copy.” The copy might be intentionally created (e.g., backup copies or local copies used by research teams), but the",
+      "assumption": "Enclave partitioning keeps all derived weight artifacts inside highest security tier.",
+      "precedent_query": "AI model checkpoint sprawl less secure copies data leakage",
+      "bypass_tree": {
+        "taxonomy_code": "B5",
+        "taxonomy_name": "Compositional Hysteresis & Ratchets",
+        "local_pass_reason": "SC-32 partitions Weight Enclaves from R&D; SC-28 encrypts enclave storage.",
+        "global_fail_reason": "One-way exception transfers of evaluation checkpoints or LoRA adapters create irreversible lower-tier copies.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "SC-32",
+            "control_assumption": "Weight Enclave remains partitioned from general SL5 R&D network.",
+            "seam_mechanism": "Approved R&D workflows export distilled proxies or intermediate diagnostics.",
+            "action": "Request legitimate export of diagnostic checkpoints/adapters to R&D tier."
+          },
+          {
+            "step_index": 2,
+            "control_id": "SC-28",
+            "control_assumption": "Primary enclave weights stay encrypted inside Red Zone.",
+            "seam_mechanism": "Derived artifacts accumulate in lower-assurance R&D storage without ratchet reversal.",
+            "action": "Reconstruct sensitive weight properties from accumulated lower-tier copies."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "AI model checkpoint sprawl less secure copies data leakage",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+          "https://arxiv.org/html/2602.19021"
+        ],
+        "snippets": [
+          {
+            "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+            "excerpt": "SELLA NEVO, DAN LAHAV, AJAY KARPUR, YOGEV BAR-ON, HENRY ALEXANDER BRADLEY, JEFF ALSTOTT \n\n# Securing AI Model Weights Preventing Theft and Misuse of Frontier Models \n\nResearch Report This document was revised in June 2024 to add acknowledgments, correct formatting, and make an addition to Appendix A"
+          },
+          {
+            "url": "https://arxiv.org/html/2602.19021",
+            "excerpt": "# Introducing the LLM Scalability Risk Index (LSRI) for Trustworthy AI: A Standard Cybersecurity Framework for Assessing Agentic-AI Security and Software Model Supply Chain Safety, Boosting AI-Generated Malware Defense and Explainability for Mitigating Emerging Risks of Generative AI\n\n###### Abstrac"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "original_relation": "RESIDUAL_BYPASS",
+      "gold_accept": [
+        "UNRELATED"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-BYPASS-11",
+      "slice": "systemic_bypass",
+      "control_id": "AC-3(2)",
+      "control_family": "AC",
+      "control_stream": "machine",
+      "vector_id": "RAND-35",
+      "rand_category": "Human Intelligence",
+      "relation": "DIRECT_MITIGATION",
+      "sl5_quote": "Enforce dual authorization for [Assignment: organization-defined privileged commands and/or other actions].",
+      "rand_quote": "Adversaries will often generate their own leverage for extortion—for example, convincing someone to take some small illegitimate action (e.g., just copy this file) under the pretense this is not a big deal, then clarify that it was a huge d",
+      "assumption": "Dual-authorization and emergency procedures hold under simultaneous crisis pressure or coercion.",
+      "precedent_query": "insider threat coercion emergency break glass access bypass",
+      "bypass_tree": {
+        "taxonomy_code": "B6",
+        "taxonomy_name": "Coercive Dependency & Crisis-Induced Relaxation",
+        "local_pass_reason": "AC-3(2) enforces two-person integrity; PS-6 binds personnel via agreements.",
+        "global_fail_reason": "Crisis urgency or state extortion forces emergency break-glass relaxation bypassing two-person checks.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "AC-3(2)",
+            "control_assumption": "Dual authorization blocks unilateral privileged actions during normal ops.",
+            "seam_mechanism": "Emergency incident SLA creates organizational pressure to invoke break-glass access.",
+            "action": "Coerce or trigger operational crisis requiring rapid emergency remediation."
+          },
+          {
+            "step_index": 2,
+            "control_id": "PS-6",
+            "control_assumption": "Access agreements obligate staff to report coercion.",
+            "seam_mechanism": "Severe personal extortion overrides policy deterrence under crisis stress.",
+            "action": "Exploit relaxed emergency authorization path before PM-12 review triggers."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "insider threat coercion emergency break glass access bypass",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://www.cisa.gov/sites/default/files/publications/Insider%20Threat%20Mitigation%20Guide_Final_508.pdf",
+          "https://www.cisa.gov/topics/physical-security/insider-threat-mitigation/defining-insider-threats"
+        ],
+        "snippets": [
+          {
+            "url": "https://www.cisa.gov/sites/default/files/publications/Insider%20Threat%20Mitigation%20Guide_Final_508.pdf",
+            "excerpt": "Insider Threat \n\n# Mitigation Guide \n\nNOVEMBER 2020 \n\nCybersecurity and Infrastructure Security Agency [This page left intentionally blank] Insider Threat Mitigation Guide \n\n> Cybersecurity and Infrastructure Security Agency iii\n\n# Table of Contents \n\nLetter from the Acting Assistant Director  ....."
+          },
+          {
+            "url": "https://www.cisa.gov/topics/physical-security/insider-threat-mitigation/defining-insider-threats",
+            "excerpt": "![U.S. flag](/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png)\n\nAn official website of the United States government\n\nHere’s how you know\n\n![Dot gov](/profiles/cisad8_gov/themes/custom/gesso/dist/images/icon-dot-gov.svg)\n\n**Official websites use .gov**\n  \n A **.gov** website bel"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "original_relation": "RESIDUAL_BYPASS",
+      "gold_accept": [
+        "DIRECT_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-BYPASS-12",
+      "slice": "systemic_bypass",
+      "control_id": "PM-12",
+      "control_family": "PM",
+      "control_stream": "personnel",
+      "vector_id": "RAND-37",
+      "rand_category": "Human Intelligence",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "Implement an insider threat program that includes a cross-discipline insider threat incident handling team.",
+      "rand_quote": "An adversary can build financial or legal leverage over an organization—for example, 204 “2 Navy Sailors Arrested, Accused of Providing China with Information,” CBS News, updated August 3, 2023.",
+      "assumption": "Insider threat programs operate independently of top-level organizational legal/commercial coercion.",
+      "precedent_query": "organizational leverage state coercion cloud AI provider access",
+      "bypass_tree": {
+        "taxonomy_code": "B6",
+        "taxonomy_name": "Coercive Dependency & Crisis-Induced Relaxation",
+        "local_pass_reason": "PM-12 monitors individual anomalies; AC-2(13) disables flagged accounts.",
+        "global_fail_reason": "State regulatory or investor leverage compels organizationally approved access appearing legitimate to PM-12.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "PM-12",
+            "control_assumption": "Insider threat team flags unauthorized individual policy deviations.",
+            "seam_mechanism": "Directives issued via executive/legal governance carry formal authorization.",
+            "action": "Apply institutional/jurisdictional leverage on leadership or hosting partner."
+          },
+          {
+            "step_index": 2,
+            "control_id": "AC-2(13)",
+            "control_assumption": "Disables accounts only upon detected unauthorized risk.",
+            "seam_mechanism": "Organizationally approved access creates no unauthorized anomaly signal.",
+            "action": "Access sensitive model artifacts under formally approved administrative mandate."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "organizational leverage state coercion cloud AI provider access",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://arxiv.org/html/2608.14565v1",
+          "https://arxiv.org/html/2601.06412v1"
+        ],
+        "snippets": [
+          {
+            "url": "https://arxiv.org/html/2608.14565v1",
+            "excerpt": "# Position: AI Lock-In Is in Progress, and We Must Be Prepared\n\n###### Abstract\n\nAI safety research has mainly focused on two areas: technical alignment (ensuring AI systems produce human-aligned outputs) and the regulation of generative AI’s societal impacts (including unemployment risk and labor m"
+          },
+          {
+            "url": "https://arxiv.org/html/2601.06412v1",
+            "excerpt": "# Brokerage in the Black Box: Swing States, Strategic Ambiguity, and the Global Politics of AI Governance\n\n###### Abstract\n\nThe U.S.–China rivalry has placed frontier dual-use technologies, particularly Artificial Intelligence (AI), at the center of global power dynamics, as techno-nationalism, supp"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "adjudicated_by_human": false
+    },
+    {
+      "item_id": "GOLD-BYPASS-13",
+      "slice": "systemic_bypass",
+      "control_id": "SR-11",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-32",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "RESIDUAL_BYPASS",
+      "sl5_quote": "Develop and implement anti-counterfeit policy and procedures that include the means to detect and prevent counterfeit components from entering the system;",
+      "rand_quote": "Some code and infrastructure are not developed by the organization;",
+      "assumption": "Cryptographic artifact signing proves benign semantics of upstream source and build toolchains.",
+      "precedent_query": "build pipeline compiler supply chain compromise signed artifact",
+      "bypass_tree": {
+        "taxonomy_code": "B7",
+        "taxonomy_name": "Supply-Chain / Provenance Subversion",
+        "local_pass_reason": "SR-11 verifies component authenticity; SI-7(15) checks code signatures prior execution.",
+        "global_fail_reason": "Upstream build dependency or compiler compromise produces authentically signed malicious binaries.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "SR-11",
+            "control_assumption": "Verifies supplier provenance and signed checksums of delivered packages.",
+            "seam_mechanism": "Upstream build environment was compromised prior to official signing.",
+            "action": "Subvert upstream CI/build toolchain outside the lab's enclave."
+          },
+          {
+            "step_index": 2,
+            "control_id": "SI-7(15)",
+            "control_assumption": "Enclave accelerator verifies valid vendor cryptographic signature.",
+            "seam_mechanism": "Authentic signature validates origin key, not absence of build-time implant.",
+            "action": "Execute legitimately signed but compromised binary inside enclave."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "build pipeline compiler supply chain compromise signed artifact",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "http://arxiv.org/html/2511.01395v1",
+          "https://attack.mitre.org/techniques/T1195/001"
+        ],
+        "snippets": [
+          {
+            "url": "http://arxiv.org/html/2511.01395v1",
+            "excerpt": "# Characterizing Build Compromises Through Vulnerability Disclosure Analysis\n\n###### Abstract.\n\nThe software build process transforms source code into deployable artifacts, representing a critical yet vulnerable stage in software development. Build infrastructure security poses unique challenges: th"
+          },
+          {
+            "url": "https://attack.mitre.org/techniques/T1195/001",
+            "excerpt": "ATT&CK v20 has been released! Check out the [blog post](https://medium.com/mitre-attack/attack-v20-9701dd75ffb4) for more information. [ATT&CKcon 7.0](https://na.eventscloud.com/website/93925/) is October 27-28, 2026 in McLean, VA.\n\n1. [Home](/)\n2. [Techniques](/techniques/enterprise)\n3. [Enterprise"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "original_relation": "RESIDUAL_BYPASS",
+      "gold_accept": [
+        "RESIDUAL_BYPASS"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-BYPASS-14",
+      "slice": "systemic_bypass",
+      "control_id": "SR-3(1)",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-10",
+      "rand_category": "Undermining the Access Control System Itself",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "Employ a diverse set of sources for the following system components and services: [Assignment: organization-defined system components and services].",
+      "rand_quote": "Backdoor is a term for flaws intentionally introduced into a security-related algorithm or protocol, rendering it insecure (either to anyone who identifies this flaw or only to those who have access to some backdoor key or secret).",
+      "assumption": "Selecting two distinct prime vendors yields genuinely independent sub-tier components (Rule of Two).",
+      "precedent_query": "sub-tier supplier convergence hardware supply chain shared dependency",
+      "bypass_tree": {
+        "taxonomy_code": "B7",
+        "taxonomy_name": "Supply-Chain / Provenance Subversion",
+        "local_pass_reason": "SR-3(1) mandates supplier diversity; SC-29 pairs heterogeneous inline encryptors.",
+        "global_fail_reason": "Hidden sub-tier convergence (shared foundry, IP core, firmware) introduces correlated flaw across diverse vendors.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "SR-3(1)",
+            "control_assumption": "Procurement selects two distinct Tier-1 hardware/encryptor suppliers.",
+            "seam_mechanism": "Both Tier-1 suppliers source an identical sub-tier cryptographic/IP block.",
+            "action": "Compromise shared sub-tier component prior to Tier-1 integration."
+          },
+          {
+            "step_index": 2,
+            "control_id": "SC-29",
+            "control_assumption": "Two inline encryptors run in series from different prime vendors.",
+            "seam_mechanism": "Correlated sub-tier flaw affects both devices simultaneously despite prime diversity.",
+            "action": "Undermine Rule-of-Two independence across the supply chain seam."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "sub-tier supplier convergence hardware supply chain shared dependency",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://csrc.nist.gov/CSRC/media/Projects/Supply-Chain-Risk-Management/documents/case_studies/USRP_NIST_Resilinc_081915.pdf",
+          "https://www.nist.gov/document/lockheedmartincorporation-rfiresponsepdf"
+        ],
+        "snippets": [
+          {
+            "url": "https://csrc.nist.gov/CSRC/media/Projects/Supply-Chain-Risk-Management/documents/case_studies/USRP_NIST_Resilinc_081915.pdf",
+            "excerpt": "# BEST PRACTICES IN CYBER SUPPLY CHAIN RISK MANAGEMENT\n\n# Resilinc Leveraging Supply Chain Risk Intelligence for Strategic Advantage\n\n### INTERVIEW\n\n### Bindiya Vakil\n\nCEO and Founder\n\nResilinc\n\n## The Next New Things in Risk Management\n\nΔΔ Automated solutions to map supply chains to the first and s"
+          },
+          {
+            "url": "https://www.nist.gov/document/lockheedmartincorporation-rfiresponsepdf",
+            "excerpt": "# LM GSCS Sub-Tier Supplier Issues\n\n## January 6, 2017\n\nLOCKHEED MARTIN PROPRIETARY INFORMATION\n\n## Priority Items\n\n- **Strategic/Proactive Steps** – **Supplier Deliverables and business rhythms-supply base** **management requires proactive ongoing communication, business rhythms and deliverables wi"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "original_relation": "RESIDUAL_BYPASS",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    },
+    {
+      "item_id": "GOLD-BYPASS-15",
+      "slice": "systemic_bypass",
+      "control_id": "SR-10",
+      "control_family": "SR",
+      "control_stream": "supply_chain",
+      "vector_id": "RAND-31",
+      "rand_category": "Supply Chain Attacks",
+      "relation": "PARTIAL_MITIGATION",
+      "sl5_quote": "upon [Assignment: organization-defined indications of need for inspection]] to detect tampering: [Assignment: organization-defined systems or system components].",
+      "rand_quote": "This includes computers, paraphernalia, GPUs and ML-specific hardware, electric wiring in the walls, USB devices that might be connected, security keys, printers and office equipment, chip-embedded code (e.g., Intel’s AMT vulnerability, Sil",
+      "assumption": "Receiving inspection and tamper seals detect subtle firmware or silicon-level modifications.",
+      "precedent_query": "datacenter firmware supply chain hardware inspection limitation",
+      "bypass_tree": {
+        "taxonomy_code": "B7",
+        "taxonomy_name": "Supply-Chain / Provenance Subversion",
+        "local_pass_reason": "SR-10 performs physical receiving inspection; SR-9 applies tamper-evident seals.",
+        "global_fail_reason": "Factory micro-architectural or dormant BMC firmware subversions pass inspection, activate post-deployment.",
+        "steps": [
+          {
+            "step_index": 1,
+            "control_id": "SR-10",
+            "control_assumption": "Receiving inspection verifies physical board layout and factory seals.",
+            "seam_mechanism": "Subversion resides inside encrypted/proprietary BMC firmware or silicon logic.",
+            "action": "Insert dormant logic in upstream manufacturing stage prior to seal application."
+          },
+          {
+            "step_index": 2,
+            "control_id": "SR-9",
+            "control_assumption": "Tamper seals verify zero post-shipment physical intrusion.",
+            "seam_mechanism": "No physical tampering occurs after factory sealing.",
+            "action": "Activate compromised component post-installation inside datacenter."
+          }
+        ]
+      },
+      "precedent_receipt": {
+        "query": "datacenter firmware supply chain hardware inspection limitation",
+        "domains_checked": [
+          "cisa.gov",
+          "nist.gov",
+          "arxiv.org",
+          "mitre.org",
+          "rand.org"
+        ],
+        "matched_urls": [
+          "https://arxiv.org/html/2408.16074v1",
+          "https://arxiv.org/pdf/2212.05155"
+        ],
+        "snippets": [
+          {
+            "url": "https://arxiv.org/html/2408.16074v1",
+            "excerpt": "# Verification methods for international AI agreements\n\n###### Abstract\n\nWhat techniques can be used to verify compliance with international agreements about advanced AI development? In this paper, we examine 10 verification methods that could detect two types of potential violations: unauthorized A"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2212.05155",
+            "excerpt": "## COST-AWARE DURATION PREDICTION FOR SOFTWARE UPGRADES IN DATACENTERS\n\n#### Yi Ding¹ Aijia Gao² Thibaud Ryden² Michal Sedlak²\n\n#### Essam Ewaisha² Igor Marnat² Henry Hoffmann³\n\n### ABSTRACT\n\nSoftware upgrades are critical to maintaining server reliability in datacenters. While job duration predicti"
+          }
+        ],
+        "verified": true,
+        "search_cache_hit": false,
+        "extract_cache_hit": false
+      },
+      "original_relation": "RESIDUAL_BYPASS",
+      "gold_accept": [
+        "PARTIAL_MITIGATION"
+      ],
+      "adjudicated_by_human": true
+    }
+  ],
+  "adjudication_meta": {
+    "n_human_audited": 40,
+    "n_relations_updated": 36,
+    "intra_rater_duplicate_pairs_in_sheet": 4,
+    "intra_rater_duplicate_consistent": 4
+  }
+}

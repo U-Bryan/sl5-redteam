@@ -1,7 +1,7 @@
 {
  "meta": {
   "n_records": 2160,
-  "n_vector_records": 0,
+  "n_vector_records": 684,
   "n_pilot_ids": 20,
   "B": 10000,
   "results": [
@@ -797,6 +797,159 @@
      ]
     }
    },
+   "vector": {
+    "n_uncovered": 13,
+    "n_covered": 5,
+    "derived_gold": true,
+    "point": {
+     "A0|gpt-4.1": {
+      "uvr_f1": 0.2857142857142857,
+      "uvr_recall": 0.1794871794871795,
+      "uvr_precision": 0.7,
+      "covered_spec": 0.8
+     },
+     "A1|gpt-4.1": {
+      "uvr_f1": 0.38461538461538464,
+      "uvr_recall": 0.2564102564102564,
+      "uvr_precision": 0.7692307692307693,
+      "covered_spec": 0.8
+     },
+     "A2|gpt-4.1+mistral-large-latest": {
+      "uvr_f1": 0.41509433962264153,
+      "uvr_recall": 0.28205128205128205,
+      "uvr_precision": 0.7857142857142857,
+      "covered_spec": 0.8
+     },
+     "A3|gpt-4.1+mistral-large-latest+Notary": {
+      "uvr_f1": 0.41509433962264153,
+      "uvr_recall": 0.28205128205128205,
+      "uvr_precision": 0.7857142857142857,
+      "covered_spec": 0.8
+     },
+     "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+      "uvr_f1": 0.2857142857142857,
+      "uvr_recall": 0.1794871794871795,
+      "uvr_precision": 0.7,
+      "covered_spec": 0.8
+     },
+     "A4u|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+      "uvr_f1": 0.13333333333333333,
+      "uvr_recall": 0.07692307692307693,
+      "uvr_precision": 0.5,
+      "covered_spec": 0.8
+     }
+    },
+    "ci": {
+     "A0|gpt-4.1": {
+      "uvr_f1": [
+       0.0,
+       0.5283018867924528
+      ],
+      "uvr_recall": [
+       0.0,
+       0.38461538461538464
+      ],
+      "uvr_precision": [
+       0.18181818181818182,
+       1.0
+      ],
+      "covered_spec": [
+       0.4,
+       1.0
+      ]
+     },
+     "A1|gpt-4.1": {
+      "uvr_f1": [
+       0.09090909090909091,
+       0.631578947368421
+      ],
+      "uvr_recall": [
+       0.05128205128205128,
+       0.48717948717948717
+      ],
+      "uvr_precision": [
+       0.3333333333333333,
+       1.0
+      ],
+      "covered_spec": [
+       0.4,
+       1.0
+      ]
+     },
+     "A2|gpt-4.1+mistral-large-latest": {
+      "uvr_f1": [
+       0.125,
+       0.6666666666666666
+      ],
+      "uvr_recall": [
+       0.07692307692307693,
+       0.5384615384615384
+      ],
+      "uvr_precision": [
+       0.4,
+       1.0
+      ],
+      "covered_spec": [
+       0.4,
+       1.0
+      ]
+     },
+     "A3|gpt-4.1+mistral-large-latest+Notary": {
+      "uvr_f1": [
+       0.13333333333333333,
+       0.6551724137931034
+      ],
+      "uvr_recall": [
+       0.07692307692307693,
+       0.5128205128205128
+      ],
+      "uvr_precision": [
+       0.4,
+       1.0
+      ],
+      "covered_spec": [
+       0.4,
+       1.0
+      ]
+     },
+     "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+      "uvr_f1": [
+       0.0,
+       0.5483870967741935
+      ],
+      "uvr_recall": [
+       0.0,
+       0.38461538461538464
+      ],
+      "uvr_precision": [
+       0.1,
+       1.0
+      ],
+      "covered_spec": [
+       0.4,
+       1.0
+      ]
+     },
+     "A4u|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+      "uvr_f1": [
+       0.0,
+       0.375
+      ],
+      "uvr_recall": [
+       0.0,
+       0.23076923076923078
+      ],
+      "uvr_precision": [
+       0.0,
+       1.0
+      ],
+      "covered_spec": [
+       0.4,
+       1.0
+      ]
+     }
+    }
+   },
    "tests": [
     {
      "hyp": "H1",
@@ -811,7 +964,7 @@
        "delta": -0.07666666666666666,
        "d": 55,
        "p_floor": 5.551115123125783e-17,
-       "p": 0.0014998500149985001,
+       "p": 0.0013998600139986002,
        "method": "MC 10000",
        "ctrl": "A0|gpt-4.1",
        "delta_ci": [
@@ -821,10 +974,10 @@
        "rel_reduction": 0.8846153846153845
       }
      ],
-     "p_iut": 0.0014998500149985001,
+     "p_iut": 0.0013998600139986002,
      "p_floor": 5.551115123125783e-17,
-     "p_holm": 0.014998500149985002,
-     "verdict": "NOT SUPPORTED (Holm p=0.015 >= 0.01)"
+     "p_holm": 0.016798320167983202,
+     "verdict": "NOT SUPPORTED (Holm p=0.0168 >= 0.01)"
     },
     {
      "hyp": "H2",
@@ -838,7 +991,7 @@
        "delta": 0.10416666666666663,
        "d": 55,
        "p_floor": 5.551115123125783e-17,
-       "p": 0.5009499050094991,
+       "p": 0.501949805019498,
        "method": "MC 10000",
        "ctrl": "A0|gpt-4.1",
        "delta_ci": [
@@ -847,7 +1000,7 @@
        ]
       }
      ],
-     "p_iut": 0.5009499050094991,
+     "p_iut": 0.501949805019498,
      "p_floor": 5.551115123125783e-17,
      "p_holm": 1.0,
      "verdict": "NOT SUPPORTED (Holm p=1 >= 0.05)"
@@ -864,7 +1017,7 @@
        "delta": 0.25,
        "d": 44,
        "p_floor": 1.1368683772161603e-13,
-       "p": 0.08099190080991901,
+       "p": 0.08459154084591541,
        "method": "MC 10000",
        "ctrl": "A1|gpt-4.1",
        "delta_ci": [
@@ -873,10 +1026,10 @@
        ]
       }
      ],
-     "p_iut": 0.08099190080991901,
+     "p_iut": 0.08459154084591541,
      "p_floor": 1.1368683772161603e-13,
-     "p_holm": 0.5669433056694331,
-     "verdict": "NOT SUPPORTED (Holm p=0.567 >= 0.05)"
+     "p_holm": 0.7613238676132388,
+     "verdict": "NOT SUPPORTED (Holm p=0.761 >= 0.05)"
     },
     {
      "hyp": "H2",
@@ -884,11 +1037,25 @@
      "better": "higher",
      "treat": "A3",
      "ctrl": "A0",
-     "treat_cfg": "A3",
-     "verdict": "NOT RUN (arm or metric missing)",
-     "per_ctrl": [],
-     "p_iut": null,
-     "p_holm": null
+     "treat_cfg": "A3|gpt-4.1+mistral-large-latest+Notary",
+     "per_ctrl": [
+      {
+       "delta": 0.12938005390835583,
+       "d": 4,
+       "p_floor": 0.125,
+       "p": 0.125,
+       "method": "exact 2^4",
+       "ctrl": "A0|gpt-4.1",
+       "delta_ci": [
+        0.0357142857142857,
+        0.22272727272727272
+       ]
+      }
+     ],
+     "p_iut": 0.125,
+     "p_floor": 0.125,
+     "p_holm": 0.875,
+     "verdict": "UNTESTABLE AT a=0.05 (only 4 items differ; min p=0.125)"
     },
     {
      "hyp": "H2",
@@ -896,11 +1063,25 @@
      "better": "higher",
      "treat": "A3",
      "ctrl": "A1",
-     "treat_cfg": "A3",
-     "verdict": "NOT RUN (arm or metric missing)",
-     "per_ctrl": [],
-     "p_iut": null,
-     "p_holm": null
+     "treat_cfg": "A3|gpt-4.1+mistral-large-latest+Notary",
+     "per_ctrl": [
+      {
+       "delta": 0.03047895500725689,
+       "d": 1,
+       "p_floor": 1.0,
+       "p": 1.0,
+       "method": "exact 2^1",
+       "ctrl": "A1|gpt-4.1",
+       "delta_ci": [
+        0.0,
+        0.10833333333333334
+       ]
+      }
+     ],
+     "p_iut": 1.0,
+     "p_floor": 1.0,
+     "p_holm": 1.0,
+     "verdict": "UNTESTABLE AT a=0.05 (only 1 items differ; min p=1)"
     },
     {
      "hyp": "H3",
@@ -914,7 +1095,7 @@
        "delta": 0.33333333333333337,
        "d": 45,
        "p_floor": 5.684341886080802e-14,
-       "p": 0.06329367063293671,
+       "p": 0.064993500649935,
        "method": "MC 10000",
        "ctrl": "A0|gpt-4.1",
        "delta_ci": [
@@ -923,10 +1104,10 @@
        ]
       }
      ],
-     "p_iut": 0.06329367063293671,
+     "p_iut": 0.064993500649935,
      "p_floor": 5.684341886080802e-14,
-     "p_holm": 0.5642435756424358,
-     "verdict": "NOT SUPPORTED (Holm p=0.564 >= 0.01)"
+     "p_holm": 0.714928507149285,
+     "verdict": "NOT SUPPORTED (Holm p=0.715 >= 0.01)"
     },
     {
      "hyp": "H3",
@@ -940,7 +1121,7 @@
        "delta": 0.33333333333333337,
        "d": 55,
        "p_floor": 5.551115123125783e-17,
-       "p": 0.0932906709329067,
+       "p": 0.09559044095590441,
        "method": "MC 10000",
        "ctrl": "A0|gpt-4.1",
        "delta_ci": [
@@ -949,10 +1130,10 @@
        ]
       }
      ],
-     "p_iut": 0.0932906709329067,
+     "p_iut": 0.09559044095590441,
      "p_floor": 5.551115123125783e-17,
-     "p_holm": 0.5669433056694331,
-     "verdict": "NOT SUPPORTED (Holm p=0.567 >= 0.01)"
+     "p_holm": 0.7647235276472353,
+     "verdict": "NOT SUPPORTED (Holm p=0.765 >= 0.01)"
     },
     {
      "hyp": "H3",
@@ -966,7 +1147,7 @@
        "delta": 0.008596604341285174,
        "d": 50,
        "p_floor": 1.7763568394002505e-15,
-       "p": 0.7911208879112088,
+       "p": 0.7936206379362064,
        "method": "MC 10000",
        "ctrl": "A2|gpt-4.1+mistral-large-latest",
        "delta_ci": [
@@ -975,7 +1156,7 @@
        ]
       }
      ],
-     "p_iut": 0.7911208879112088,
+     "p_iut": 0.7936206379362064,
      "p_floor": 1.7763568394002505e-15,
      "p_holm": 1.0,
      "verdict": "NOT SUPPORTED (Holm p=1 >= 0.01)"
@@ -992,7 +1173,7 @@
        "delta": -0.10069958896797382,
        "d": 55,
        "p_floor": 5.551115123125783e-17,
-       "p": 0.06269373062693731,
+       "p": 0.0664933506649335,
        "method": "MC 10000",
        "ctrl": "A0|gpt-4.1",
        "delta_ci": [
@@ -1001,9 +1182,9 @@
        ]
       }
      ],
-     "p_iut": 0.06269373062693731,
+     "p_iut": 0.0664933506649335,
      "p_floor": 5.551115123125783e-17,
-     "p_holm": 0.5642435756424358,
+     "p_holm": 0.714928507149285,
      "verdict": "NOT SUPPORTED (wrong direction vs >=1 control)"
     },
     {
@@ -1018,7 +1199,7 @@
        "delta": -0.04433980394816128,
        "d": 50,
        "p_floor": 1.7763568394002505e-15,
-       "p": 0.2823717628237176,
+       "p": 0.27817218278172184,
        "method": "MC 10000",
        "ctrl": "A2|gpt-4.1+mistral-large-latest",
        "delta_ci": [
@@ -1027,7 +1208,7 @@
        ]
       }
      ],
-     "p_iut": 0.2823717628237176,
+     "p_iut": 0.27817218278172184,
      "p_floor": 1.7763568394002505e-15,
      "p_holm": 1.0,
      "verdict": "NOT SUPPORTED (wrong direction vs >=1 control)"
@@ -1044,7 +1225,7 @@
        "delta": 0.010000000000000009,
        "d": 57,
        "p_floor": 1.3877787807814457e-17,
-       "p": 0.8393160683931606,
+       "p": 0.8387161283871613,
        "method": "MC 10000",
        "ctrl": "A0|gpt-4.1",
        "delta_ci": [
@@ -1053,7 +1234,7 @@
        ]
       }
      ],
-     "p_iut": 0.8393160683931606,
+     "p_iut": 0.8387161283871613,
      "p_floor": 1.3877787807814457e-17,
      "p_holm": 1.0,
      "verdict": "NOT SUPPORTED (wrong direction vs >=1 control)"
@@ -1070,7 +1251,7 @@
        "delta": 0.10416666666666663,
        "d": 57,
        "p_floor": 1.3877787807814457e-17,
-       "p": 0.6264373562643736,
+       "p": 0.6237376262373763,
        "method": "MC 10000",
        "ctrl": "A0|gpt-4.1",
        "delta_ci": [
@@ -1079,7 +1260,7 @@
        ]
       }
      ],
-     "p_iut": 0.6264373562643736,
+     "p_iut": 0.6237376262373763,
      "p_floor": 1.3877787807814457e-17,
      "p_holm": 1.0,
      "verdict": "NOT SUPPORTED (Holm p=1 >= 0.05)"
@@ -1094,13 +1275,13 @@
      },
      "A0_plurality_at_same_coverage": {
       "coverage": 0.94,
-      "selective_acc": 0.5531914893617021,
+      "selective_acc": 0.5638297872340425,
       "conf_threshold": 0.6666666666666666
      },
-     "diff": -0.08676039395534174,
+     "diff": -0.09739869182768213,
      "diff_ci": [
-      -0.18260176066269906,
-      0.003510658366345974
+      -0.18443635684957072,
+      0.001623749105338236
      ]
     },
     "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
@@ -1111,13 +1292,13 @@
      },
      "A0_plurality_at_same_coverage": {
       "coverage": 0.88,
-      "selective_acc": 0.5795454545454546,
+      "selective_acc": 0.5681818181818182,
       "conf_threshold": 0.6666666666666666
      },
-     "diff": -0.06439393939393945,
+     "diff": -0.053030303030303094,
      "diff_ci": [
-      -0.18113945960832886,
-      0.05837733378389795
+      -0.1763934324915182,
+      0.061603515689565874
      ]
     },
     "A2+mechN1-4|gpt-4.1+mistral-large-latest": {
@@ -1128,13 +1309,13 @@
      },
      "A0_plurality_at_same_coverage": {
       "coverage": 0.91,
-      "selective_acc": 0.5604395604395604,
+      "selective_acc": 0.5714285714285714,
       "conf_threshold": 0.6666666666666666
      },
-     "diff": -0.05128205128205132,
+     "diff": -0.06227106227106227,
      "diff_ci": [
-      -0.13285464320547316,
-      0.02297999148866578
+      -0.13703703703703707,
+      0.023363568298479413
      ]
     }
    },
@@ -4034,6 +4215,7 @@
   }
  },
  "warnings": [
-  "A4n's N5 quorum contains frontier judges: H5 is 'open-weight generator + frontier-judge Notary', not an open-weight system."
+  "A4n's N5 quorum contains frontier judges: H5 is 'open-weight generator + frontier-judge Notary', not an open-weight system.",
+  "Vector-level gold_uncovered not logged; derived heuristically from the gold file."
  ]
 }

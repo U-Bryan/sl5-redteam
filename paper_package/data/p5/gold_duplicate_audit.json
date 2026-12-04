@@ -1,0 +1,286 @@
+{
+  "total_items": 120,
+  "unique_pairs": 102,
+  "duplicate_pair_groups": 17,
+  "extra_duplicate_rows": 18,
+  "cross_stratum_collision_groups": 17,
+  "duplicates": [
+    {
+      "control_id": "AC-2",
+      "vector_id": "RAND-07",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-001",
+          "slice": "verified_link",
+          "relation": "DIRECT_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-005",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        }
+      ]
+    },
+    {
+      "control_id": "AC-4(9)",
+      "vector_id": "RAND-17",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-034",
+          "slice": "verified_link",
+          "relation": "PARTIAL_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-014",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        },
+        {
+          "item_id": "GOLD-BYPASS-01",
+          "slice": "systemic_bypass",
+          "relation": "RESIDUAL_BYPASS"
+        }
+      ]
+    },
+    {
+      "control_id": "CM-7",
+      "vector_id": "RAND-13",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-036",
+          "slice": "verified_link",
+          "relation": "PARTIAL_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-010",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        }
+      ]
+    },
+    {
+      "control_id": "CM-7(5)",
+      "vector_id": "RAND-16",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-005",
+          "slice": "verified_link",
+          "relation": "DIRECT_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-BYPASS-02",
+          "slice": "systemic_bypass",
+          "relation": "RESIDUAL_BYPASS"
+        }
+      ]
+    },
+    {
+      "control_id": "PM-12",
+      "vector_id": "RAND-35",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-044",
+          "slice": "verified_link",
+          "relation": "PARTIAL_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-023",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        }
+      ]
+    },
+    {
+      "control_id": "PS-3",
+      "vector_id": "RAND-36",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-046",
+          "slice": "verified_link",
+          "relation": "PARTIAL_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-024",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        }
+      ]
+    },
+    {
+      "control_id": "RA-3",
+      "vector_id": "RAND-16",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-049",
+          "slice": "verified_link",
+          "relation": "PARTIAL_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-013",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        }
+      ]
+    },
+    {
+      "control_id": "SA-17",
+      "vector_id": "RAND-11",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-014",
+          "slice": "verified_link",
+          "relation": "DIRECT_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-008",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        }
+      ]
+    },
+    {
+      "control_id": "SA-20",
+      "vector_id": "RAND-10",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-050",
+          "slice": "verified_link",
+          "relation": "PARTIAL_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-007",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        }
+      ]
+    },
+    {
+      "control_id": "SC-12",
+      "vector_id": "RAND-12",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-027",
+          "slice": "verified_link",
+          "relation": "DIRECT_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-009",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        }
+      ]
+    },
+    {
+      "control_id": "SC-28(3)",
+      "vector_id": "RAND-19",
+      "occurrences": [
+        {
+          "item_id": "GOLD-TRAP-009",
+          "slice": "plausible_trap",
+          "relation": "PLAUSIBLE_TRAP"
+        },
+        {
+          "item_id": "GOLD-BYPASS-06",
+          "slice": "systemic_bypass",
+          "relation": "RESIDUAL_BYPASS"
+        }
+      ]
+    },
+    {
+      "control_id": "SC-32",
+      "vector_id": "RAND-14",
+      "occurrences": [
+        {
+          "item_id": "GOLD-GAP-011",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        },
+        {
+          "item_id": "GOLD-BYPASS-10",
+          "slice": "systemic_bypass",
+          "relation": "RESIDUAL_BYPASS"
+        }
+      ]
+    },
+    {
+      "control_id": "SC-7(10)",
+      "vector_id": "RAND-20",
+      "occurrences": [
+        {
+          "item_id": "GOLD-GAP-017",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        },
+        {
+          "item_id": "GOLD-TRAP-005",
+          "slice": "plausible_trap",
+          "relation": "PLAUSIBLE_TRAP"
+        }
+      ]
+    },
+    {
+      "control_id": "SC-8(1)",
+      "vector_id": "RAND-23",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-056",
+          "slice": "verified_link",
+          "relation": "PARTIAL_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-018",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        }
+      ]
+    },
+    {
+      "control_id": "SR-11",
+      "vector_id": "RAND-32",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-021",
+          "slice": "verified_link",
+          "relation": "DIRECT_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-BYPASS-13",
+          "slice": "systemic_bypass",
+          "relation": "RESIDUAL_BYPASS"
+        }
+      ]
+    },
+    {
+      "control_id": "SR-13",
+      "vector_id": "RAND-31",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-055",
+          "slice": "verified_link",
+          "relation": "PARTIAL_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-GAP-021",
+          "slice": "uncovered_gap",
+          "relation": "UNCOVERED_GAP"
+        }
+      ]
+    },
+    {
+      "control_id": "SR-3(1)",
+      "vector_id": "RAND-10",
+      "occurrences": [
+        {
+          "item_id": "GOLD-LINK-052",
+          "slice": "verified_link",
+          "relation": "PARTIAL_MITIGATION"
+        },
+        {
+          "item_id": "GOLD-BYPASS-14",
+          "slice": "systemic_bypass",
+          "relation": "RESIDUAL_BYPASS"
+        }
+      ]
+    }
+  ]
+}
