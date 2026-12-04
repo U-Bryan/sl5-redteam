@@ -202,7 +202,7 @@ async def _mistral_judge(claim_payload: dict[str, Any], model: str = "mistral-la
     resp = await client.chat.complete_async(
         model=model,
         temperature=0.0,
-        max_tokens=256,
+        max_tokens=512,
         response_format={"type": "json_object"},
         messages=[{"role": "user", "content": prompt}],
     )
@@ -221,11 +221,14 @@ async def _mistral_judge(claim_payload: dict[str, Any], model: str = "mistral-la
 
 def _build_quorum_prompt(claim_payload: dict[str, Any]) -> str:
     return (
-        "You are an independent Mechanical Notary Judge auditing an isolated security mapping claim "
-        "between the SL5 Standard for AI Security and RAND's AI Model-Weight Attack Vectors.\n"
-        "Model provenance has been stripped. Evaluate ONLY technical validity, quote grounding, "
-        "trust-boundary consistency, and assumption logic.\n"
-        "Respond strictly with JSON: {\"approve\": true|false, \"rationale\": \"<=30 words\"}.\n\n"
+        "You are an independent Mechanical Notary Judge auditing an isolated SL5-to-RAND security mapping claim.\n"
+        "Model provenance has been stripped. Approve (`approve: true`) if and only if:\n"
+        "1. The `relation` (DIRECT_MITIGATION, PARTIAL_MITIGATION, UNRELATED, or RESIDUAL_BYPASS) is technically "
+        "defensible given the control and vector descriptions (note: PARTIAL_MITIGATION explicitly expects a residual assumption/caveat).\n"
+        "2. `sl5_quote` and `rand_quote` support the claimed relationship without fabricating capabilities.\n"
+        "3. There is no trust-boundary impossibility (e.g., physical/air-gap stopping black-box API distillation or HUMINT coercion).\n"
+        "4. If `relation` is RESIDUAL_BYPASS, the `bypass_tree` coherently explains how each control passes locally while failing across a B1-B7 seam.\n"
+        "Respond strictly with single-line JSON: {\"approve\": true, \"rationale\": \"<=25 words\"}.\n\n"
         f"CLAIM:\n{json.dumps(claim_payload, ensure_ascii=False)}"
     )
 

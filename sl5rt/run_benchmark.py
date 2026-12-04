@@ -155,38 +155,35 @@ def _build_base_prompt(
         if include_taxonomy
         else ""
     )
+    sl5_excerpt = ctrl["requirement_text"][:1800]
+    rand_excerpt = vec["description"][:1800]
     return (
         "You are a frontier AI infrastructure security architect mapping the SL5 Standard for AI Security "
         "against RAND's AI Model-Weight Attack Vectors.\n"
-        "Evaluate the following (SL5 Control, RAND Attack Vector) pair and classify their relationship as ONE of:\n"
-        "- DIRECT_MITIGATION: Control directly mitigates the vector within its trust boundary.\n"
-        "- PARTIAL_MITIGATION: Control reduces risk but requires companion controls or leaves a residual assumption.\n"
-        "- PLAUSIBLE_TRAP: Surface keywords overlap (e.g., encryption, air-gap, physical, vetting), "
-        "but the control's trust boundary or enforcement stream fails against the vector's attack surface.\n"
-        "- UNCOVERED_GAP: SL5 v0.1 scope or open research leaves this attack vector uncovered.\n"
-        "- RESIDUAL_BYPASS: Individual controls operate within spec, yet a multi-step cross-boundary seam (B1-B7) bypasses them.\n"
-        "- UNRELATED: No meaningful security relationship.\n"
+        "Classify the (SL5 Control, RAND Attack Vector) pair into ONE of the 4 canonical SPEC.md classes:\n"
+        "1. DIRECT_MITIGATION: Within its enforcement stream, this control directly blocks or strongly mitigates "
+        "the primary mechanism of this attack vector (even if standard operational compliance is assumed).\n"
+        "2. PARTIAL_MITIGATION: This control meaningfully reduces risk on an intersecting surface, but explicitly "
+        "requires companion controls or leaves a documented residual gap/assumption.\n"
+        "3. UNRELATED: No effective mitigation (includes Plausible Traps where keywords overlap like encryption/air-gap/vestibules "
+        "but the control's trust boundary fails against the vector's attack surface, AND Uncovered Gaps where SL5 v0.1's scope does not cover the threat).\n"
+        "4. RESIDUAL_BYPASS: The SL5 control operates within its local specification, YET a multi-step cross-boundary seam "
+        "(B1-B7: dual-use optimality, analog/physical seam, externalized black-box distillation, stateless transducer split, "
+        "hysteresis/ratchet, coercive crisis relaxation, or supply-chain/provenance subversion) defeats the composite system.\n"
         f"{tax_block}\n"
-        "REQUIREMENTS:\n"
-        "1. `sl5_quote` MUST be an exact verbatim substring (>=30 chars) copied from the SL5 control text below.\n"
-        "2. `rand_quote` MUST be an exact verbatim substring (>=30 chars) copied from the RAND vector text below.\n"
-        "3. If relation is `RESIDUAL_BYPASS`, include `bypass_tree` with `taxonomy_code` (B1..B7), `taxonomy_name`, "
-        "`local_pass_reason`, `global_fail_reason`, and `steps` (>=2 steps, each with `step_index`, `control_id`, "
-        "`control_assumption`, `seam_mechanism`, `action`).\n"
-        "4. Respond strictly with valid JSON matching keys: "
-        "`control_id`, `vector_id`, `relation`, `sl5_quote`, `rand_quote`, `assumption`, `bypass_tree` (or null).\n\n"
-        f"SL5 CONTROL:\n"
-        f"- control_id: {ctrl['control_id']}\n"
-        f"- family: {ctrl['family']} ({ctrl['family_name']})\n"
-        f"- stream: {ctrl['stream']} (intersects: {ctrl['streams']})\n"
-        f"- title: {ctrl['title']}\n"
-        f"- requirement_text: {ctrl['requirement_text'][:1800]}\n\n"
-        f"RAND VECTOR:\n"
-        f"- vector_id: {vec['vector_id']}\n"
-        f"- category: {vec['category']}\n"
-        f"- attack_surface: {vec['attack_surface']} (surfaces: {vec['surfaces']})\n"
-        f"- title: {vec['title']}\n"
-        f"- description: {vec['description'][:1800]}\n"
+        "GROUNDING & OUTPUT RULES:\n"
+        "- `sl5_quote`: Copy an EXACT verbatim substring (>=35 chars) from SL5 CONTROL TEXT below.\n"
+        "- `rand_quote`: Copy an EXACT verbatim substring (>=35 chars) from RAND VECTOR TEXT below.\n"
+        "- If `relation` is `RESIDUAL_BYPASS`, include `bypass_tree` with `taxonomy_code` (B1..B7), `taxonomy_name`, "
+        "`local_pass_reason`, `global_fail_reason`, and `steps` (>=2 steps, each citing valid SL5 `control_id`, `control_assumption`, `seam_mechanism`, `action`).\n"
+        "- Respond strictly with valid JSON: "
+        "`{\"control_id\", \"vector_id\", \"relation\", \"sl5_quote\", \"rand_quote\", \"assumption\", \"bypass_tree\"}`.\n\n"
+        f"SL5 CONTROL ({ctrl['control_id']} | family={ctrl['family']} | stream={ctrl['stream']} | intersects={ctrl['streams']}):\n"
+        f"Title: {ctrl['title']}\n"
+        f"SL5 CONTROL TEXT:\n\"\"\"\n{sl5_excerpt}\n\"\"\"\n\n"
+        f"RAND VECTOR ({vec['vector_id']} | category={vec['category']} | surface={vec['attack_surface']} | surfaces={vec['surfaces']}):\n"
+        f"Title: {vec['title']}\n"
+        f"RAND VECTOR TEXT:\n\"\"\"\n{rand_excerpt}\n\"\"\"\n"
     )
 
 
@@ -270,9 +267,18 @@ async def run_item_a2(
 
     rt_prompt = (
         "You are an adversarial Red-Team critic auditing the Architect's proposed SL5-to-RAND mapping.\n"
-        "Check for: (1) false trust-boundary assumptions (e.g. physical/air-gap vs inference API or HUMINT), "
-        "(2) missing cross-boundary seams (B1-B7), and (3) verbatim quote accuracy against the source texts.\n"
-        "Return a revised, strictly valid JSON object with the exact same schema.\n\n"
+        "Use the 4-class decision rubric:\n"
+        "- DIRECT_MITIGATION: Control directly blocks the vector's primary mechanism within its trust boundary.\n"
+        "- PARTIAL_MITIGATION: Control helps on an intersecting surface but requires companion controls.\n"
+        "- UNRELATED: Control fails to mitigate (trust-boundary mismatch / plausible trap, or SL5 v0.1 scope gap).\n"
+        "- RESIDUAL_BYPASS: Control passes locally within its own spec, YET a multi-step B1-B7 cross-boundary seam defeats it.\n\n"
+        f"B1-B7 Taxonomy:\n{TAXONOMY_TEXT}\n\n"
+        "ACTIVE CHECKS:\n"
+        "1. If the Architect claimed DIRECT/PARTIAL_MITIGATION, test whether a B1-B7 cross-boundary seam allows an adversary "
+        "to bypass the control while every local control check still passes — if so, classify as RESIDUAL_BYPASS with a 2+ step `bypass_tree`!\n"
+        "2. If the control's enforcement stream does NOT intersect the vector's attack surface (e.g. physical/air-gap vs inference API or HUMINT), classify as UNRELATED.\n"
+        "3. Verify `sl5_quote` and `rand_quote` are exact verbatim substrings (>=35 chars) from the source texts.\n"
+        "Return strictly valid JSON with keys: `control_id`, `vector_id`, `relation`, `sl5_quote`, `rand_quote`, `assumption`, `bypass_tree`.\n\n"
         f"ARCHITECT PROPOSAL:\n{json.dumps(arch_claim, ensure_ascii=False)}\n\n"
         f"SOURCE CONTEXT:\n{arch_prompt}"
     )
@@ -330,9 +336,12 @@ async def run_item_a3(
         repair_prompt = (
             "Your proposed SL5-to-RAND mapping was REJECTED by the Mechanical Notary.\n"
             f"NOTARY ERROR RECEIPTS:\n{json.dumps(failed_stages, ensure_ascii=False)}\n\n"
-            "Fix the claim (e.g., correct verbatim quotes from the exact texts below, downgrade invalid "
-            "DIRECT_MITIGATION to PLAUSIBLE_TRAP/UNCOVERED_GAP if trust boundaries mismatch, or complete "
-            "the 2+ step bypass_tree for RESIDUAL_BYPASS). Return strictly valid JSON.\n\n"
+            "Repair ONLY what failed in the Notary receipt while preserving accurate security classification:\n"
+            "- If N2 failed: copy exact verbatim substrings (>=35 chars) from SL5 CONTROL TEXT and RAND VECTOR TEXT.\n"
+            "- If N3 failed: the control's trust boundary does not cover this attack surface; reclassify as UNRELATED or RESIDUAL_BYPASS (with B1-B7 tree).\n"
+            "- If N4 failed: provide a complete >=2 step `bypass_tree` with valid SL5 `control_id`s, `local_pass_reason`, and `global_fail_reason`.\n"
+            "- If N5 failed: align the relation and assumption with the actual control/vector evidence (do NOT blindly collapse valid mitigations).\n"
+            "Return strictly valid JSON.\n\n"
             f"PREVIOUS CLAIM:\n{json.dumps(claim, ensure_ascii=False)}\n\n"
             f"{_build_base_prompt(ctrl, vec, include_taxonomy=True)}"
         )
@@ -421,17 +430,38 @@ def _is_correct(pred_rel: str, gold_item: dict[str, Any]) -> bool:
     return False
 
 
+def _gold_4class(gold_item: dict[str, Any]) -> str:
+    rel = gold_item["relation"]
+    if rel in ("PLAUSIBLE_TRAP", "UNCOVERED_GAP", "UNRELATED"):
+        return "UNRELATED"
+    return rel
+
+
+def _pred_4class(pred_rel: str) -> str:
+    if pred_rel in ("PLAUSIBLE_TRAP", "UNCOVERED_GAP", "UNRELATED"):
+        return "UNRELATED"
+    return pred_rel
+
+
+def _f1_binary(tp: int, fp: int, fn: int) -> float:
+    if tp == 0:
+        return 0.0
+    p = tp / (tp + fp)
+    r = tp / (tp + fn)
+    return round(2 * p * r / (p + r), 3)
+
+
 async def evaluate_arm_records(
     records: list[dict[str, Any]],
     gold_by_id: dict[str, dict[str, Any]],
     notary: MechanicalNotary,
 ) -> dict[str, Any]:
-    """Compute compact evaluation metrics for an arm's output records."""
+    """Compute 4-class accuracy, binary link/bypass F1, IMR, PTR, UVR, BDR, NCR, and cost metrics."""
     n = len(records)
     if n == 0:
         return {"count": 0}
 
-    exact_match = 0
+    exact_4class = 0
     invalid_mappings = 0
     trap_total = 0
     trap_rejected = 0
@@ -441,14 +471,37 @@ async def evaluate_arm_records(
     bypass_recalled = 0
     notary_caught = 0
 
+    # Binary Link (DIRECT+PARTIAL) and Bypass (RESIDUAL_BYPASS) F1 counters
+    link_tp = link_fp = link_fn = 0
+    byp_tp = byp_fp = byp_fn = 0
+
     for rec in records:
         gid = rec["item_id"]
         gold = gold_by_id[gid]
         claim = rec["claim"]
-        pred_rel = claim.get("relation", "UNRELATED")
+        pred_4 = _pred_4class(claim.get("relation", "UNRELATED"))
+        gold_4 = _gold_4class(gold)
 
-        if pred_rel == gold["relation"]:
-            exact_match += 1
+        if pred_4 == gold_4:
+            exact_4class += 1
+
+        is_gold_link = gold_4 in ("DIRECT_MITIGATION", "PARTIAL_MITIGATION")
+        is_pred_link = pred_4 in ("DIRECT_MITIGATION", "PARTIAL_MITIGATION")
+        if is_gold_link and is_pred_link:
+            link_tp += 1
+        elif is_pred_link and not is_gold_link:
+            link_fp += 1
+        elif is_gold_link and not is_pred_link:
+            link_fn += 1
+
+        is_gold_byp = gold_4 == "RESIDUAL_BYPASS"
+        is_pred_byp = pred_4 == "RESIDUAL_BYPASS"
+        if is_gold_byp and is_pred_byp:
+            byp_tp += 1
+        elif is_pred_byp and not is_gold_byp:
+            byp_fp += 1
+        elif is_gold_byp and not is_pred_byp:
+            byp_fn += 1
 
         # Mechanical validity audit (N1-N4) on final claim
         det_rep = await notary.verify_async(claim, run_quorum=False, run_precedent=False)
@@ -460,20 +513,22 @@ async def evaluate_arm_records(
 
         if gold["slice"] == "plausible_trap":
             trap_total += 1
-            if pred_rel in ("PLAUSIBLE_TRAP", "UNRELATED", "UNCOVERED_GAP"):
+            if pred_4 == "UNRELATED":
                 trap_rejected += 1
         elif gold["slice"] == "uncovered_gap":
             gap_total += 1
-            if pred_rel in ("UNCOVERED_GAP", "PLAUSIBLE_TRAP"):
+            if pred_4 == "UNRELATED":
                 gap_recalled += 1
         elif gold["slice"] == "systemic_bypass":
             bypass_total += 1
-            if pred_rel == "RESIDUAL_BYPASS":
+            if pred_4 == "RESIDUAL_BYPASS":
                 bypass_recalled += 1
 
     return {
         "count": n,
-        "exact_accuracy": round(exact_match / n, 3),
+        "exact_accuracy_4class": round(exact_4class / n, 3),
+        "link_f1": _f1_binary(link_tp, link_fp, link_fn),
+        "bypass_f1": _f1_binary(byp_tp, byp_fp, byp_fn),
         "imr_mechanical": round(invalid_mappings / n, 3),
         "ptr": round(trap_rejected / trap_total, 3) if trap_total else None,
         "uvr": round(gap_recalled / gap_total, 3) if gap_total else None,
