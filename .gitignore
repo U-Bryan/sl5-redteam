@@ -6,6 +6,11 @@ secrets.*
 # Raw caches & large artifacts
 raw_cache/
 results/raw/
+release_hf/*/*
+!release_hf/*/README.md
+audit/blind_key.csv
+audit/blind_sheet.csv.bak
+uv.lock
 
 # Python
 __pycache__/

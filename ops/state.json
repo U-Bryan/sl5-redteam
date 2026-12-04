@@ -1,7 +1,7 @@
 {
-  "current_phase": "P6_DONE_WAIT_P7",
-  "status": "awaiting_p7",
-  "updated_at": "2026-12-04T17:12:00Z",
+  "current_phase": "P7_COMPLETE_READY",
+  "status": "ready_for_publish",
+  "updated_at": "2026-12-04T17:22:00Z",
   "phases": {
     "P0": {"status": "done"},
     "P1": {"status": "done"},
@@ -9,8 +9,8 @@
     "P3": {"status": "done"},
     "P4": {"status": "done"},
     "P5": {"status": "done"},
-    "P6": {"status": "done", "notes": "uvr_f1 synthesis, duplicate & adjudicated sensitivity audits, 4 verified 300-DPI figures, 3,466-word PAPER.md verified by verify_paper.py"},
-    "P7": {"status": "pending"}
+    "P6": {"status": "done"},
+    "P7": {"status": "done", "notes": "PAPER.pdf (8 pp, 4 figs), tiered HF staging dry-run passed, README.md, SUBMISSION_KIT.md, trufflehog 0 secrets"}
   },
   "resolved_models": {
     "openai_generator": "gpt-4.1",
@@ -27,5 +27,12 @@
     "gold_unique_pairs": 102,
     "heldout_n": 100,
     "pilot_dev_n": 20
+  },
+  "deliverables": {
+    "paper_pdf": "paper_package/PAPER.pdf",
+    "paper_pages": 8,
+    "submission_kit": "paper_package/SUBMISSION_KIT.md",
+    "hf_public_target": "bryanUzoatu/sl5-redteam-notary-eval",
+    "hf_gated_target": "bryanUzoatu/sl5-redteam-bypass-trees-gated"
   }
 }
