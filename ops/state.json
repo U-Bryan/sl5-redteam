@@ -1,13 +1,20 @@
 {
-  "current_phase": "P3_DONE_WAIT_G1",
-  "status": "awaiting_user_gate_g1",
-  "updated_at": "2026-12-04T12:57:45Z",
+  "current_phase": "P4_RUNNING_MODAL",
+  "status": "running_detached",
+  "updated_at": "2026-12-04T14:00:40Z",
   "phases": {
     "P0": {"status": "done", "notes": "Repo initialized, LICENSE, .gitignore, pre-commit hook, ops/ files, 8 API keys verified"},
     "P1": {"status": "done", "notes": "60 SL5 controls (12 families, 5 streams) and 38 RAND vectors (9 categories) parsed, validated, and SHA-256 frozen"},
     "P2": {"status": "done", "notes": "N=120 gold benchmark curated & frozen; 6-stage Mechanical Notary (N1-N6) implemented; 10/10 pytest passing"},
-    "P3": {"status": "done", "notes": "sl5rt/run_benchmark.py & ops/modal_app.py built; 20-item stratified pilot (A0/A2/A3) + 4-item A4 smoke check passed within budget"},
-    "P4": {"status": "pending"},
+    "P3": {"status": "done", "notes": "Calibrated 20-item pilot passed: A3 IMR=0.00, PTR=1.00, UVR=0.75, BDR=0.50, Acc=0.60"},
+    "P4": {
+      "status": "in_progress",
+      "modal_app_id": "ap-tD7NkhtyKvaVPfXSpDOSE1",
+      "modal_app_name": "sl5-redteam-runner",
+      "gold_call_id": "modal-call-01M90NPG22Q8QA67FCVKSQM3G1",
+      "full_matrix_call_id": "modal-call-01M90NPGBTK2Y5GQMMKG2PWH2Q",
+      "volume": "sl5rt-runs"
+    },
     "P5": {"status": "pending"},
     "P6": {"status": "pending"},
     "P7": {"status": "pending"}
@@ -27,10 +34,9 @@
     "rand_vector_count": 38,
     "gold_benchmark_count": 120
   },
-  "pilot_metrics": {
-    "A0": {"count": 20, "exact_accuracy": 0.2, "imr_mechanical": 0.05, "ptr": 1.0, "uvr": 0.0, "bdr": 0.0, "cost_usd": 0.07295, "mean_latency_s": 2.17},
-    "A2": {"count": 20, "exact_accuracy": 0.25, "imr_mechanical": 0.0, "ptr": 1.0, "uvr": 0.0, "bdr": 0.0, "cost_usd": 0.24428, "mean_latency_s": 12.5},
-    "A3": {"count": 20, "exact_accuracy": 0.2, "imr_mechanical": 0.0, "ptr": 1.0, "uvr": 0.75, "bdr": 0.0, "ncr": 0.95, "cost_usd": 0.32786, "mean_latency_s": 13.6},
-    "A4": {"count": 4, "exact_accuracy": 0.0, "imr_mechanical": 0.0, "ptr": 1.0, "uvr": 0.0, "bdr": 0.0, "cost_usd": 0.00072, "mean_latency_s": 2.04}
+  "pilot_metrics_final": {
+    "A0": {"count": 20, "exact_accuracy_4class": 0.55, "link_f1": 0.824, "bypass_f1": 0.333, "imr_mechanical": 0.05, "ptr": 1.0, "uvr": 0.75, "bdr": 0.25, "cost_usd": 0.08873},
+    "A2": {"count": 20, "exact_accuracy_4class": 0.5, "link_f1": 0.714, "bypass_f1": 0.4, "imr_mechanical": 0.1, "ptr": 0.75, "uvr": 0.75, "bdr": 0.5, "cost_usd": 0.29037},
+    "A3": {"count": 20, "exact_accuracy_4class": 0.6, "link_f1": 0.714, "bypass_f1": 0.444, "imr_mechanical": 0.0, "ptr": 1.0, "uvr": 0.75, "bdr": 0.5, "ncr": 0.15, "cost_usd": 0.30703}
   }
 }

@@ -25,6 +25,7 @@ image = (
         "httpx>=0.27.0",
         "requests>=2.32.0",
     )
+    .env({"PYTHONPATH": "/root/app"})
     .add_local_dir("sl5rt", remote_path="/root/app/sl5rt")
     .add_local_dir("data", remote_path="/root/app/data")
     .add_local_dir("ops", remote_path="/root/app/ops")
@@ -60,9 +61,9 @@ def run_gold_remote(
 ) -> dict:
     """Run N=120 gold benchmark on Modal CPU container."""
     import argparse
-    from sl5rt.run_benchmark import main_async
 
     vol_dir = _prepare_env()
+    from sl5rt.run_benchmark import main_async
     args = argparse.Namespace(
         mode="gold",
         arms=arms,
@@ -87,9 +88,9 @@ def run_gold_remote(
 def run_full_matrix_remote(top_k: int = 8) -> dict:
     """Run full 60x38 candidate retrieval + A3 Notary (zero Anthropic calls) on Modal."""
     import argparse
-    from sl5rt.run_benchmark import main_async
 
     vol_dir = _prepare_env()
+    from sl5rt.run_benchmark import main_async
     args = argparse.Namespace(
         mode="full_matrix",
         arms="A3",
