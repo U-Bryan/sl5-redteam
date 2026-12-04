@@ -1,0 +1,288 @@
+{
+ "n_related_pairs": 75,
+ "recall_at_k": {
+  "1": {
+   "recall": 0.13333333333333333,
+   "wilson95": [
+    0.0740650509941473,
+    0.22833368266929943
+   ]
+  },
+  "3": {
+   "recall": 0.24,
+   "wilson95": [
+    0.15754748728758244,
+    0.3477897965828615
+   ]
+  },
+  "5": {
+   "recall": 0.38666666666666666,
+   "wilson95": [
+    0.2845504777263397,
+    0.4998273126787256
+   ]
+  },
+  "8": {
+   "recall": 0.5066666666666667,
+   "wilson95": [
+    0.39598184412213266,
+    0.6167018152658047
+   ]
+  },
+  "12": {
+   "recall": 0.64,
+   "wilson95": [
+    0.5270045111400723,
+    0.7393523360066117
+   ]
+  },
+  "16": {
+   "recall": 0.6933333333333334,
+   "wilson95": [
+    0.5816933204791398,
+    0.7861328017710428
+   ]
+  },
+  "20": {
+   "recall": 0.7466666666666667,
+   "wilson95": [
+    0.6378945938331628,
+    0.8314008035205185
+   ]
+  }
+ },
+ "by_category_at_k": {
+  "systemic_bypass": {
+   "n": 15,
+   "recall": 0.6
+  },
+  "verified_link": {
+   "n": 60,
+   "recall": 0.48333333333333334
+  }
+ },
+ "misses_at_k": [
+  {
+   "item_id": "GOLD-LINK-002",
+   "control_id": "AC-3",
+   "vector_id": "RAND-08",
+   "rank": 12
+  },
+  {
+   "item_id": "GOLD-LINK-004",
+   "control_id": "CM-7",
+   "vector_id": "RAND-01",
+   "rank": 16
+  },
+  {
+   "item_id": "GOLD-LINK-009",
+   "control_id": "PE-3(8)",
+   "vector_id": "RAND-27",
+   "rank": 12
+  },
+  {
+   "item_id": "GOLD-LINK-013",
+   "control_id": "SA-11",
+   "vector_id": "RAND-11",
+   "rank": 26
+  },
+  {
+   "item_id": "GOLD-LINK-014",
+   "control_id": "SA-17",
+   "vector_id": "RAND-11",
+   "rank": 25
+  },
+  {
+   "item_id": "GOLD-LINK-015",
+   "control_id": "SR-3",
+   "vector_id": "RAND-31",
+   "rank": 42
+  },
+  {
+   "item_id": "GOLD-LINK-016",
+   "control_id": "SR-5",
+   "vector_id": "RAND-31",
+   "rank": 53
+  },
+  {
+   "item_id": "GOLD-LINK-017",
+   "control_id": "SR-6",
+   "vector_id": "RAND-33",
+   "rank": 23
+  },
+  {
+   "item_id": "GOLD-LINK-019",
+   "control_id": "SR-9(1)",
+   "vector_id": "RAND-31",
+   "rank": 12
+  },
+  {
+   "item_id": "GOLD-LINK-020",
+   "control_id": "SR-10",
+   "vector_id": "RAND-28",
+   "rank": 28
+  },
+  {
+   "item_id": "GOLD-LINK-022",
+   "control_id": "SC-7",
+   "vector_id": "RAND-01",
+   "rank": 32
+  },
+  {
+   "item_id": "GOLD-LINK-024",
+   "control_id": "SC-7(21)",
+   "vector_id": "RAND-14",
+   "rank": 11
+  },
+  {
+   "item_id": "GOLD-LINK-025",
+   "control_id": "SC-8",
+   "vector_id": "RAND-23",
+   "rank": 26
+  },
+  {
+   "item_id": "GOLD-LINK-027",
+   "control_id": "SC-12",
+   "vector_id": "RAND-12",
+   "rank": 17
+  },
+  {
+   "item_id": "GOLD-LINK-028",
+   "control_id": "SC-13",
+   "vector_id": "RAND-09",
+   "rank": 10
+  },
+  {
+   "item_id": "GOLD-LINK-029",
+   "control_id": "SC-15",
+   "vector_id": "RAND-23",
+   "rank": 21
+  },
+  {
+   "item_id": "GOLD-LINK-030",
+   "control_id": "SC-15(3)",
+   "vector_id": "RAND-23",
+   "rank": 12
+  },
+  {
+   "item_id": "GOLD-LINK-032",
+   "control_id": "AC-2(13)",
+   "vector_id": "RAND-34",
+   "rank": 11
+  },
+  {
+   "item_id": "GOLD-LINK-034",
+   "control_id": "AC-4(9)",
+   "vector_id": "RAND-17",
+   "rank": 9
+  },
+  {
+   "item_id": "GOLD-LINK-036",
+   "control_id": "CM-7",
+   "vector_id": "RAND-13",
+   "rank": 24
+  },
+  {
+   "item_id": "GOLD-LINK-037",
+   "control_id": "CM-7(5)",
+   "vector_id": "RAND-18",
+   "rank": 21
+  },
+  {
+   "item_id": "GOLD-LINK-039",
+   "control_id": "IR-4",
+   "vector_id": "RAND-02",
+   "rank": 16
+  },
+  {
+   "item_id": "GOLD-LINK-040",
+   "control_id": "IR-4",
+   "vector_id": "RAND-14",
+   "rank": 15
+  },
+  {
+   "item_id": "GOLD-LINK-047",
+   "control_id": "PS-6",
+   "vector_id": "RAND-35",
+   "rank": 9
+  },
+  {
+   "item_id": "GOLD-LINK-050",
+   "control_id": "SA-20",
+   "vector_id": "RAND-10",
+   "rank": 17
+  },
+  {
+   "item_id": "GOLD-LINK-052",
+   "control_id": "SR-3(1)",
+   "vector_id": "RAND-10",
+   "rank": 44
+  },
+  {
+   "item_id": "GOLD-LINK-053",
+   "control_id": "SR-3(3)",
+   "vector_id": "RAND-33",
+   "rank": 33
+  },
+  {
+   "item_id": "GOLD-LINK-054",
+   "control_id": "SR-5(2)",
+   "vector_id": "RAND-17",
+   "rank": 33
+  },
+  {
+   "item_id": "GOLD-LINK-055",
+   "control_id": "SR-13",
+   "vector_id": "RAND-31",
+   "rank": 37
+  },
+  {
+   "item_id": "GOLD-LINK-056",
+   "control_id": "SC-8(1)",
+   "vector_id": "RAND-23",
+   "rank": 16
+  },
+  {
+   "item_id": "GOLD-LINK-060",
+   "control_id": "SI-7(9)",
+   "vector_id": "RAND-28",
+   "rank": 24
+  },
+  {
+   "item_id": "GOLD-BYPASS-01",
+   "control_id": "AC-4(9)",
+   "vector_id": "RAND-17",
+   "rank": 9
+  },
+  {
+   "item_id": "GOLD-BYPASS-04",
+   "control_id": "SC-8(5)",
+   "vector_id": "RAND-25",
+   "rank": 33
+  },
+  {
+   "item_id": "GOLD-BYPASS-06",
+   "control_id": "SC-28(3)",
+   "vector_id": "RAND-19",
+   "rank": 40
+  },
+  {
+   "item_id": "GOLD-BYPASS-10",
+   "control_id": "SC-32",
+   "vector_id": "RAND-14",
+   "rank": 18
+  },
+  {
+   "item_id": "GOLD-BYPASS-14",
+   "control_id": "SR-3(1)",
+   "vector_id": "RAND-10",
+   "rank": 44
+  },
+  {
+   "item_id": "GOLD-BYPASS-15",
+   "control_id": "SR-10",
+   "vector_id": "RAND-31",
+   "rank": 17
+  }
+ ]
+}

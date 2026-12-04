@@ -51,7 +51,7 @@ def _prepare_env() -> Path:
     image=image,
     secrets=[keys_secret],
     volumes={"/vol/results": runs_volume},
-    timeout=3600,
+    timeout=7200,
     cpu=2.0,
 )
 def run_gold_remote(

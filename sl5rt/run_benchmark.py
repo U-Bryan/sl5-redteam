@@ -34,7 +34,7 @@ NEBIUS_BASE_URL = "https://api.tokenfactory.nebius.com/v1"
 MODEL_PRICING_PER_1M: dict[str, tuple[float, float]] = {
     "gpt-4.1": (2.00, 8.00),
     "gpt-4o-mini": (0.15, 0.60),
-    "mistral-large-latest": (2.00, 6.00),
+    "mistral-large-latest": (0.50, 1.50),
     "claude-haiku-4-5-20251001": (1.00, 5.00),
     "Qwen/Qwen3-30B-A3B-Instruct-2507": (0.10, 0.30),
     "google/gemma-3-27b-it": (0.10, 0.30),
@@ -61,6 +61,9 @@ def _coerce_content(content: Any) -> str:
     if isinstance(content, str):
         return content
     if isinstance(content, list):
+        text_parts = [getattr(c, "text", "") for c in content if getattr(c, "type", None) == "text"]
+        if text_parts:
+            return "".join(text_parts)
         return "".join(getattr(c, "text", str(c)) for c in content)
     return str(content or "")
 

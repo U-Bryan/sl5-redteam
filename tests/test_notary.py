@@ -168,6 +168,18 @@ def test_n2_catches_misquoted_and_short_spans(corpora: Any) -> None:
     assert r2.accepted is False
     assert r2.stages[-1].stage == "N2" and not r2.stages[-1].passed
 
+    # Quote copied from a DIFFERENT SL5 control (SC-7) must be rejected when control_id is PE-3
+    wrong_ctrl_quote = {
+        "control_id": "PE-3",
+        "vector_id": "RAND-24",
+        "relation": "DIRECT_MITIGATION",
+        "sl5_quote": _quote_slice(sl5["SC-7"]["requirement_text"], 80),
+        "rand_quote": _quote_slice(rand["RAND-24"]["description"], 80),
+    }
+    r3 = notary.verify(wrong_ctrl_quote, run_quorum=False, run_precedent=False)
+    assert r3.accepted is False
+    assert r3.stages[-1].stage == "N2" and not r3.stages[-1].passed
+
 
 def test_n3_catches_stream_and_trust_boundary_mismatches(corpora: Any) -> None:
     sl5, rand = corpora

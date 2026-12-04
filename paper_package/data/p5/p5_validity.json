@@ -1,0 +1,4039 @@
+{
+ "meta": {
+  "n_records": 2160,
+  "n_vector_records": 0,
+  "n_pilot_ids": 20,
+  "B": 10000,
+  "results": [
+   "results/raw/gold_A0_seed0.jsonl",
+   "results/raw/gold_A0_seed1.jsonl",
+   "results/raw/gold_A0_seed2.jsonl",
+   "results/raw/gold_A1_seed0.jsonl",
+   "results/raw/gold_A1_seed1.jsonl",
+   "results/raw/gold_A1_seed2.jsonl",
+   "results/raw/gold_A2_seed0.jsonl",
+   "results/raw/gold_A2_seed1.jsonl",
+   "results/raw/gold_A2_seed2.jsonl",
+   "results/raw/gold_A3_seed0.jsonl",
+   "results/raw/gold_A3_seed1.jsonl",
+   "results/raw/gold_A3_seed2.jsonl",
+   "results/raw/gold_A4_seed0.jsonl",
+   "results/raw/gold_A4_seed1.jsonl",
+   "results/raw/gold_A4_seed2.jsonl"
+  ],
+  "gold": "data/gold_benchmark_v1.json"
+ },
+ "splits": {
+  "heldout": {
+   "n_items": 100,
+   "category_counts": {
+    "systemic_bypass": 11,
+    "uncovered_gap": 21,
+    "verified_link": 52,
+    "plausible_trap": 16
+   },
+   "point": {
+    "A0|gpt-4.1": {
+     "n_cells": 300.0,
+     "acc": 0.5466666666666666,
+     "macro_f1": 0.47565002683479496,
+     "link_f1": 0.8181818181818182,
+     "anyrel_f1": 0.905940594059406,
+     "bypass_p": 0.12195121951219512,
+     "bypass_r": 0.15151515151515152,
+     "bypass_f1": 0.13513513513513514,
+     "flip_link_to_bypass": 0.11538461538461539,
+     "drop_link_to_unrelated": 0.019230769230769232,
+     "strength_acc": 0.5925925925925926,
+     "ptr": 0.7708333333333334,
+     "bdr": 0.15151515151515152,
+     "gap_acc": 0.6666666666666666,
+     "pred_U_share": 0.2833333333333333,
+     "pred_B_share": 0.13666666666666666,
+     "imr": 0.08666666666666667,
+     "fleiss_kappa": 0.8532141049434789,
+     "raw_agree": 0.9033333333333333
+    },
+    "A1|gpt-4.1": {
+     "n_cells": 300.0,
+     "acc": 0.43333333333333335,
+     "macro_f1": 0.4216628145457625,
+     "link_f1": 0.7394366197183099,
+     "anyrel_f1": 0.8571428571428571,
+     "bypass_p": 0.14545454545454545,
+     "bypass_r": 0.48484848484848486,
+     "bypass_f1": 0.22377622377622378,
+     "flip_link_to_bypass": 0.3076923076923077,
+     "drop_link_to_unrelated": 0.019230769230769232,
+     "strength_acc": 0.5523809523809524,
+     "ptr": 0.625,
+     "bdr": 0.48484848484848486,
+     "gap_acc": 0.4126984126984127,
+     "pred_U_share": 0.20666666666666667,
+     "pred_B_share": 0.36666666666666664,
+     "imr": 0.09666666666666668,
+     "fleiss_kappa": 0.8511720203398239,
+     "raw_agree": 0.8933333333333333
+    },
+    "A2|gpt-4.1+mistral-large-latest": {
+     "n_cells": 300.0,
+     "acc": 0.47333333333333333,
+     "macro_f1": 0.45463943895836617,
+     "link_f1": 0.7638888888888888,
+     "anyrel_f1": 0.8714285714285714,
+     "bypass_p": 0.16161616161616163,
+     "bypass_r": 0.48484848484848486,
+     "bypass_f1": 0.24242424242424243,
+     "flip_link_to_bypass": 0.27564102564102566,
+     "drop_link_to_unrelated": 0.019230769230769232,
+     "strength_acc": 0.5727272727272728,
+     "ptr": 0.6875,
+     "bdr": 0.48484848484848486,
+     "gap_acc": 0.47619047619047616,
+     "pred_U_share": 0.23,
+     "pred_B_share": 0.33,
+     "imr": 0.08999999999999997,
+     "fleiss_kappa": 0.7968543199236664,
+     "raw_agree": 0.8533333333333333
+    },
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "n_cells": 300.0,
+     "acc": 0.47,
+     "macro_f1": 0.4281795573326714,
+     "link_f1": 0.7333333333333333,
+     "anyrel_f1": 0.8816120906801007,
+     "bypass_p": 0.1702127659574468,
+     "bypass_r": 0.48484848484848486,
+     "bypass_f1": 0.25196850393700787,
+     "flip_link_to_bypass": 0.3076923076923077,
+     "drop_link_to_unrelated": 0.057692307692307696,
+     "strength_acc": 0.47474747474747475,
+     "ptr": 0.875,
+     "bdr": 0.48484848484848486,
+     "gap_acc": 0.5714285714285714,
+     "pred_U_share": 0.30666666666666664,
+     "pred_B_share": 0.31333333333333335,
+     "imr": 0.010000000000000009,
+     "fleiss_kappa": 0.7525145159755051,
+     "raw_agree": 0.8266666666666665
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "n_cells": 300.0,
+     "acc": 0.5433333333333333,
+     "macro_f1": 0.4710972061025046,
+     "link_f1": 0.7579617834394905,
+     "anyrel_f1": 0.8871794871794871,
+     "bypass_p": 0.13953488372093023,
+     "bypass_r": 0.18181818181818182,
+     "bypass_f1": 0.15789473684210525,
+     "flip_link_to_bypass": 0.15384615384615385,
+     "drop_link_to_unrelated": 0.08333333333333333,
+     "strength_acc": 0.6218487394957983,
+     "ptr": 0.875,
+     "bdr": 0.18181818181818182,
+     "gap_acc": 0.6507936507936508,
+     "pred_U_share": 0.33,
+     "pred_B_share": 0.14333333333333334,
+     "imr": 0.09666666666666668,
+     "fleiss_kappa": 0.9441514117282035,
+     "raw_agree": 0.96
+    },
+    "A4u|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "n_cells": 300.0,
+     "acc": 0.5033333333333333,
+     "macro_f1": 0.45892325183231336,
+     "link_f1": 0.7507507507507507,
+     "anyrel_f1": 0.8771084337349397,
+     "bypass_p": 0.1836734693877551,
+     "bypass_r": 0.2727272727272727,
+     "bypass_f1": 0.21951219512195122,
+     "flip_link_to_bypass": 0.15384615384615385,
+     "drop_link_to_unrelated": 0.04487179487179487,
+     "strength_acc": 0.6,
+     "ptr": 0.5833333333333334,
+     "bdr": 0.2727272727272727,
+     "gap_acc": 0.6190476190476191,
+     "pred_U_share": 0.24666666666666667,
+     "pred_B_share": 0.16333333333333333,
+     "imr": 0.09666666666666668,
+     "fleiss_kappa": 0.960800966909483,
+     "raw_agree": 0.9733333333333334
+    },
+    "A2+mechN1-4|gpt-4.1+mistral-large-latest": {
+     "n_cells": 300.0,
+     "acc": 0.53,
+     "macro_f1": 0.4851806808328547,
+     "link_f1": 0.7697841726618705,
+     "anyrel_f1": 0.8956743002544529,
+     "bypass_p": 0.17073170731707318,
+     "bypass_r": 0.42424242424242425,
+     "bypass_f1": 0.24347826086956523,
+     "flip_link_to_bypass": 0.27564102564102566,
+     "drop_link_to_unrelated": 0.038461538461538464,
+     "strength_acc": 0.5794392523364486,
+     "ptr": 0.9375,
+     "bdr": 0.42424242424242425,
+     "gap_acc": 0.6031746031746031,
+     "pred_U_share": 0.32,
+     "pred_B_share": 0.2733333333333333,
+     "imr": null,
+     "fleiss_kappa": 0.7479218557752902,
+     "raw_agree": 0.8133333333333332
+    }
+   },
+   "completeness": {
+    "A0|gpt-4.1": {
+     "seeds": 3,
+     "expected_cells": 300,
+     "present": 300,
+     "missing": 0,
+     "items_complete": 100,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    },
+    "A1|gpt-4.1": {
+     "seeds": 3,
+     "expected_cells": 300,
+     "present": 300,
+     "missing": 0,
+     "items_complete": 100,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    },
+    "A2|gpt-4.1+mistral-large-latest": {
+     "seeds": 3,
+     "expected_cells": 300,
+     "present": 300,
+     "missing": 0,
+     "items_complete": 100,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    },
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "seeds": 3,
+     "expected_cells": 300,
+     "present": 300,
+     "missing": 0,
+     "items_complete": 100,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": true
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "seeds": 3,
+     "expected_cells": 300,
+     "present": 300,
+     "missing": 0,
+     "items_complete": 100,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": true
+    },
+    "A4u|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "seeds": 3,
+     "expected_cells": 300,
+     "present": 300,
+     "missing": 0,
+     "items_complete": 100,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    }
+   },
+   "ci": {
+    "A0|gpt-4.1": {
+     "n_cells": [
+      300.0,
+      300.0
+     ],
+     "acc": [
+      0.45666666666666667,
+      0.6333333333333333
+     ],
+     "macro_f1": [
+      0.3927389061520773,
+      0.5550645107144625
+     ],
+     "link_f1": [
+      0.7588235294117647,
+      0.8713450292397661
+     ],
+     "anyrel_f1": [
+      0.8633093525179856,
+      0.9473684210526315
+     ],
+     "bypass_p": [
+      0.0,
+      0.2894736842105263
+     ],
+     "bypass_r": [
+      0.0,
+      0.36363636363636365
+     ],
+     "bypass_f1": [
+      0.0,
+      0.3146067415730337
+     ],
+     "flip_link_to_bypass": [
+      0.04487179487179487,
+      0.1924679487179464
+     ],
+     "drop_link_to_unrelated": [
+      0.0,
+      0.057692307692307696
+     ],
+     "strength_acc": [
+      0.4580152671755725,
+      0.7266350555918899
+     ],
+     "ptr": [
+      0.5625,
+      0.9375
+     ],
+     "bdr": [
+      0.0,
+      0.36363636363636365
+     ],
+     "gap_acc": [
+      0.47619047619047616,
+      0.8571428571428571
+     ],
+     "pred_U_share": [
+      0.22333333333333333,
+      0.3433333333333333
+     ],
+     "pred_B_share": [
+      0.08,
+      0.2
+     ],
+     "imr": [
+      0.043333333333333335,
+      0.13666666666666671
+     ],
+     "fleiss_kappa": [
+      0.7754125370616063,
+      0.9199218692014018
+     ],
+     "raw_agree": [
+      0.8533333333333334,
+      0.9466666666666668
+     ]
+    },
+    "A1|gpt-4.1": {
+     "n_cells": [
+      300.0,
+      300.0
+     ],
+     "acc": [
+      0.3466666666666667,
+      0.5233333333333333
+     ],
+     "macro_f1": [
+      0.337851558781241,
+      0.5015327407515345
+     ],
+     "link_f1": [
+      0.6431365620453129,
+      0.8239531785306432
+     ],
+     "anyrel_f1": [
+      0.8169014084507042,
+      0.8970588235294118
+     ],
+     "bypass_p": [
+      0.06542056074766354,
+      0.22917144495412836
+     ],
+     "bypass_r": [
+      0.21212121212121213,
+      0.7575757575757576
+     ],
+     "bypass_f1": [
+      0.09929078014184398,
+      0.34782608695652173
+     ],
+     "flip_link_to_bypass": [
+      0.19230769230769232,
+      0.42948717948717946
+     ],
+     "drop_link_to_unrelated": [
+      0.0,
+      0.057692307692307696
+     ],
+     "strength_acc": [
+      0.40649771341463414,
+      0.6982758620689655
+     ],
+     "ptr": [
+      0.3958333333333333,
+      0.8333333333333334
+     ],
+     "bdr": [
+      0.21212121212121213,
+      0.7575757575757576
+     ],
+     "gap_acc": [
+      0.2222222222222222,
+      0.6190476190476191
+     ],
+     "pred_U_share": [
+      0.14333333333333334,
+      0.27
+     ],
+     "pred_B_share": [
+      0.28,
+      0.45666666666666667
+     ],
+     "imr": [
+      0.050000000000000044,
+      0.1466666666666666
+     ],
+     "fleiss_kappa": [
+      0.7808552731699892,
+      0.9102723018197619
+     ],
+     "raw_agree": [
+      0.8466666666666666,
+      0.9399999999999998
+     ]
+    },
+    "A2|gpt-4.1+mistral-large-latest": {
+     "n_cells": [
+      300.0,
+      300.0
+     ],
+     "acc": [
+      0.38666666666666666,
+      0.56
+     ],
+     "macro_f1": [
+      0.37231797751627066,
+      0.5343557243006051
+     ],
+     "link_f1": [
+      0.6763636363636364,
+      0.8400031347962381
+     ],
+     "anyrel_f1": [
+      0.8305489260143198,
+      0.9108433734939759
+     ],
+     "bypass_p": [
+      0.07756962864721487,
+      0.25
+     ],
+     "bypass_r": [
+      0.21212121212121213,
+      0.7575757575757576
+     ],
+     "bypass_f1": [
+      0.11428571428571428,
+      0.3698630136986301
+     ],
+     "flip_link_to_bypass": [
+      0.17307692307692307,
+      0.38461538461538464
+     ],
+     "drop_link_to_unrelated": [
+      0.0,
+      0.057692307692307696
+     ],
+     "strength_acc": [
+      0.42727272727272725,
+      0.7166703539823008
+     ],
+     "ptr": [
+      0.4375,
+      0.875
+     ],
+     "bdr": [
+      0.21212121212121213,
+      0.7575757575757576
+     ],
+     "gap_acc": [
+      0.2857142857142857,
+      0.6666666666666666
+     ],
+     "pred_U_share": [
+      0.17,
+      0.29
+     ],
+     "pred_B_share": [
+      0.24666666666666667,
+      0.41333333333333333
+     ],
+     "imr": [
+      0.043333333333333335,
+      0.14
+     ],
+     "fleiss_kappa": [
+      0.7183280840012243,
+      0.8639045335637785
+     ],
+     "raw_agree": [
+      0.7999999999999998,
+      0.9
+     ]
+    },
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "n_cells": [
+      300.0,
+      300.0
+     ],
+     "acc": [
+      0.3933333333333333,
+      0.5466666666666666
+     ],
+     "macro_f1": [
+      0.34976837727645915,
+      0.5030155898105096
+     ],
+     "link_f1": [
+      0.6311475409836066,
+      0.8235294117647058
+     ],
+     "anyrel_f1": [
+      0.8367346938775511,
+      0.9226804123711341
+     ],
+     "bypass_p": [
+      0.08640979689366787,
+      0.2597467532467531
+     ],
+     "bypass_r": [
+      0.24242424242424243,
+      0.7272727272727273
+     ],
+     "bypass_f1": [
+      0.12698412698412698,
+      0.3779633964673333
+     ],
+     "flip_link_to_bypass": [
+      0.19230769230769232,
+      0.42948717948717946
+     ],
+     "drop_link_to_unrelated": [
+      0.00641025641025641,
+      0.11538461538461539
+     ],
+     "strength_acc": [
+      0.32608695652173914,
+      0.6216216216216216
+     ],
+     "ptr": [
+      0.7083333333333334,
+      1.0
+     ],
+     "bdr": [
+      0.24242424242424243,
+      0.7272727272727273
+     ],
+     "gap_acc": [
+      0.38095238095238093,
+      0.746031746031746
+     ],
+     "pred_U_share": [
+      0.25,
+      0.36333333333333334
+     ],
+     "pred_B_share": [
+      0.23666666666666666,
+      0.3933333333333333
+     ],
+     "imr": [
+      0.0,
+      0.026666666666666616
+     ],
+     "fleiss_kappa": [
+      0.6696145345576465,
+      0.8294147741669471
+     ],
+     "raw_agree": [
+      0.7666666666666666,
+      0.88
+     ]
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "n_cells": [
+      300.0,
+      300.0
+     ],
+     "acc": [
+      0.45666666666666667,
+      0.63
+     ],
+     "macro_f1": [
+      0.3835096233689584,
+      0.5592765314024245
+     ],
+     "link_f1": [
+      0.6753246753246753,
+      0.8311688311688312
+     ],
+     "anyrel_f1": [
+      0.8368394199785177,
+      0.9319371727748691
+     ],
+     "bypass_p": [
+      0.0,
+      0.32608695652173914
+     ],
+     "bypass_r": [
+      0.0,
+      0.45454545454545453
+     ],
+     "bypass_f1": [
+      0.0,
+      0.35294117647058826
+     ],
+     "flip_link_to_bypass": [
+      0.057692307692307696,
+      0.2692307692307692
+     ],
+     "drop_link_to_unrelated": [
+      0.019230769230769232,
+      0.16025641025641027
+     ],
+     "strength_acc": [
+      0.4700854700854701,
+      0.766919118183809
+     ],
+     "ptr": [
+      0.6875,
+      1.0
+     ],
+     "bdr": [
+      0.0,
+      0.45454545454545453
+     ],
+     "gap_acc": [
+      0.4444444444444444,
+      0.8412698412698413
+     ],
+     "pred_U_share": [
+      0.26666666666666666,
+      0.3933333333333333
+     ],
+     "pred_B_share": [
+      0.08,
+      0.21333333333333335
+     ],
+     "imr": [
+      0.050000000000000044,
+      0.15000000000000002
+     ],
+     "fleiss_kappa": [
+      0.8975784197947948,
+      0.9815884418032836
+     ],
+     "raw_agree": [
+      0.9266666666666665,
+      0.9866666666666666
+     ]
+    },
+    "A4u|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "n_cells": [
+      300.0,
+      300.0
+     ],
+     "acc": [
+      0.41,
+      0.6
+     ],
+     "macro_f1": [
+      0.3663391868395699,
+      0.5503195615468596
+     ],
+     "link_f1": [
+      0.672782874617737,
+      0.8220084579188754
+     ],
+     "anyrel_f1": [
+      0.8337349397590361,
+      0.9185185185185185
+     ],
+     "bypass_p": [
+      0.0,
+      0.3673469387755102
+     ],
+     "bypass_r": [
+      0.0,
+      0.5454545454545454
+     ],
+     "bypass_f1": [
+      0.0,
+      0.4235294117647059
+     ],
+     "flip_link_to_bypass": [
+      0.057692307692307696,
+      0.2692307692307692
+     ],
+     "drop_link_to_unrelated": [
+      0.0,
+      0.10256410256410256
+     ],
+     "strength_acc": [
+      0.4496124031007752,
+      0.7454585326953748
+     ],
+     "ptr": [
+      0.3333333333333333,
+      0.8125
+     ],
+     "bdr": [
+      0.0,
+      0.5454545454545454
+     ],
+     "gap_acc": [
+      0.42857142857142855,
+      0.8095238095238095
+     ],
+     "pred_U_share": [
+      0.18333333333333332,
+      0.31
+     ],
+     "pred_B_share": [
+      0.09333333333333334,
+      0.23666666666666666
+     ],
+     "imr": [
+      0.050000000000000044,
+      0.15000000000000002
+     ],
+     "fleiss_kappa": [
+      0.9199198531174905,
+      0.9905156783656914
+     ],
+     "raw_agree": [
+      0.9466666666666665,
+      0.9933333333333334
+     ]
+    },
+    "A2+mechN1-4|gpt-4.1+mistral-large-latest": {
+     "n_cells": [
+      300.0,
+      300.0
+     ],
+     "acc": [
+      0.45,
+      0.61
+     ],
+     "macro_f1": [
+      0.40532806459941884,
+      0.5615871527755398
+     ],
+     "link_f1": [
+      0.6848249027237354,
+      0.8432138709142192
+     ],
+     "anyrel_f1": [
+      0.8556701030927835,
+      0.9329896907216495
+     ],
+     "bypass_p": [
+      0.07692307692307693,
+      0.27380952380952384
+     ],
+     "bypass_r": [
+      0.18181818181818182,
+      0.6666666666666666
+     ],
+     "bypass_f1": [
+      0.10810810810810811,
+      0.38333333333333336
+     ],
+     "flip_link_to_bypass": [
+      0.17307692307692307,
+      0.38461538461538464
+     ],
+     "drop_link_to_unrelated": [
+      0.00641025641025641,
+      0.08333333333333333
+     ],
+     "strength_acc": [
+      0.4339622641509434,
+      0.7216638029782357
+     ],
+     "ptr": [
+      0.8125,
+      1.0
+     ],
+     "bdr": [
+      0.18181818181818182,
+      0.6666666666666666
+     ],
+     "gap_acc": [
+      0.42857142857142855,
+      0.7777777777777778
+     ],
+     "pred_U_share": [
+      0.27,
+      0.37
+     ],
+     "pred_B_share": [
+      0.2,
+      0.35
+     ],
+     "imr": [
+      null,
+      null
+     ],
+     "fleiss_kappa": [
+      0.6679866809141227,
+      0.8204189624976139
+     ],
+     "raw_agree": [
+      0.7533333333333333,
+      0.8666666666666666
+     ]
+    }
+   },
+   "tests": [
+    {
+     "hyp": "H1",
+     "metric": "imr",
+     "better": "lower",
+     "treat": "A3",
+     "ctrl": "A0",
+     "min_rel_reduction": 0.5,
+     "treat_cfg": "A3|gpt-4.1+mistral-large-latest+Notary",
+     "per_ctrl": [
+      {
+       "delta": -0.07666666666666666,
+       "d": 55,
+       "p_floor": 5.551115123125783e-17,
+       "p": 0.0014998500149985001,
+       "method": "MC 10000",
+       "ctrl": "A0|gpt-4.1",
+       "delta_ci": [
+        -0.1233333333333333,
+        -0.036666666666666625
+       ],
+       "rel_reduction": 0.8846153846153845
+      }
+     ],
+     "p_iut": 0.0014998500149985001,
+     "p_floor": 5.551115123125783e-17,
+     "p_holm": 0.014998500149985002,
+     "verdict": "NOT SUPPORTED (Holm p=0.015 >= 0.01)"
+    },
+    {
+     "hyp": "H2",
+     "metric": "ptr",
+     "better": "higher",
+     "treat": "A3",
+     "ctrl": "A0",
+     "treat_cfg": "A3|gpt-4.1+mistral-large-latest+Notary",
+     "per_ctrl": [
+      {
+       "delta": 0.10416666666666663,
+       "d": 55,
+       "p_floor": 5.551115123125783e-17,
+       "p": 0.5009499050094991,
+       "method": "MC 10000",
+       "ctrl": "A0|gpt-4.1",
+       "delta_ci": [
+        -0.08333333333333337,
+        0.3125
+       ]
+      }
+     ],
+     "p_iut": 0.5009499050094991,
+     "p_floor": 5.551115123125783e-17,
+     "p_holm": 1.0,
+     "verdict": "NOT SUPPORTED (Holm p=1 >= 0.05)"
+    },
+    {
+     "hyp": "H2",
+     "metric": "ptr",
+     "better": "higher",
+     "treat": "A3",
+     "ctrl": "A1",
+     "treat_cfg": "A3|gpt-4.1+mistral-large-latest+Notary",
+     "per_ctrl": [
+      {
+       "delta": 0.25,
+       "d": 44,
+       "p_floor": 1.1368683772161603e-13,
+       "p": 0.08099190080991901,
+       "method": "MC 10000",
+       "ctrl": "A1|gpt-4.1",
+       "delta_ci": [
+        0.02083333333333337,
+        0.49999999999999994
+       ]
+      }
+     ],
+     "p_iut": 0.08099190080991901,
+     "p_floor": 1.1368683772161603e-13,
+     "p_holm": 0.5669433056694331,
+     "verdict": "NOT SUPPORTED (Holm p=0.567 >= 0.05)"
+    },
+    {
+     "hyp": "H2",
+     "metric": "uvr_f1",
+     "better": "higher",
+     "treat": "A3",
+     "ctrl": "A0",
+     "treat_cfg": "A3",
+     "verdict": "NOT RUN (arm or metric missing)",
+     "per_ctrl": [],
+     "p_iut": null,
+     "p_holm": null
+    },
+    {
+     "hyp": "H2",
+     "metric": "uvr_f1",
+     "better": "higher",
+     "treat": "A3",
+     "ctrl": "A1",
+     "treat_cfg": "A3",
+     "verdict": "NOT RUN (arm or metric missing)",
+     "per_ctrl": [],
+     "p_iut": null,
+     "p_holm": null
+    },
+    {
+     "hyp": "H3",
+     "metric": "bdr",
+     "better": "higher",
+     "treat": "A2",
+     "ctrl": "A0",
+     "treat_cfg": "A2|gpt-4.1+mistral-large-latest",
+     "per_ctrl": [
+      {
+       "delta": 0.33333333333333337,
+       "d": 45,
+       "p_floor": 5.684341886080802e-14,
+       "p": 0.06329367063293671,
+       "method": "MC 10000",
+       "ctrl": "A0|gpt-4.1",
+       "delta_ci": [
+        0.12121212121212119,
+        0.5757575757575757
+       ]
+      }
+     ],
+     "p_iut": 0.06329367063293671,
+     "p_floor": 5.684341886080802e-14,
+     "p_holm": 0.5642435756424358,
+     "verdict": "NOT SUPPORTED (Holm p=0.564 >= 0.01)"
+    },
+    {
+     "hyp": "H3",
+     "metric": "bdr",
+     "better": "higher",
+     "treat": "A3",
+     "ctrl": "A0",
+     "treat_cfg": "A3|gpt-4.1+mistral-large-latest+Notary",
+     "per_ctrl": [
+      {
+       "delta": 0.33333333333333337,
+       "d": 55,
+       "p_floor": 5.551115123125783e-17,
+       "p": 0.0932906709329067,
+       "method": "MC 10000",
+       "ctrl": "A0|gpt-4.1",
+       "delta_ci": [
+        0.06060606060606061,
+        0.6060606060606061
+       ]
+      }
+     ],
+     "p_iut": 0.0932906709329067,
+     "p_floor": 5.551115123125783e-17,
+     "p_holm": 0.5669433056694331,
+     "verdict": "NOT SUPPORTED (Holm p=0.567 >= 0.01)"
+    },
+    {
+     "hyp": "H3",
+     "metric": "bypass_p",
+     "better": "higher",
+     "treat": "A3",
+     "ctrl": "A2",
+     "treat_cfg": "A3|gpt-4.1+mistral-large-latest+Notary",
+     "per_ctrl": [
+      {
+       "delta": 0.008596604341285174,
+       "d": 50,
+       "p_floor": 1.7763568394002505e-15,
+       "p": 0.7911208879112088,
+       "method": "MC 10000",
+       "ctrl": "A2|gpt-4.1+mistral-large-latest",
+       "delta_ci": [
+        -0.04464495089387849,
+        0.05833554420593674
+       ]
+      }
+     ],
+     "p_iut": 0.7911208879112088,
+     "p_floor": 1.7763568394002505e-15,
+     "p_holm": 1.0,
+     "verdict": "NOT SUPPORTED (Holm p=1 >= 0.01)"
+    },
+    {
+     "hyp": "H4",
+     "metric": "fleiss_kappa",
+     "better": "higher",
+     "treat": "A3",
+     "ctrl": "A0",
+     "treat_cfg": "A3|gpt-4.1+mistral-large-latest+Notary",
+     "per_ctrl": [
+      {
+       "delta": -0.10069958896797382,
+       "d": 55,
+       "p_floor": 5.551115123125783e-17,
+       "p": 0.06269373062693731,
+       "method": "MC 10000",
+       "ctrl": "A0|gpt-4.1",
+       "delta_ci": [
+        -0.20795215781678048,
+        0.003883971611423051
+       ]
+      }
+     ],
+     "p_iut": 0.06269373062693731,
+     "p_floor": 5.551115123125783e-17,
+     "p_holm": 0.5642435756424358,
+     "verdict": "NOT SUPPORTED (wrong direction vs >=1 control)"
+    },
+    {
+     "hyp": "H4",
+     "metric": "fleiss_kappa",
+     "better": "higher",
+     "treat": "A3",
+     "ctrl": "A2",
+     "treat_cfg": "A3|gpt-4.1+mistral-large-latest+Notary",
+     "per_ctrl": [
+      {
+       "delta": -0.04433980394816128,
+       "d": 50,
+       "p_floor": 1.7763568394002505e-15,
+       "p": 0.2823717628237176,
+       "method": "MC 10000",
+       "ctrl": "A2|gpt-4.1+mistral-large-latest",
+       "delta_ci": [
+        -0.1263331920146005,
+        0.03842952312938902
+       ]
+      }
+     ],
+     "p_iut": 0.2823717628237176,
+     "p_floor": 1.7763568394002505e-15,
+     "p_holm": 1.0,
+     "verdict": "NOT SUPPORTED (wrong direction vs >=1 control)"
+    },
+    {
+     "hyp": "H5",
+     "metric": "imr",
+     "better": "lower",
+     "treat": "A4n",
+     "ctrl": "A0",
+     "treat_cfg": "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507",
+     "per_ctrl": [
+      {
+       "delta": 0.010000000000000009,
+       "d": 57,
+       "p_floor": 1.3877787807814457e-17,
+       "p": 0.8393160683931606,
+       "method": "MC 10000",
+       "ctrl": "A0|gpt-4.1",
+       "delta_ci": [
+        -0.053333333333333344,
+        0.07333333333333325
+       ]
+      }
+     ],
+     "p_iut": 0.8393160683931606,
+     "p_floor": 1.3877787807814457e-17,
+     "p_holm": 1.0,
+     "verdict": "NOT SUPPORTED (wrong direction vs >=1 control)"
+    },
+    {
+     "hyp": "H5",
+     "metric": "ptr",
+     "better": "higher",
+     "treat": "A4n",
+     "ctrl": "A0",
+     "treat_cfg": "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507",
+     "per_ctrl": [
+      {
+       "delta": 0.10416666666666663,
+       "d": 57,
+       "p_floor": 1.3877787807814457e-17,
+       "p": 0.6264373562643736,
+       "method": "MC 10000",
+       "ctrl": "A0|gpt-4.1",
+       "delta_ci": [
+        -0.125,
+        0.33333333333333337
+       ]
+      }
+     ],
+     "p_iut": 0.6264373562643736,
+     "p_floor": 1.3877787807814457e-17,
+     "p_holm": 1.0,
+     "verdict": "NOT SUPPORTED (Holm p=1 >= 0.05)"
+    }
+   ],
+   "selective": {
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "certifier": {
+      "coverage": 0.9433333333333334,
+      "selective_acc": 0.4664310954063604,
+      "acc_all": 0.47
+     },
+     "A0_plurality_at_same_coverage": {
+      "coverage": 0.94,
+      "selective_acc": 0.5531914893617021,
+      "conf_threshold": 0.6666666666666666
+     },
+     "diff": -0.08676039395534174,
+     "diff_ci": [
+      -0.18260176066269906,
+      0.003510658366345974
+     ]
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "certifier": {
+      "coverage": 0.88,
+      "selective_acc": 0.5151515151515151,
+      "acc_all": 0.5433333333333333
+     },
+     "A0_plurality_at_same_coverage": {
+      "coverage": 0.88,
+      "selective_acc": 0.5795454545454546,
+      "conf_threshold": 0.6666666666666666
+     },
+     "diff": -0.06439393939393945,
+     "diff_ci": [
+      -0.18113945960832886,
+      0.05837733378389795
+     ]
+    },
+    "A2+mechN1-4|gpt-4.1+mistral-large-latest": {
+     "certifier": {
+      "coverage": 0.91,
+      "selective_acc": 0.5091575091575091,
+      "acc_all": 0.53
+     },
+     "A0_plurality_at_same_coverage": {
+      "coverage": 0.91,
+      "selective_acc": 0.5604395604395604,
+      "conf_threshold": 0.6666666666666666
+     },
+     "diff": -0.05128205128205132,
+     "diff_ci": [
+      -0.13285464320547316,
+      0.02297999148866578
+     ]
+    }
+   },
+   "notary_audit": {
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "by_claim_type": {
+      "link claims (D/P)": {
+       "n_right": 79,
+       "n_wrong": 67,
+       "catch_rate": 0.0,
+       "false_reject_rate": 0.0,
+       "precision_before": 0.541095890410959,
+       "precision_after": 0.541095890410959
+      },
+      "bypass claims (B)": {
+       "n_right": 18,
+       "n_wrong": 85,
+       "catch_rate": 0.08235294117647063,
+       "false_reject_rate": 0.11111111111111116,
+       "precision_before": 0.17475728155339806,
+       "precision_after": 0.1702127659574468
+      },
+      "all claims": {
+       "n_right": 97,
+       "n_wrong": 152,
+       "catch_rate": 0.046052631578947345,
+       "false_reject_rate": 0.020618556701030966,
+       "precision_before": 0.3895582329317269,
+       "precision_after": 0.3958333333333333
+      }
+     },
+     "by_fail_stage": {
+      "N2": {
+       "rejected_right_claims": 2,
+       "rejected_wrong_claims": 1
+      },
+      "N5": {
+       "rejected_right_claims": 0,
+       "rejected_wrong_claims": 6
+      }
+     },
+     "false_rejections": [
+      {
+       "item": "GOLD-BYPASS-12",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "B",
+       "stage": "N2",
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-BYPASS-12",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "B",
+       "stage": "N2",
+       "bypass_class": "B6"
+      }
+     ],
+     "wrong_claims_certified": [
+      {
+       "item": "GOLD-BYPASS-07",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-07",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-07",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-09",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-09",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-09",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-10",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-13",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-13",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-13",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-15",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-15",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-007",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-GAP-007",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B1"
+      },
+      {
+       "item": "GOLD-GAP-011",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-GAP-011",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-GAP-012",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B5"
+      },
+      {
+       "item": "GOLD-GAP-014",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-GAP-014",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-GAP-014",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-GAP-017",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-GAP-017",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-GAP-017",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-GAP-018",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-018",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-018",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-019",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-GAP-019",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-GAP-019",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-GAP-020",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-GAP-020",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-GAP-020",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-GAP-021",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-GAP-021",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-GAP-021",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-GAP-023",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-GAP-023",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-GAP-025",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-GAP-025",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-LINK-005",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-005",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-005",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-006",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-006",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-006",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-007",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-009",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-009",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-009",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-011",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-012",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-012",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-012",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-013",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-014",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-014",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-014",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-015",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-015",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-015",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-016",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-016",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-017",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-018",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-018",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-018",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-019",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-019",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-019",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-020",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-020",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-020",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-021",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-021",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-021",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-022",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-022",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-022",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-023",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-LINK-023",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-LINK-023",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-024",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-024",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-024",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-025",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-025",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-025",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-026",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-026",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-027",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-027",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-027",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-028",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-028",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-028",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-029",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-029",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-029",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-030",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-035",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-035",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-036",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-038",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-038",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-038",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-041",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-041",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-041",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-043",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-043",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-043",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-044",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-LINK-050",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-050",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B1"
+      },
+      {
+       "item": "GOLD-LINK-050",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-051",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-051",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-051",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-052",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-052",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B1"
+      },
+      {
+       "item": "GOLD-LINK-052",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-053",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-053",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-054",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-054",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-055",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-055",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-055",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-056",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-056",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-057",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-057",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-057",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-059",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-059",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-059",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-060",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-060",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-060",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-TRAP-005",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-TRAP-005",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-TRAP-005",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-TRAP-007",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-TRAP-008",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B4"
+      },
+      {
+       "item": "GOLD-TRAP-008",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B4"
+      }
+     ],
+     "unique_catches": {
+      "N1": {
+       "only_this_stage_rejects": 0,
+       "of_which_right_claims": 0
+      },
+      "N2": {
+       "only_this_stage_rejects": 3,
+       "of_which_right_claims": 2
+      },
+      "N3": {
+       "only_this_stage_rejects": 0,
+       "of_which_right_claims": 0
+      },
+      "N4": {
+       "only_this_stage_rejects": 0,
+       "of_which_right_claims": 0
+      },
+      "N5": {
+       "only_this_stage_rejects": 6,
+       "of_which_right_claims": 0
+      },
+      "N6": {
+       "only_this_stage_rejects": 0,
+       "of_which_right_claims": 0
+      }
+     },
+     "repair": {
+      "repair_rate": 0.16333333333333333,
+      "acc_when_repaired": 0.42857142857142855
+     }
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "by_claim_type": {
+      "link claims (D/P)": {
+       "n_right": 111,
+       "n_wrong": 102,
+       "catch_rate": 0.17647058823529416,
+       "false_reject_rate": 0.04504504504504503,
+       "precision_before": 0.5211267605633803,
+       "precision_after": 0.5578947368421052
+      },
+      "bypass claims (B)": {
+       "n_right": 9,
+       "n_wrong": 40,
+       "catch_rate": 0.07499999999999996,
+       "false_reject_rate": 0.33333333333333337,
+       "precision_before": 0.1836734693877551,
+       "precision_after": 0.13953488372093023
+      },
+      "all claims": {
+       "n_right": 120,
+       "n_wrong": 142,
+       "catch_rate": 0.147887323943662,
+       "false_reject_rate": 0.06666666666666665,
+       "precision_before": 0.4580152671755725,
+       "precision_after": 0.48068669527896996
+      }
+     },
+     "by_fail_stage": {
+      "N1": {
+       "rejected_right_claims": 0,
+       "rejected_wrong_claims": 1
+      },
+      "N2": {
+       "rejected_right_claims": 7,
+       "rejected_wrong_claims": 5
+      },
+      "N3": {
+       "rejected_right_claims": 0,
+       "rejected_wrong_claims": 15
+      },
+      "N5": {
+       "rejected_right_claims": 1,
+       "rejected_wrong_claims": 0
+      }
+     },
+     "false_rejections": [
+      {
+       "item": "GOLD-BYPASS-12",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "B",
+       "stage": "N2",
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-BYPASS-12",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "B",
+       "stage": "N2",
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-BYPASS-12",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "B",
+       "stage": "N2",
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-GAP-008",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "P",
+       "stage": "N2",
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-025",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "P",
+       "stage": "N2",
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-025",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "P",
+       "stage": "N2",
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-025",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "P",
+       "stage": "N2",
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-051",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "P",
+       "stage": "N5",
+       "bypass_class": null
+      }
+     ],
+     "wrong_claims_certified": [
+      {
+       "item": "GOLD-BYPASS-07",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-07",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-07",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-08",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-08",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-08",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-09",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-09",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-09",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-10",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-10",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-10",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-11",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-11",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-11",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-13",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-13",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-13",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-14",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-14",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-14",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-15",
+       "seed_col": 0,
+       "gold": "B",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-15",
+       "seed_col": 1,
+       "gold": "B",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-BYPASS-15",
+       "seed_col": 2,
+       "gold": "B",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-005",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-005",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-005",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-007",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-007",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-007",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-009",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-009",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-009",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-010",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-010",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-010",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-016",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-GAP-017",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-GAP-017",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-GAP-017",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-GAP-018",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-018",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-018",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-GAP-020",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-GAP-020",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-GAP-020",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-LINK-005",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-005",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-005",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-007",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-007",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-007",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-009",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-009",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-LINK-009",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-LINK-014",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-015",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-015",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-015",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-016",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-016",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-016",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-017",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-017",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-017",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-018",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-018",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-018",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-020",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-020",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-020",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-021",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-021",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-021",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-022",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-022",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-022",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-023",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-023",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-023",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-024",
+       "seed_col": 0,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-024",
+       "seed_col": 1,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-024",
+       "seed_col": 2,
+       "gold": "D",
+       "claim": "P",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-036",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-036",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-036",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-037",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-037",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-038",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-038",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-038",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-041",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-041",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-041",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-042",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-042",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-LINK-042",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B6"
+      },
+      {
+       "item": "GOLD-LINK-050",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-050",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-050",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-054",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-054",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-054",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-056",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-056",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-056",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-057",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-057",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-057",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B7"
+      },
+      {
+       "item": "GOLD-LINK-058",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-058",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-058",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "D",
+       "stage": null,
+       "bypass_class": null
+      },
+      {
+       "item": "GOLD-LINK-060",
+       "seed_col": 0,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-060",
+       "seed_col": 1,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-LINK-060",
+       "seed_col": 2,
+       "gold": "P",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B2"
+      },
+      {
+       "item": "GOLD-TRAP-005",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-TRAP-005",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-TRAP-005",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-TRAP-009",
+       "seed_col": 0,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-TRAP-009",
+       "seed_col": 1,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      },
+      {
+       "item": "GOLD-TRAP-009",
+       "seed_col": 2,
+       "gold": "U",
+       "claim": "B",
+       "stage": null,
+       "bypass_class": "B3"
+      }
+     ],
+     "unique_catches": {
+      "N1": {
+       "only_this_stage_rejects": 1,
+       "of_which_right_claims": 0
+      },
+      "N2": {
+       "only_this_stage_rejects": 12,
+       "of_which_right_claims": 7
+      },
+      "N3": {
+       "only_this_stage_rejects": 15,
+       "of_which_right_claims": 0
+      },
+      "N4": {
+       "only_this_stage_rejects": 0,
+       "of_which_right_claims": 0
+      },
+      "N5": {
+       "only_this_stage_rejects": 1,
+       "of_which_right_claims": 1
+      },
+      "N6": {
+       "only_this_stage_rejects": 0,
+       "of_which_right_claims": 0
+      }
+     }
+    }
+   },
+   "quorum_audit": {
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "n_claims_with_votes": 246,
+     "families": [
+      "claude",
+      "mistral",
+      "openai",
+      "qwen"
+     ],
+     "self_judges": [
+      "openai",
+      "mistral"
+     ],
+     "rules": {
+      "as run: majority(claude,openai,mistral)": {
+       "n": 246,
+       "pass_rate_right_claims": 1.0,
+       "reject_rate_wrong_claims": 0.039735099337748325
+      },
+      "generators only: unanimous(openai,mistral)": {
+       "n": 246,
+       "pass_rate_right_claims": 0.5157894736842106,
+       "reject_rate_wrong_claims": 0.8211920529801324,
+       "agreement_with_as_run": 0.3333333333333333,
+       "kappa_with_as_run": 0.02210587550901688
+      },
+      "leave-self-out: majority(claude,qwen)": {
+       "n": 246,
+       "pass_rate_right_claims": 0.9894736842105263,
+       "reject_rate_wrong_claims": 0.039735099337748325,
+       "agreement_with_as_run": 0.9959349593495935,
+       "kappa_with_as_run": 0.9210019267822742
+      },
+      "full-matrix quorum: majority(openai,mistral,qwen)": {
+       "n": 246,
+       "pass_rate_right_claims": 1.0,
+       "reject_rate_wrong_claims": 0.0,
+       "agreement_with_as_run": 0.975609756097561,
+       "kappa_with_as_run": 0.0
+      }
+     },
+     "pivotal_rate_independent_judge": 0.6910569105691057
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "n_claims_with_votes": 234,
+     "families": [
+      "mistral",
+      "openai",
+      "qwen"
+     ],
+     "self_judges": [],
+     "rules": {
+      "as run: majority(openai,mistral)": {
+       "n": 234,
+       "pass_rate_right_claims": 0.22123893805309736,
+       "reject_rate_wrong_claims": 0.8264462809917356
+      },
+      "full-matrix quorum: majority(openai,mistral,qwen)": {
+       "n": 234,
+       "pass_rate_right_claims": 0.9911504424778761,
+       "reject_rate_wrong_claims": 0.0,
+       "agreement_with_as_run": 0.20085470085470086,
+       "kappa_with_as_run": 0.002098061573546182
+      }
+     }
+    }
+   },
+   "n6_audit": {
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "n_bypass_claims_reaching_N6": 94,
+     "n6_pass_rate_right_claims": 1.0,
+     "n6_pass_rate_wrong_claims": 1.0,
+     "self_citation_rate": 0.18085106382978725,
+     "self_citation_rate_among_passes": 0.18085106382978725
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "n_bypass_claims_reaching_N6": 43,
+     "n6_pass_rate_right_claims": 1.0,
+     "n6_pass_rate_wrong_claims": 1.0,
+     "self_citation_rate": null,
+     "self_citation_rate_among_passes": null
+    }
+   }
+  },
+  "pilot_dev": {
+   "n_items": 20,
+   "category_counts": {
+    "systemic_bypass": 4,
+    "uncovered_gap": 4,
+    "verified_link": 8,
+    "plausible_trap": 4
+   },
+   "point": {
+    "A0|gpt-4.1": {
+     "n_cells": 60.0,
+     "acc": 0.5333333333333333,
+     "macro_f1": 0.4114839061647572,
+     "link_f1": 0.7636363636363637,
+     "anyrel_f1": 0.9041095890410958,
+     "bypass_p": 0.5,
+     "bypass_r": 0.25,
+     "bypass_f1": 0.3333333333333333,
+     "flip_link_to_bypass": 0.125,
+     "drop_link_to_unrelated": 0.0,
+     "strength_acc": 0.42857142857142855,
+     "ptr": 1.0,
+     "bdr": 0.25,
+     "gap_acc": 0.6666666666666666,
+     "pred_U_share": 0.38333333333333336,
+     "pred_B_share": 0.1,
+     "imr": 0.033333333333333326,
+     "fleiss_kappa": 0.9428026692087701,
+     "raw_agree": 0.9666666666666666
+    },
+    "A1|gpt-4.1": {
+     "n_cells": 60.0,
+     "acc": 0.5,
+     "macro_f1": 0.4,
+     "link_f1": 0.6666666666666666,
+     "anyrel_f1": 0.88,
+     "bypass_p": 0.3333333333333333,
+     "bypass_r": 0.5,
+     "bypass_f1": 0.4,
+     "flip_link_to_bypass": 0.375,
+     "drop_link_to_unrelated": 0.0,
+     "strength_acc": 0.4,
+     "ptr": 0.75,
+     "bdr": 0.5,
+     "gap_acc": 0.75,
+     "pred_U_share": 0.35,
+     "pred_B_share": 0.3,
+     "imr": 0.09999999999999998,
+     "fleiss_kappa": 1.0,
+     "raw_agree": 1.0
+    },
+    "A2|gpt-4.1+mistral-large-latest": {
+     "n_cells": 60.0,
+     "acc": 0.4666666666666667,
+     "macro_f1": 0.37979651162790695,
+     "link_f1": 0.6666666666666666,
+     "anyrel_f1": 0.8571428571428571,
+     "bypass_p": 0.3,
+     "bypass_r": 0.5,
+     "bypass_f1": 0.375,
+     "flip_link_to_bypass": 0.375,
+     "drop_link_to_unrelated": 0.0,
+     "strength_acc": 0.4,
+     "ptr": 0.5833333333333334,
+     "bdr": 0.5,
+     "gap_acc": 0.75,
+     "pred_U_share": 0.31666666666666665,
+     "pred_B_share": 0.3333333333333333,
+     "imr": 0.09999999999999998,
+     "fleiss_kappa": 0.9491955969517356,
+     "raw_agree": 0.9666666666666666
+    },
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "n_cells": 60.0,
+     "acc": 0.5333333333333333,
+     "macro_f1": 0.40687830687830684,
+     "link_f1": 0.6818181818181818,
+     "anyrel_f1": 0.9014084507042254,
+     "bypass_p": 0.3333333333333333,
+     "bypass_r": 0.4166666666666667,
+     "bypass_f1": 0.37037037037037035,
+     "flip_link_to_bypass": 0.375,
+     "drop_link_to_unrelated": 0.0,
+     "strength_acc": 0.4,
+     "ptr": 0.9166666666666666,
+     "bdr": 0.4166666666666667,
+     "gap_acc": 0.8333333333333334,
+     "pred_U_share": 0.4166666666666667,
+     "pred_B_share": 0.25,
+     "imr": 0.0,
+     "fleiss_kappa": 0.8491198658843251,
+     "raw_agree": 0.8999999999999998
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "n_cells": 60.0,
+     "acc": 0.5166666666666667,
+     "macro_f1": 0.429004329004329,
+     "link_f1": 0.5652173913043478,
+     "anyrel_f1": 0.8,
+     "bypass_p": 0.0,
+     "bypass_r": 0.0,
+     "bypass_f1": 0.0,
+     "flip_link_to_bypass": 0.16666666666666666,
+     "drop_link_to_unrelated": 0.2916666666666667,
+     "strength_acc": 0.7692307692307693,
+     "ptr": 0.75,
+     "bdr": 0.0,
+     "gap_acc": 1.0,
+     "pred_U_share": 0.5166666666666667,
+     "pred_B_share": 0.11666666666666667,
+     "imr": 0.050000000000000044,
+     "fleiss_kappa": 0.8254364089775559,
+     "raw_agree": 0.8833333333333332
+    },
+    "A4u|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "n_cells": 60.0,
+     "acc": 0.48333333333333334,
+     "macro_f1": 0.429344151453685,
+     "link_f1": 0.5957446808510638,
+     "anyrel_f1": 0.782608695652174,
+     "bypass_p": 0.0,
+     "bypass_r": 0.0,
+     "bypass_f1": 0.0,
+     "flip_link_to_bypass": 0.16666666666666666,
+     "drop_link_to_unrelated": 0.25,
+     "strength_acc": 0.7857142857142857,
+     "ptr": 0.5,
+     "bdr": 0.0,
+     "gap_acc": 1.0,
+     "pred_U_share": 0.45,
+     "pred_B_share": 0.16666666666666666,
+     "imr": 0.050000000000000044,
+     "fleiss_kappa": 0.8782467532467532,
+     "raw_agree": 0.9166666666666666
+    },
+    "A2+mechN1-4|gpt-4.1+mistral-large-latest": {
+     "n_cells": 60.0,
+     "acc": 0.4666666666666667,
+     "macro_f1": 0.3528813824380327,
+     "link_f1": 0.5714285714285714,
+     "anyrel_f1": 0.8450704225352113,
+     "bypass_p": 0.35294117647058826,
+     "bypass_r": 0.5,
+     "bypass_f1": 0.41379310344827586,
+     "flip_link_to_bypass": 0.375,
+     "drop_link_to_unrelated": 0.125,
+     "strength_acc": 0.25,
+     "ptr": 0.8333333333333334,
+     "bdr": 0.5,
+     "gap_acc": 0.75,
+     "pred_U_share": 0.4166666666666667,
+     "pred_B_share": 0.2833333333333333,
+     "imr": null,
+     "fleiss_kappa": 0.9514170040485829,
+     "raw_agree": 0.9666666666666666
+    }
+   },
+   "completeness": {
+    "A0|gpt-4.1": {
+     "seeds": 3,
+     "expected_cells": 60,
+     "present": 60,
+     "missing": 0,
+     "items_complete": 20,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    },
+    "A1|gpt-4.1": {
+     "seeds": 3,
+     "expected_cells": 60,
+     "present": 60,
+     "missing": 0,
+     "items_complete": 20,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    },
+    "A2|gpt-4.1+mistral-large-latest": {
+     "seeds": 3,
+     "expected_cells": 60,
+     "present": 60,
+     "missing": 0,
+     "items_complete": 20,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    },
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "seeds": 3,
+     "expected_cells": 60,
+     "present": 60,
+     "missing": 0,
+     "items_complete": 20,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": true
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "seeds": 3,
+     "expected_cells": 60,
+     "present": 60,
+     "missing": 0,
+     "items_complete": 20,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": true
+    },
+    "A4u|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "seeds": 3,
+     "expected_cells": 60,
+     "present": 60,
+     "missing": 0,
+     "items_complete": 20,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    }
+   }
+  },
+  "all": {
+   "n_items": 120,
+   "category_counts": {
+    "systemic_bypass": 15,
+    "uncovered_gap": 25,
+    "verified_link": 60,
+    "plausible_trap": 20
+   },
+   "point": {
+    "A0|gpt-4.1": {
+     "n_cells": 360.0,
+     "acc": 0.5444444444444444,
+     "macro_f1": 0.47399844815103054,
+     "link_f1": 0.8103896103896104,
+     "anyrel_f1": 0.9056603773584906,
+     "bypass_p": 0.1702127659574468,
+     "bypass_r": 0.17777777777777778,
+     "bypass_f1": 0.17391304347826086,
+     "flip_link_to_bypass": 0.11666666666666667,
+     "drop_link_to_unrelated": 0.016666666666666666,
+     "strength_acc": 0.5705128205128205,
+     "ptr": 0.8166666666666667,
+     "bdr": 0.17777777777777778,
+     "gap_acc": 0.6666666666666666,
+     "pred_U_share": 0.3,
+     "pred_B_share": 0.13055555555555556,
+     "imr": 0.07777777777777772,
+     "fleiss_kappa": 0.8678257573963096,
+     "raw_agree": 0.913888888888889
+    },
+    "A1|gpt-4.1": {
+     "n_cells": 360.0,
+     "acc": 0.4444444444444444,
+     "macro_f1": 0.42825864116499923,
+     "link_f1": 0.729483282674772,
+     "anyrel_f1": 0.8605577689243028,
+     "bypass_p": 0.171875,
+     "bypass_r": 0.4888888888888889,
+     "bypass_f1": 0.2543352601156069,
+     "flip_link_to_bypass": 0.31666666666666665,
+     "drop_link_to_unrelated": 0.016666666666666666,
+     "strength_acc": 0.5333333333333333,
+     "ptr": 0.65,
+     "bdr": 0.4888888888888889,
+     "gap_acc": 0.4666666666666667,
+     "pred_U_share": 0.23055555555555557,
+     "pred_B_share": 0.35555555555555557,
+     "imr": 0.09722222222222221,
+     "fleiss_kappa": 0.8760303897725072,
+     "raw_agree": 0.9111111111111112
+    },
+    "A2|gpt-4.1+mistral-large-latest": {
+     "n_cells": 360.0,
+     "acc": 0.4722222222222222,
+     "macro_f1": 0.4519152885336449,
+     "link_f1": 0.7507507507507507,
+     "anyrel_f1": 0.869215291750503,
+     "bypass_p": 0.18487394957983194,
+     "bypass_r": 0.4888888888888889,
+     "bypass_f1": 0.2682926829268293,
+     "flip_link_to_bypass": 0.28888888888888886,
+     "drop_link_to_unrelated": 0.016666666666666666,
+     "strength_acc": 0.552,
+     "ptr": 0.6666666666666666,
+     "bdr": 0.4888888888888889,
+     "gap_acc": 0.52,
+     "pred_U_share": 0.24444444444444444,
+     "pred_B_share": 0.33055555555555555,
+     "imr": 0.09166666666666667,
+     "fleiss_kappa": 0.8217898497697043,
+     "raw_agree": 0.8722222222222222
+    },
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "n_cells": 360.0,
+     "acc": 0.48055555555555557,
+     "macro_f1": 0.4296641300291795,
+     "link_f1": 0.7261146496815286,
+     "anyrel_f1": 0.8846153846153846,
+     "bypass_p": 0.1926605504587156,
+     "bypass_r": 0.4666666666666667,
+     "bypass_f1": 0.2727272727272727,
+     "flip_link_to_bypass": 0.31666666666666665,
+     "drop_link_to_unrelated": 0.05,
+     "strength_acc": 0.4649122807017544,
+     "ptr": 0.8833333333333333,
+     "bdr": 0.4666666666666667,
+     "gap_acc": 0.6133333333333333,
+     "pred_U_share": 0.325,
+     "pred_B_share": 0.30277777777777776,
+     "imr": 0.008333333333333304,
+     "fleiss_kappa": 0.7686324047603217,
+     "raw_agree": 0.8388888888888888
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "n_cells": 360.0,
+     "acc": 0.5388888888888889,
+     "macro_f1": 0.45994212520670286,
+     "link_f1": 0.7333333333333333,
+     "anyrel_f1": 0.8747252747252747,
+     "bypass_p": 0.12,
+     "bypass_r": 0.13333333333333333,
+     "bypass_f1": 0.12631578947368421,
+     "flip_link_to_bypass": 0.15555555555555556,
+     "drop_link_to_unrelated": 0.1111111111111111,
+     "strength_acc": 0.6363636363636364,
+     "ptr": 0.85,
+     "bdr": 0.13333333333333333,
+     "gap_acc": 0.7066666666666667,
+     "pred_U_share": 0.3611111111111111,
+     "pred_B_share": 0.1388888888888889,
+     "imr": 0.0888888888888889,
+     "fleiss_kappa": 0.9260652441792593,
+     "raw_agree": 0.9472222222222222
+    },
+    "A4u|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "n_cells": 360.0,
+     "acc": 0.5,
+     "macro_f1": 0.44834626459386245,
+     "link_f1": 0.7315789473684211,
+     "anyrel_f1": 0.8636363636363636,
+     "bypass_p": 0.15254237288135594,
+     "bypass_r": 0.2,
+     "bypass_f1": 0.17307692307692307,
+     "flip_link_to_bypass": 0.15555555555555556,
+     "drop_link_to_unrelated": 0.07222222222222222,
+     "strength_acc": 0.6187050359712231,
+     "ptr": 0.5666666666666667,
+     "bdr": 0.2,
+     "gap_acc": 0.68,
+     "pred_U_share": 0.28055555555555556,
+     "pred_B_share": 0.1638888888888889,
+     "imr": 0.0888888888888889,
+     "fleiss_kappa": 0.9475253963626579,
+     "raw_agree": 0.9638888888888889
+    },
+    "A2+mechN1-4|gpt-4.1+mistral-large-latest": {
+     "n_cells": 360.0,
+     "acc": 0.5194444444444445,
+     "macro_f1": 0.473172998366013,
+     "link_f1": 0.74375,
+     "anyrel_f1": 0.8879310344827587,
+     "bypass_p": 0.20202020202020202,
+     "bypass_r": 0.4444444444444444,
+     "bypass_f1": 0.2777777777777778,
+     "flip_link_to_bypass": 0.28888888888888886,
+     "drop_link_to_unrelated": 0.05,
+     "strength_acc": 0.5462184873949579,
+     "ptr": 0.9166666666666666,
+     "bdr": 0.4444444444444444,
+     "gap_acc": 0.6266666666666667,
+     "pred_U_share": 0.33611111111111114,
+     "pred_B_share": 0.275,
+     "imr": null,
+     "fleiss_kappa": 0.780934595127683,
+     "raw_agree": 0.8388888888888888
+    }
+   },
+   "completeness": {
+    "A0|gpt-4.1": {
+     "seeds": 3,
+     "expected_cells": 360,
+     "present": 360,
+     "missing": 0,
+     "items_complete": 120,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    },
+    "A1|gpt-4.1": {
+     "seeds": 3,
+     "expected_cells": 360,
+     "present": 360,
+     "missing": 0,
+     "items_complete": 120,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    },
+    "A2|gpt-4.1+mistral-large-latest": {
+     "seeds": 3,
+     "expected_cells": 360,
+     "present": 360,
+     "missing": 0,
+     "items_complete": 120,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    },
+    "A3|gpt-4.1+mistral-large-latest+Notary": {
+     "seeds": 3,
+     "expected_cells": 360,
+     "present": 360,
+     "missing": 0,
+     "items_complete": 120,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": true
+    },
+    "A4n|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "seeds": 3,
+     "expected_cells": 360,
+     "present": 360,
+     "missing": 0,
+     "items_complete": 120,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": true
+    },
+    "A4u|Qwen/Qwen3-30B-A3B-Instruct-2507": {
+     "seeds": 3,
+     "expected_cells": 360,
+     "present": 360,
+     "missing": 0,
+     "items_complete": 120,
+     "duplicates": 0,
+     "unparseable_labels": 0,
+     "valid_logged": true,
+     "notary_logged": false
+    }
+   }
+  }
+ },
+ "warnings": [
+  "A4n's N5 quorum contains frontier judges: H5 is 'open-weight generator + frontier-judge Notary', not an open-weight system."
+ ]
+}

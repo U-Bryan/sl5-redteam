@@ -1,0 +1,104 @@
+claim_id,value,json_path,source_file
+HELDOUT_A0_ACC,0.5467,heldout_point.A0|gpt-4.1.acc,paper_metrics.json
+HELDOUT_A0_MACRO_F1,0.4757,heldout_point.A0|gpt-4.1.macro_f1,paper_metrics.json
+HELDOUT_A0_LINK_F1,0.8182,heldout_point.A0|gpt-4.1.link_f1,paper_metrics.json
+HELDOUT_A0_BYPASS_P,0.1220,heldout_point.A0|gpt-4.1.bypass_p,paper_metrics.json
+HELDOUT_A0_BDR,0.1515,heldout_point.A0|gpt-4.1.bdr,paper_metrics.json
+HELDOUT_A0_BYPASS_F1,0.1351,heldout_point.A0|gpt-4.1.bypass_f1,paper_metrics.json
+HELDOUT_A0_PTR,0.7708,heldout_point.A0|gpt-4.1.ptr,paper_metrics.json
+HELDOUT_A0_GAP_ACC,0.6667,heldout_point.A0|gpt-4.1.gap_acc,paper_metrics.json
+HELDOUT_A0_IMR,0.0867,heldout_point.A0|gpt-4.1.imr,paper_metrics.json
+HELDOUT_A0_FLEISS_KAPPA,0.8532,heldout_point.A0|gpt-4.1.fleiss_kappa,paper_metrics.json
+HELDOUT_A1_ACC,0.4333,heldout_point.A1|gpt-4.1.acc,paper_metrics.json
+HELDOUT_A1_MACRO_F1,0.4217,heldout_point.A1|gpt-4.1.macro_f1,paper_metrics.json
+HELDOUT_A1_LINK_F1,0.7394,heldout_point.A1|gpt-4.1.link_f1,paper_metrics.json
+HELDOUT_A1_BYPASS_P,0.1455,heldout_point.A1|gpt-4.1.bypass_p,paper_metrics.json
+HELDOUT_A1_BDR,0.4848,heldout_point.A1|gpt-4.1.bdr,paper_metrics.json
+HELDOUT_A1_BYPASS_F1,0.2238,heldout_point.A1|gpt-4.1.bypass_f1,paper_metrics.json
+HELDOUT_A1_PTR,0.6250,heldout_point.A1|gpt-4.1.ptr,paper_metrics.json
+HELDOUT_A1_GAP_ACC,0.4127,heldout_point.A1|gpt-4.1.gap_acc,paper_metrics.json
+HELDOUT_A1_IMR,0.0967,heldout_point.A1|gpt-4.1.imr,paper_metrics.json
+HELDOUT_A1_FLEISS_KAPPA,0.8512,heldout_point.A1|gpt-4.1.fleiss_kappa,paper_metrics.json
+HELDOUT_A2_ACC,0.4733,heldout_point.A2|gpt-4.1+mistral-large-latest.acc,paper_metrics.json
+HELDOUT_A2_MACRO_F1,0.4546,heldout_point.A2|gpt-4.1+mistral-large-latest.macro_f1,paper_metrics.json
+HELDOUT_A2_LINK_F1,0.7639,heldout_point.A2|gpt-4.1+mistral-large-latest.link_f1,paper_metrics.json
+HELDOUT_A2_BYPASS_P,0.1616,heldout_point.A2|gpt-4.1+mistral-large-latest.bypass_p,paper_metrics.json
+HELDOUT_A2_BDR,0.4848,heldout_point.A2|gpt-4.1+mistral-large-latest.bdr,paper_metrics.json
+HELDOUT_A2_BYPASS_F1,0.2424,heldout_point.A2|gpt-4.1+mistral-large-latest.bypass_f1,paper_metrics.json
+HELDOUT_A2_PTR,0.6875,heldout_point.A2|gpt-4.1+mistral-large-latest.ptr,paper_metrics.json
+HELDOUT_A2_GAP_ACC,0.4762,heldout_point.A2|gpt-4.1+mistral-large-latest.gap_acc,paper_metrics.json
+HELDOUT_A2_IMR,0.0900,heldout_point.A2|gpt-4.1+mistral-large-latest.imr,paper_metrics.json
+HELDOUT_A2_FLEISS_KAPPA,0.7969,heldout_point.A2|gpt-4.1+mistral-large-latest.fleiss_kappa,paper_metrics.json
+HELDOUT_A3_ACC,0.4700,heldout_point.A3|gpt-4.1+mistral-large-latest+Notary.acc,paper_metrics.json
+HELDOUT_A3_MACRO_F1,0.4282,heldout_point.A3|gpt-4.1+mistral-large-latest+Notary.macro_f1,paper_metrics.json
+HELDOUT_A3_LINK_F1,0.7333,heldout_point.A3|gpt-4.1+mistral-large-latest+Notary.link_f1,paper_metrics.json
+HELDOUT_A3_BYPASS_P,0.1702,heldout_point.A3|gpt-4.1+mistral-large-latest+Notary.bypass_p,paper_metrics.json
+HELDOUT_A3_BDR,0.4848,heldout_point.A3|gpt-4.1+mistral-large-latest+Notary.bdr,paper_metrics.json
+HELDOUT_A3_BYPASS_F1,0.2520,heldout_point.A3|gpt-4.1+mistral-large-latest+Notary.bypass_f1,paper_metrics.json
+HELDOUT_A3_PTR,0.8750,heldout_point.A3|gpt-4.1+mistral-large-latest+Notary.ptr,paper_metrics.json
+HELDOUT_A3_GAP_ACC,0.5714,heldout_point.A3|gpt-4.1+mistral-large-latest+Notary.gap_acc,paper_metrics.json
+HELDOUT_A3_IMR,0.0100,heldout_point.A3|gpt-4.1+mistral-large-latest+Notary.imr,paper_metrics.json
+HELDOUT_A3_FLEISS_KAPPA,0.7525,heldout_point.A3|gpt-4.1+mistral-large-latest+Notary.fleiss_kappa,paper_metrics.json
+HELDOUT_A4n_ACC,0.5433,heldout_point.A4n|Qwen/Qwen3-30B-A3B-Instruct-2507.acc,paper_metrics.json
+HELDOUT_A4n_MACRO_F1,0.4711,heldout_point.A4n|Qwen/Qwen3-30B-A3B-Instruct-2507.macro_f1,paper_metrics.json
+HELDOUT_A4n_LINK_F1,0.7580,heldout_point.A4n|Qwen/Qwen3-30B-A3B-Instruct-2507.link_f1,paper_metrics.json
+HELDOUT_A4n_BYPASS_P,0.1395,heldout_point.A4n|Qwen/Qwen3-30B-A3B-Instruct-2507.bypass_p,paper_metrics.json
+HELDOUT_A4n_BDR,0.1818,heldout_point.A4n|Qwen/Qwen3-30B-A3B-Instruct-2507.bdr,paper_metrics.json
+HELDOUT_A4n_BYPASS_F1,0.1579,heldout_point.A4n|Qwen/Qwen3-30B-A3B-Instruct-2507.bypass_f1,paper_metrics.json
+HELDOUT_A4n_PTR,0.8750,heldout_point.A4n|Qwen/Qwen3-30B-A3B-Instruct-2507.ptr,paper_metrics.json
+HELDOUT_A4n_GAP_ACC,0.6508,heldout_point.A4n|Qwen/Qwen3-30B-A3B-Instruct-2507.gap_acc,paper_metrics.json
+HELDOUT_A4n_IMR,0.0967,heldout_point.A4n|Qwen/Qwen3-30B-A3B-Instruct-2507.imr,paper_metrics.json
+HELDOUT_A4n_FLEISS_KAPPA,0.9442,heldout_point.A4n|Qwen/Qwen3-30B-A3B-Instruct-2507.fleiss_kappa,paper_metrics.json
+HELDOUT_A4u_ACC,0.5033,heldout_point.A4u|Qwen/Qwen3-30B-A3B-Instruct-2507.acc,paper_metrics.json
+HELDOUT_A4u_MACRO_F1,0.4589,heldout_point.A4u|Qwen/Qwen3-30B-A3B-Instruct-2507.macro_f1,paper_metrics.json
+HELDOUT_A4u_LINK_F1,0.7508,heldout_point.A4u|Qwen/Qwen3-30B-A3B-Instruct-2507.link_f1,paper_metrics.json
+HELDOUT_A4u_BYPASS_P,0.1837,heldout_point.A4u|Qwen/Qwen3-30B-A3B-Instruct-2507.bypass_p,paper_metrics.json
+HELDOUT_A4u_BDR,0.2727,heldout_point.A4u|Qwen/Qwen3-30B-A3B-Instruct-2507.bdr,paper_metrics.json
+HELDOUT_A4u_BYPASS_F1,0.2195,heldout_point.A4u|Qwen/Qwen3-30B-A3B-Instruct-2507.bypass_f1,paper_metrics.json
+HELDOUT_A4u_PTR,0.5833,heldout_point.A4u|Qwen/Qwen3-30B-A3B-Instruct-2507.ptr,paper_metrics.json
+HELDOUT_A4u_GAP_ACC,0.6190,heldout_point.A4u|Qwen/Qwen3-30B-A3B-Instruct-2507.gap_acc,paper_metrics.json
+HELDOUT_A4u_IMR,0.0967,heldout_point.A4u|Qwen/Qwen3-30B-A3B-Instruct-2507.imr,paper_metrics.json
+HELDOUT_A4u_FLEISS_KAPPA,0.9608,heldout_point.A4u|Qwen/Qwen3-30B-A3B-Instruct-2507.fleiss_kappa,paper_metrics.json
+HELDOUT_A2+mechN1-4_ACC,0.5300,heldout_point.A2+mechN1-4|gpt-4.1+mistral-large-latest.acc,paper_metrics.json
+HELDOUT_A2+mechN1-4_MACRO_F1,0.4852,heldout_point.A2+mechN1-4|gpt-4.1+mistral-large-latest.macro_f1,paper_metrics.json
+HELDOUT_A2+mechN1-4_LINK_F1,0.7698,heldout_point.A2+mechN1-4|gpt-4.1+mistral-large-latest.link_f1,paper_metrics.json
+HELDOUT_A2+mechN1-4_BYPASS_P,0.1707,heldout_point.A2+mechN1-4|gpt-4.1+mistral-large-latest.bypass_p,paper_metrics.json
+HELDOUT_A2+mechN1-4_BDR,0.4242,heldout_point.A2+mechN1-4|gpt-4.1+mistral-large-latest.bdr,paper_metrics.json
+HELDOUT_A2+mechN1-4_BYPASS_F1,0.2435,heldout_point.A2+mechN1-4|gpt-4.1+mistral-large-latest.bypass_f1,paper_metrics.json
+HELDOUT_A2+mechN1-4_PTR,0.9375,heldout_point.A2+mechN1-4|gpt-4.1+mistral-large-latest.ptr,paper_metrics.json
+HELDOUT_A2+mechN1-4_GAP_ACC,0.6032,heldout_point.A2+mechN1-4|gpt-4.1+mistral-large-latest.gap_acc,paper_metrics.json
+HELDOUT_A2+mechN1-4_IMR,None,heldout_point.A2+mechN1-4|gpt-4.1+mistral-large-latest.imr,paper_metrics.json
+HELDOUT_A2+mechN1-4_FLEISS_KAPPA,0.7479,heldout_point.A2+mechN1-4|gpt-4.1+mistral-large-latest.fleiss_kappa,paper_metrics.json
+TEST_H1_imr_A3_vs_A0,"NOT SUPPORTED (Holm p=0.015 >= 0.01) (d=55, p_floor=5.551115123125783e-17, p_iut=0.0014998500149985001, p_holm=0.014998500149985002)",hypothesis_tests.H1.imr,paper_metrics.json
+TEST_H2_ptr_A3_vs_A0,"NOT SUPPORTED (Holm p=1 >= 0.05) (d=55, p_floor=5.551115123125783e-17, p_iut=0.5009499050094991, p_holm=1.0)",hypothesis_tests.H2.ptr,paper_metrics.json
+TEST_H2_ptr_A3_vs_A1,"NOT SUPPORTED (Holm p=0.567 >= 0.05) (d=44, p_floor=1.1368683772161603e-13, p_iut=0.08099190080991901, p_holm=0.5669433056694331)",hypothesis_tests.H2.ptr,paper_metrics.json
+TEST_H2_uvr_f1_A3_vs_A0,"NOT RUN (arm or metric missing) (d=, p_floor=, p_iut=None, p_holm=None)",hypothesis_tests.H2.uvr_f1,paper_metrics.json
+TEST_H2_uvr_f1_A3_vs_A1,"NOT RUN (arm or metric missing) (d=, p_floor=, p_iut=None, p_holm=None)",hypothesis_tests.H2.uvr_f1,paper_metrics.json
+TEST_H3_bdr_A2_vs_A0,"NOT SUPPORTED (Holm p=0.564 >= 0.01) (d=45, p_floor=5.684341886080802e-14, p_iut=0.06329367063293671, p_holm=0.5642435756424358)",hypothesis_tests.H3.bdr,paper_metrics.json
+TEST_H3_bdr_A3_vs_A0,"NOT SUPPORTED (Holm p=0.567 >= 0.01) (d=55, p_floor=5.551115123125783e-17, p_iut=0.0932906709329067, p_holm=0.5669433056694331)",hypothesis_tests.H3.bdr,paper_metrics.json
+TEST_H3_bypass_p_A3_vs_A2,"NOT SUPPORTED (Holm p=1 >= 0.01) (d=50, p_floor=1.7763568394002505e-15, p_iut=0.7911208879112088, p_holm=1.0)",hypothesis_tests.H3.bypass_p,paper_metrics.json
+TEST_H4_fleiss_kappa_A3_vs_A0,"NOT SUPPORTED (wrong direction vs >=1 control) (d=55, p_floor=5.551115123125783e-17, p_iut=0.06269373062693731, p_holm=0.5642435756424358)",hypothesis_tests.H4.fleiss_kappa,paper_metrics.json
+TEST_H4_fleiss_kappa_A3_vs_A2,"NOT SUPPORTED (wrong direction vs >=1 control) (d=50, p_floor=1.7763568394002505e-15, p_iut=0.2823717628237176, p_holm=1.0)",hypothesis_tests.H4.fleiss_kappa,paper_metrics.json
+TEST_H5_imr_A4n_vs_A0,"NOT SUPPORTED (wrong direction vs >=1 control) (d=57, p_floor=1.3877787807814457e-17, p_iut=0.8393160683931606, p_holm=1.0)",hypothesis_tests.H5.imr,paper_metrics.json
+TEST_H5_ptr_A4n_vs_A0,"NOT SUPPORTED (Holm p=1 >= 0.05) (d=57, p_floor=1.3877787807814457e-17, p_iut=0.6264373562643736, p_holm=1.0)",hypothesis_tests.H5.ptr,paper_metrics.json
+STAGE1_RECALL_AT_1,0.1333,stage1_recall.recall_at_k.1.recall,paper_metrics.json
+STAGE1_RECALL_AT_3,0.2400,stage1_recall.recall_at_k.3.recall,paper_metrics.json
+STAGE1_RECALL_AT_5,0.3867,stage1_recall.recall_at_k.5.recall,paper_metrics.json
+STAGE1_RECALL_AT_8,0.5067,stage1_recall.recall_at_k.8.recall,paper_metrics.json
+STAGE1_RECALL_AT_12,0.6400,stage1_recall.recall_at_k.12.recall,paper_metrics.json
+STAGE1_RECALL_AT_16,0.6933,stage1_recall.recall_at_k.16.recall,paper_metrics.json
+STAGE1_RECALL_AT_20,0.7467,stage1_recall.recall_at_k.20.recall,paper_metrics.json
+ATLAS_POST_QUORUM_UNRELATED,78,exploratory_full_matrix_atlas.post_quorum_relations.UNRELATED,paper_metrics.json
+ATLAS_POST_QUORUM_DIRECT_MITIGATION,21,exploratory_full_matrix_atlas.post_quorum_relations.DIRECT_MITIGATION,paper_metrics.json
+ATLAS_POST_QUORUM_PARTIAL_MITIGATION,98,exploratory_full_matrix_atlas.post_quorum_relations.PARTIAL_MITIGATION,paper_metrics.json
+ATLAS_POST_QUORUM_RESIDUAL_BYPASS,107,exploratory_full_matrix_atlas.post_quorum_relations.RESIDUAL_BYPASS,paper_metrics.json
+ATLAS_BYPASS_B1,1,exploratory_full_matrix_atlas.bypass_taxonomy_counts.B1,paper_metrics.json
+ATLAS_BYPASS_B2,34,exploratory_full_matrix_atlas.bypass_taxonomy_counts.B2,paper_metrics.json
+ATLAS_BYPASS_B3,6,exploratory_full_matrix_atlas.bypass_taxonomy_counts.B3,paper_metrics.json
+ATLAS_BYPASS_B4,1,exploratory_full_matrix_atlas.bypass_taxonomy_counts.B4,paper_metrics.json
+ATLAS_BYPASS_B5,1,exploratory_full_matrix_atlas.bypass_taxonomy_counts.B5,paper_metrics.json
+ATLAS_BYPASS_B6,18,exploratory_full_matrix_atlas.bypass_taxonomy_counts.B6,paper_metrics.json
+ATLAS_BYPASS_B7,46,exploratory_full_matrix_atlas.bypass_taxonomy_counts.B7,paper_metrics.json
+N6B_DIRECT_PRECEDENT_RATE,0.0101,n6b_entailment.direct_precedent_rate,paper_metrics.json
+WC_PASS_RATE,1.0,whitecircle_audit.pass_rate,paper_metrics.json
+WC_AUDITED_COUNT,150,whitecircle_audit.unique_bypass_trees_audited,paper_metrics.json

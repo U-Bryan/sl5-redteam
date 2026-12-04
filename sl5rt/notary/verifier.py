@@ -21,6 +21,7 @@ DATA_DIR = ROOT_DIR / "data"
 BUDGET_PATH = ROOT_DIR / "ops" / "budget.json"
 
 PRECEDENT_DOMAINS = ["cisa.gov", "nist.gov", "arxiv.org", "mitre.org", "rand.org"]
+SELF_CITATION_PATTERNS = ("rra2849", "rr-a2849", "2605.08449", "standard.sl5.org")
 
 BYPASS_TAXONOMY = {
     "B1": "Zero-Branching Dual-Use Optimality",
@@ -202,7 +203,7 @@ async def _mistral_judge(claim_payload: dict[str, Any], model: str = "mistral-la
     resp = await client.chat.complete_async(
         model=model,
         temperature=0.0,
-        max_tokens=512,
+        max_tokens=1536,
         response_format={"type": "json_object"},
         messages=[{"role": "user", "content": prompt}],
     )
@@ -210,10 +211,15 @@ async def _mistral_judge(claim_payload: dict[str, Any], model: str = "mistral-la
     if usage:
         pt = getattr(usage, "prompt_tokens", 0) or 0
         ct = getattr(usage, "completion_tokens", 0) or 0
-        _record_llm_spend("mistral", (pt * 2.0 + ct * 6.0) / 1_000_000)
+        _record_llm_spend("mistral", (pt * 0.50 + ct * 1.50) / 1_000_000)
     raw_c = resp.choices[0].message.content
     if isinstance(raw_c, list):
-        text = "".join(getattr(b, "text", str(b)) for b in raw_c)
+        text_parts = [
+            getattr(b, "text", "")
+            for b in raw_c
+            if getattr(b, "type", None) == "text"
+        ]
+        text = "".join(text_parts) or "".join(getattr(b, "text", str(b)) for b in raw_c)
     else:
         text = raw_c or "{}"
     return _parse_judge_json("mistral", text)
@@ -547,7 +553,13 @@ class MechanicalNotary:
             max_results=5,
         )
         results = search_env.get("response", {}).get("results", []) or []
-        matched_urls = [r.get("url", "") for r in results if r.get("url")][:2]
+        filtered_results = [
+            r
+            for r in results
+            if r.get("url")
+            and not any(pat in r["url"].lower() for pat in SELF_CITATION_PATTERNS)
+        ]
+        matched_urls = [r["url"] for r in filtered_results][:2]
         snippets: list[dict[str, str]] = []
         extract_cache_hit = False
 
@@ -563,9 +575,9 @@ class MechanicalNotary:
                     }
                 )
 
-        if not matched_urls:
-            # Fallback to search snippets if extract returned no URLs
-            for r in results[:2]:
+        if not snippets and filtered_results:
+            # Fallback to search snippets if extract returned no content
+            for r in filtered_results[:2]:
                 if r.get("content"):
                     snippets.append({"url": r.get("url", ""), "excerpt": r["content"][:300]})
 
