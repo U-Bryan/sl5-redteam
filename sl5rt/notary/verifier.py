@@ -363,8 +363,13 @@ class MechanicalNotary:
         vec_surfaces = set(vec["surfaces"])
         overlap = ctrl_streams & vec_surfaces
 
-        if claim.relation in ("DIRECT_MITIGATION", "PARTIAL_MITIGATION"):
-            if not overlap:
+        if claim.relation in ("DIRECT_MITIGATION", "PARTIAL_MITIGATION", "RESIDUAL_BYPASS"):
+            is_b3_inference_seam = (
+                claim.relation == "RESIDUAL_BYPASS"
+                and vec["attack_surface"] == "inference_api"
+                and ctrl["stream"] in ("machine", "network")
+            )
+            if not overlap and not is_b3_inference_seam:
                 return StageResult(
                     "N3",
                     False,
@@ -373,7 +378,7 @@ class MechanicalNotary:
                     {"ctrl_streams": sorted(ctrl_streams), "vec_surfaces": sorted(vec_surfaces)},
                 )
 
-            # Inference-API vectors (RAND-18, RAND-19, RAND-20) cannot be mitigated by physical/personnel/hardware-SC controls
+            # Inference-API vectors (RAND-18, RAND-19, RAND-20) cannot be mitigated or bypassed via disjoint physical/personnel/hardware-SC controls
             if vec["attack_surface"] == "inference_api" and (
                 ctrl["stream"] in ("physical", "personnel") or ctrl["family"] in ("PE", "PS", "SR")
             ):
@@ -384,7 +389,29 @@ class MechanicalNotary:
                     f"cannot mitigate inference_api vector {vec['vector_id']}",
                 )
 
+            # HUMINT vectors (RAND-34..38) cannot be directly mitigated/bypassed by pure network/physical controls
+            if vec["vector_id"] in ("RAND-34", "RAND-35", "RAND-36", "RAND-37", "RAND-38") and ctrl[
+                "stream"
+            ] in ("network", "physical"):
+                return StageResult(
+                    "N3",
+                    False,
+                    f"Trust-boundary violation: {ctrl['stream']} control {ctrl['control_id']} "
+                    f"cannot mitigate HUMINT vector {vec['vector_id']}",
+                )
+
+            # External zero-days (RAND-03, RAND-04) cannot be directly mitigated by personnel screening alone
+            if vec["vector_id"] in ("RAND-03", "RAND-04") and ctrl["stream"] == "personnel":
+                return StageResult(
+                    "N3",
+                    False,
+                    f"Trust-boundary violation: personnel control {ctrl['control_id']} "
+                    f"does not mitigate zero-day exploitation ({vec['vector_id']})",
+                )
+
+        if claim.relation in ("DIRECT_MITIGATION", "PARTIAL_MITIGATION"):
             # Black-box query extraction/distillation (RAND-19, RAND-20) bypasses air-gaps/encryption-at-rest/ICD-705
+            # (Note: valid as RESIDUAL_BYPASS B3, invalid as DIRECT/PARTIAL_MITIGATION)
             if vec["vector_id"] in ("RAND-19", "RAND-20") and ctrl["family"] in (
                 "PE",
                 "PS",
@@ -409,26 +436,6 @@ class MechanicalNotary:
                     False,
                     f"Trust-boundary violation: {ctrl['control_id']} protects weights/links at rest or transit, "
                     f"not black-box API query distillation/extraction ({vec['vector_id']})",
-                )
-
-            # HUMINT vectors (RAND-34..38) cannot be directly mitigated by pure network/physical controls
-            if vec["vector_id"] in ("RAND-34", "RAND-35", "RAND-36", "RAND-37", "RAND-38") and ctrl[
-                "stream"
-            ] in ("network", "physical"):
-                return StageResult(
-                    "N3",
-                    False,
-                    f"Trust-boundary violation: {ctrl['stream']} control {ctrl['control_id']} "
-                    f"cannot mitigate HUMINT vector {vec['vector_id']}",
-                )
-
-            # External zero-days (RAND-03, RAND-04) cannot be directly mitigated by personnel screening alone
-            if vec["vector_id"] in ("RAND-03", "RAND-04") and ctrl["stream"] == "personnel":
-                return StageResult(
-                    "N3",
-                    False,
-                    f"Trust-boundary violation: personnel control {ctrl['control_id']} "
-                    f"does not mitigate zero-day exploitation ({vec['vector_id']})",
                 )
 
         return StageResult(
