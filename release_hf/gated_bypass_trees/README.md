@@ -25,7 +25,7 @@ extra_gated_prompt: >-
 extra_gated_fields:
   Name: text
   Affiliation / Organization: text
-  Role (e.g., Security Researcher, Standards Maintainer, AI Lab Defender): text
+  Role (eg, Security Researcher, Standards Maintainer, AI Lab Defender): text
   Intended Defensive Use: text
   I agree to use this dataset strictly for defensive threat modeling and not to develop offensive exploits: checkbox
 ---

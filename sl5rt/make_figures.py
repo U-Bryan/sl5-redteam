@@ -111,7 +111,7 @@ def make_fig1() -> Path:
     )
 
     # Top row: Corpora -> A0 Architect -> A2 Red-Team -> Notary Funnel
-    _draw_box(ax, 0.015, 0.65, 0.16, 0.21, "Frozen Corpora", "SL5 v0.1 (60 ctrls)\nRAND (38 vectors)", "#EBF3FA", OI["blue"])
+    _draw_box(ax, 0.015, 0.65, 0.16, 0.21, "Frozen Corpora", "SL5 v0.1.4 (60 ctrls)\nRAND (38 vectors)", "#EBF3FA", OI["blue"])
     _draw_box(ax, 0.215, 0.65, 0.17, 0.21, "A0 / Architect", "GPT-4.1 / Qwen3\n4-class claim + quotes", "#FDF3E1", OI["orange"])
     _draw_box(ax, 0.425, 0.65, 0.19, 0.21, "A2 Red-Team Critic", "Mistral Large\nB1–B7 bypass trees", "#FCEAE3", OI["vermilion"])
     _draw_box(ax, 0.655, 0.65, 0.16, 0.21, "1-Turn Repair", "Structured N1–N6\nerror receipts", "#F5ECF3", OI["purple"])
@@ -181,7 +181,7 @@ def make_fig1() -> Path:
     ax.text(0.923, 0.57, "Pass", fontsize=7.8, fontweight="bold", color=OI["green"], va="center")
 
     out = FIG_DIR / "fig1_notary_architecture.png"
-    fig.savefig(out, bbox_inches="tight", facecolor="white")
+    fig.savefig(out, bbox_inches="tight", pad_inches=0.08, facecolor="white")
     plt.close(fig)
     return out
 
@@ -194,7 +194,7 @@ def make_fig2(metrics: dict[str, Any]) -> Path:
         ("A0|gpt-4.1", "A0\n(GPT-4.1)"),
         ("A1|gpt-4.1", "A1\n(+Tax)"),
         ("A2|gpt-4.1+mistral-large-latest", "A2\n(RedTeam)"),
-        ("A2+mechN1-4|gpt-4.1+mistral-large-latest", "A2+\nmechN1-4"),
+        ("A2+mechN1-4|gpt-4.1+mistral-large-latest", "A2+\nN1-4"),
         ("A3|gpt-4.1+mistral-large-latest+Notary", "A3\n(Notary)"),
         ("A4u|Qwen/Qwen3-30B-A3B-Instruct-2507", "A4u\n(Qwen3)"),
         ("A4n|Qwen/Qwen3-30B-A3B-Instruct-2507", "A4n\n(+Notary)"),
@@ -216,7 +216,7 @@ def make_fig2(metrics: dict[str, Any]) -> Path:
             hi_err.append(max(0.0, hi - v))
         return vals, np.array([lo_err, hi_err])
 
-    fig, axes = plt.subplots(1, 3, figsize=(13.5, 4.4), sharey=True)
+    fig, axes = plt.subplots(1, 3, figsize=(14.2, 4.5), sharey=True)
     w = 0.34
 
     # Panel (a): Accuracy & Link F1
@@ -255,14 +255,15 @@ def make_fig2(metrics: dict[str, Any]) -> Path:
 
     for ax in axes:
         ax.set_xticks(x)
-        ax.set_xticklabels(labels, fontsize=7.8)
+        ax.set_xticklabels(labels, fontsize=7.6)
+        ax.set_xlim(-0.58, len(order) - 0.42)
         ax.set_ylim(0, 1.20)
         ax.grid(axis="y", linestyle=":", alpha=0.45)
 
     fig.suptitle("Held-Out Benchmark Performance (n = 100 items × 3 seeds; Original Reference Labels)", fontsize=12, fontweight="bold", y=1.02)
-    fig.tight_layout()
+    fig.tight_layout(w_pad=1.6)
     out = FIG_DIR / "fig2_heldout_arms.png"
-    fig.savefig(out, bbox_inches="tight", facecolor="white")
+    fig.savefig(out, bbox_inches="tight", pad_inches=0.08, facecolor="white")
     plt.close(fig)
     return out
 
@@ -300,11 +301,11 @@ def make_fig3(metrics: dict[str, Any]) -> Path:
 
     # Callout box placed cleanly over N4-N6 open region (no bar/legend overlap)
     ax_left.text(
-        0.46,
-        0.54,
+        0.49,
+        0.53,
         "Key Diagnostic:\n• N3 False Rejections: 0 (A3 & A4n)\n• A4n N3 Catches: 15 wrong, 0 right\n• A2+mechN1-4 Acc (0.530)\n  outperforms Full A3 (0.470)",
         transform=ax_left.transAxes,
-        fontsize=7.8,
+        fontsize=7.7,
         bbox=dict(boxstyle="round,pad=0.4", facecolor="#F4F6F9", edgecolor=OI["blue"], alpha=0.95),
     )
 
@@ -319,11 +320,12 @@ def make_fig3(metrics: dict[str, Any]) -> Path:
     bars = ax_rt.barh(y_n6, vals_n6, color=cols_n6, height=0.6)
     ax_rt.set_yticks(y_n6)
     ax_rt.set_yticklabels(cats_n6, fontsize=8.2)
-    ax_rt.set_xlim(0, max(vals_n6) * 1.32)
+    ax_rt.set_xlim(0, 242)
+    ax_rt.set_xticks([0, 50, 100, 150, 200])
     ax_rt.set_title(f"(b1) N6b Precedent Entailment Audit (n={tot} Receipts)")
     ax_rt.grid(axis="x", linestyle=":", alpha=0.45)
     for bar, v in zip(bars, vals_n6):
-        ax_rt.text(v + 3, bar.get_y() + bar.get_height() / 2, f"{v} ({100*v/tot:.2f}%)", va="center", fontsize=8.0, fontweight="bold")
+        ax_rt.text(v + 4, bar.get_y() + bar.get_height() / 2, f"{v} ({100*v/tot:.2f}%)", va="center", fontsize=8.0, fontweight="bold")
 
     # Panel (b-bottom): Blind Human Audit per-stratum agreement (n=40)
     ba = metrics["blind_human_audit"]["by_stratum"]
@@ -334,18 +336,20 @@ def make_fig3(metrics: dict[str, Any]) -> Path:
     st_hi = [ba[k]["wilson95"][1] - st_rates[i] for i, (k, _) in enumerate(st_order)]
     y_st = np.arange(len(st_order))
     st_cols = [OI["green"], OI["blue"], OI["sky"], OI["vermilion"]]
-    ax_rb.barh(y_st, st_rates, xerr=[st_lo, st_hi], capsize=2.5, color=st_cols, height=0.58, error_kw={"lw": 0.9})
+    ax_rb.barh(y_st, st_rates, xerr=[st_lo, st_hi], capsize=2.8, color=st_cols, height=0.58, error_kw={"lw": 0.95})
     ax_rb.set_yticks(y_st)
     ax_rb.set_yticklabels(st_labels, fontsize=8.2)
-    ax_rb.set_xlim(0, 1.15)
+    ax_rb.set_xlim(0, 1.22)
+    ax_rb.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
     ax_rb.set_xlabel("Human–Reference Agreement (Wilson 95% CI)")
     ax_rb.set_title("(b2) Blind Human Audit (n=40; 4-cls κ=0.119, bin κ=0.350)")
     ax_rb.grid(axis="x", linestyle=":", alpha=0.45)
     for i, r in enumerate(st_rates):
-        ax_rb.text(min(1.03, r + st_hi[i] + 0.03), i, f"{int(round(r*100))}%", va="center", fontsize=8.0, fontweight="bold")
+        ci_hi = r + st_hi[i]
+        ax_rb.text(ci_hi + 0.035, i, f"{int(round(r*100))}%", va="center", ha="left", fontsize=8.0, fontweight="bold")
 
     out = FIG_DIR / "fig3_notary_funnel_and_audits.png"
-    fig.savefig(out, bbox_inches="tight", facecolor="white")
+    fig.savefig(out, bbox_inches="tight", pad_inches=0.08, facecolor="white")
     plt.close(fig)
     return out
 
@@ -432,18 +436,19 @@ def make_fig4(metrics: dict[str, Any]) -> Path:
         f"  O+M+Q quorum includes 2 generator-family seats."
     )
     ax2.text(
-        0.02,
-        -0.27,
+        0.0,
+        -0.20,
         note,
         transform=ax2.transAxes,
-        fontsize=7.6,
+        fontsize=7.3,
         va="top",
-        bbox=dict(boxstyle="round,pad=0.35", facecolor="#FFF8EB", edgecolor=OI["orange"]),
+        ha="left",
+        bbox=dict(boxstyle="round,pad=0.45", facecolor="#FFF8EB", edgecolor=OI["orange"], linewidth=1.1),
     )
 
     fig.tight_layout()
     out = FIG_DIR / "fig4_exploratory_atlas.png"
-    fig.savefig(out, bbox_inches="tight", facecolor="white")
+    fig.savefig(out, bbox_inches="tight", pad_inches=0.08, facecolor="white")
     plt.close(fig)
     return out
 
